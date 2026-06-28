@@ -1,0 +1,901 @@
+student_id,name,gender,grade,section,age,parent_education,extracurricular_activities,study_hours_per_week,attendance_percentage
+S00001,Chris Curtis,Female,Grade 11,A,15,Other,No,8.1,100.0
+S00002,Joshua Diaz,Male,Grade 9,B,14,High School,No,11.6,85.3
+S00003,Jordan Johnson,Female,Grade 9,B,13,Not Specified,Yes,10.0,77.1
+S00004,Benjamin Davis,Male,Grade 12,A,16,Other,No,3.0,85.0
+S00005,Ronald Martinez,Male,Grade 12,A,17,Master's,Yes,12.4,95.2
+S00006,Mark Meza,Male,Grade 12,A,17,High School,No,9.3,78.7
+S00007,Jennifer Cherry,Male,Grade 10,B,14,Other,Yes,9.0,90.1
+S00008,Scott Roberts,Male,Grade 9,C,15,Master's,Yes,4.2,82.6
+S00009,Bruce Parker,Female,Grade 12,C,17,Bachelor's,Yes,10.5,90.5
+S00010,Catherine Perkins,Female,Grade 10,A,15,PhD,Yes,3.9,87.7
+S00011,Jacqueline Kelley,Male,Grade 11,C,17,Bachelor's,Yes,10.6,100.0
+S00012,Anthony Harris,Female,Grade 11,A,15,Other,Yes,18.1,81.1
+S00013,Jessica Edwards,Female,Grade 11,B,17,High School,No,4.2,84.5
+S00014,Jody Evans,Female,Grade 9,B,13,High School,No,1.0,80.9
+S00015,Melissa Sanchez,Female,Grade 11,C,17,Master's,Yes,8.3,95.5
+S00016,Kelly Golden,Female,Grade 9,B,13,PhD,Yes,14.3,77.6
+S00017,Donna Baird,Female,Grade 9,A,14,PhD,Yes,12.1,68.5
+S00018,Jason Sherman,Male,Grade 12,B,18,Other,Yes,7.4,64.4
+S00019,John Williams,Female,Grade 11,A,16,PhD,No,15.8,73.0
+S00020,Pamela Berry,Female,Grade 11,C,16,High School,No,8.7,100.0
+S00021,Emily Dominguez,Male,Grade 10,A,14,PhD,No,9.3,93.4
+S00022,Lauren Bryant,Female,Grade 10,B,16,Other,Yes,7.0,90.7
+S00023,Theresa Wells,Female,Grade 11,C,15,PhD,No,2.8,67.9
+S00024,Amy Miles,Female,Grade 12,B,18,PhD,Yes,19.0,88.8
+S00025,Wendy Short,Male,Grade 9,A,15,Bachelor's,No,7.9,87.7
+S00026,James Barnett,Male,Grade 9,B,14,Other,Yes,10.9,100.0
+S00027,Joel Jackson,Male,Grade 9,B,14,Other,Yes,11.0,86.0
+S00028,Anthony Tate,Female,Grade 12,A,17,PhD,No,8.8,83.7
+S00029,David Myers,Female,Grade 9,A,15,PhD,No,12.0,70.7
+S00030,Angela Cole,Male,Grade 12,B,17,Master's,Yes,14.8,84.1
+S00031,Sophia Fuentes,Male,Grade 12,C,17,Other,Yes,2.4,81.3
+S00032,Diana Perry,Male,Grade 11,A,16,High School,No,16.8,84.0
+S00033,Stephen Rosario,Female,Grade 11,C,16,Bachelor's,No,6.4,81.2
+S00034,Christopher Hall,Male,Grade 11,C,16,Bachelor's,No,5.8,73.1
+S00035,John Lawrence,Male,Grade 12,C,18,Master's,Yes,5.3,82.0
+S00036,Aaron Barnes,Female,Grade 9,A,14,Other,Yes,8.9,100.0
+S00037,Keith Benton,Female,Grade 11,B,16,High School,No,15.8,86.1
+S00038,Kaylee Williamson,Male,Grade 10,A,15,Bachelor's,Yes,9.1,100.0
+S00039,Amy Lam,Male,Grade 12,C,17,High School,Yes,12.9,88.3
+S00040,Shelly Yates,Male,Grade 9,B,14,PhD,Yes,2.9,83.1
+S00041,James Garcia,Female,Grade 11,A,15,Bachelor's,Yes,13.6,91.5
+S00042,Amy Jones,Male,Grade 10,A,16,Bachelor's,Yes,6.3,89.2
+S00043,Christopher Peterson,Female,Grade 12,C,17,High School,Yes,7.6,83.0
+S00044,Aaron Hernandez,Male,Grade 9,C,14,PhD,Yes,15.2,82.0
+S00045,Jack Johnson,Male,Grade 10,A,15,Other,Yes,12.7,100.0
+S00046,Lisa Hernandez,Female,Grade 10,C,16,Bachelor's,Yes,12.7,90.5
+S00047,Gregory Diaz,Female,Grade 9,C,15,Other,No,9.7,84.9
+S00048,Samuel Kaiser,Male,Grade 10,C,14,PhD,Yes,9.8,78.3
+S00049,John Miller,Male,Grade 10,C,15,Bachelor's,No,13.5,100.0
+S00050,Grant Baker,Male,Grade 10,B,15,Other,No,8.1,81.6
+S00051,Candice Johnson,Male,Grade 12,A,17,High School,Yes,11.5,76.4
+S00052,Kelsey Thomas,Female,Grade 9,C,13,PhD,No,4.2,88.9
+S00053,Alyssa Rice,Male,Grade 11,C,17,Other,No,7.7,89.9
+S00054,Sharon Horton,Male,Grade 12,C,17,Other,No,10.6,99.3
+S00055,Jacob Jackson,Male,Grade 10,B,16,PhD,Yes,8.2,84.63053097345133
+S00056,Kim Maxwell,Male,Grade 11,A,16,Master's,Yes,11.2,82.1
+S00057,Daniel Cain,Female,Grade 9,A,14,PhD,Yes,12.3,95.6
+S00058,Dr. Renee Cardenas,Male,Grade 10,C,16,Bachelor's,Yes,10.7,72.7
+S00059,Cristina Holmes,Female,Grade 10,A,16,Master's,No,8.3,85.2
+S00060,Allen Johnson,Female,Grade 12,A,17,High School,Yes,17.0,78.5
+S00061,David Schwartz,Female,Grade 11,C,15,PhD,Yes,6.6,81.1
+S00062,Jillian Giles,Female,Grade 11,C,15,High School,Yes,10.5,91.4
+S00063,Tina Diaz MD,Male,Grade 10,A,14,Bachelor's,Yes,13.1,84.2
+S00064,Craig Harris,Female,Grade 11,A,16,PhD,No,11.4,89.9
+S00065,Stephanie Pittman,Female,Grade 10,C,14,Master's,No,11.1,94.6
+S00066,Matthew Marsh,Male,Grade 9,C,13,Master's,Yes,8.6,78.8
+S00067,Matthew Browning,Male,Grade 9,C,13,Other,No,10.8,79.8
+S00068,Nicole Woods,Female,Grade 10,A,16,High School,No,2.7,74.2
+S00069,Richard Cook,Female,Grade 11,C,16,Other,No,4.7,85.9
+S00070,Valerie Foster,Male,Grade 10,A,15,Master's,No,11.5,65.5
+S00071,Travis Hardy,Male,Grade 9,A,14,Other,No,12.0,77.9
+S00072,Cameron Hernandez,Female,Grade 10,B,15,Not Specified,Yes,5.5,79.7
+S00073,Renee Thomas,Female,Grade 11,A,15,Other,Yes,7.9,72.6
+S00074,Veronica Sandoval,Female,Grade 10,C,16,High School,Yes,6.7,82.3
+S00075,Joshua Anderson,Female,Grade 12,C,18,Other,Yes,3.9,82.2
+S00076,Wesley Santos,Male,Grade 11,C,16,Bachelor's,No,2.8,85.1
+S00077,Taylor Hamilton,Female,Grade 10,B,15,High School,No,12.8,83.1
+S00078,Samantha Clark,Female,Grade 9,C,13,High School,Yes,16.9,95.9
+S00079,Edward Allen,Female,Grade 12,C,17,High School,No,13.0,69.4
+S00080,Deanna Barnes,Male,Grade 12,A,16,Master's,Yes,13.9,97.1
+S00081,Thomas Gomez,Female,Grade 11,B,16,Bachelor's,Yes,11.6,75.7
+S00082,Kevin Strong,Male,Grade 11,A,15,PhD,Yes,4.0,100.0
+S00083,Thomas Shaw,Male,Grade 11,C,15,High School,Yes,14.4,89.8
+S00084,Kelly Smith,Male,Grade 11,A,15,PhD,Yes,12.3,78.0
+S00085,Clayton Smith,Female,Grade 9,B,13,Other,No,6.8,74.3
+S00086,Carrie Wells,Female,Grade 10,C,16,Bachelor's,No,10.8,76.8
+S00087,Kristie Nguyen,Male,Grade 11,C,17,Other,Yes,13.8,84.1
+S00088,Kristi Mueller,Male,Grade 10,C,15,High School,No,9.5,75.6
+S00089,Justin Wright,Male,Grade 9,A,13,PhD,No,12.2,94.6
+S00090,Raymond Romero,Male,Grade 12,C,17,PhD,No,12.7,71.8
+S00091,Olivia Gaines,Female,Grade 11,A,15,Other,No,11.5,80.2
+S00092,Lonnie Wagner,Female,Grade 9,C,13,Master's,Yes,14.9,88.0
+S00093,Melissa Chavez,Male,Grade 10,C,16,PhD,Yes,2.6,86.2
+S00094,Karen David,Female,Grade 12,A,17,High School,No,12.9,71.3
+S00095,Sherri Dunlap,Male,Grade 10,A,15,Other,Yes,14.6,82.4
+S00096,Justin Harding,Female,Grade 10,A,15,Not Specified,Yes,7.0,87.7
+S00097,Breanna Martinez,Female,Grade 10,C,15,PhD,Yes,6.8,95.8
+S00098,Benjamin Allen,Male,Grade 12,B,17,Master's,No,18.3,64.5
+S00099,Michael Bowers,Male,Grade 9,B,13,Other,Yes,12.5,65.9
+S00100,Brittany Moran,Female,Grade 12,B,17,High School,Yes,10.6,94.4
+S00101,Brenda Andrade,Female,Grade 9,A,14,Not Specified,No,14.1,68.2
+S00102,Colleen Cisneros,Female,Grade 11,A,17,PhD,Yes,4.6,70.6
+S00103,John Fritz,Male,Grade 9,A,15,PhD,No,13.2,81.4
+S00104,Candice Reynolds,Male,Grade 11,C,17,Master's,Yes,13.2,88.0
+S00105,Gina Gonzalez,Male,Grade 9,B,14,PhD,Yes,9.3,80.6
+S00106,Nathan Smith,Male,Grade 9,A,14,Master's,No,8.7,73.6
+S00107,Jessica Smith,Female,Grade 11,A,15,Master's,Yes,8.8,90.9
+S00108,Marcus Hunt,Male,Grade 12,B,16,Master's,Yes,7.7,89.8
+S00109,William Kramer,Female,Grade 10,A,15,Bachelor's,Yes,10.2,79.1
+S00110,Ashley Baker,Male,Grade 11,B,17,Other,No,12.4,83.1
+S00111,Richard Nelson,Male,Grade 10,C,16,PhD,Yes,17.0,86.8
+S00112,Jay Pruitt,Female,Grade 10,C,15,Bachelor's,Yes,9.1,82.8
+S00113,Deanna Hernandez,Female,Grade 12,B,17,Master's,Yes,10.1,74.6
+S00114,Laura Graves,Male,Grade 12,C,18,High School,Yes,7.0,91.8
+S00115,Anthony Watts,Male,Grade 10,C,16,Other,Yes,12.9,84.5
+S00116,Benjamin Mays,Female,Grade 10,B,16,PhD,No,7.9,83.7
+S00117,Rebecca Miller,Male,Grade 10,C,15,Master's,Yes,10.4,94.7
+S00118,Andrea Roy,Male,Grade 9,B,14,High School,Yes,14.7,89.0
+S00119,Gerald Tran,Female,Grade 12,B,17,PhD,No,8.6,96.5
+S00120,Debra Anderson,Male,Grade 11,B,16,Bachelor's,Yes,11.1,79.7
+S00121,Cynthia Rodriguez,Female,Grade 10,A,16,PhD,No,2.4,83.7
+S00122,Anthony Harris,Female,Grade 12,B,16,Bachelor's,No,10.1,97.8
+S00123,Eric Malone,Female,Grade 9,B,15,High School,No,5.3,92.4
+S00124,Jonathan Thompson,Female,Grade 9,B,14,High School,No,7.6,97.9
+S00125,Albert King,Male,Grade 10,A,14,PhD,Yes,4.4,83.9
+S00126,Nicholas Arnold,Male,Grade 9,C,14,Bachelor's,Yes,9.1,83.3
+S00127,John Michael,Female,Grade 9,C,14,Other,No,11.8,83.1
+S00128,Robert Reynolds,Male,Grade 12,C,17,Other,Yes,13.9,85.6
+S00129,Ruben Long MD,Female,Grade 10,B,14,High School,Yes,6.0,80.3
+S00130,Vickie Cooper,Female,Grade 11,B,16,PhD,No,12.5,84.8
+S00131,Michelle Fields,Male,Grade 10,C,16,Master's,Yes,13.3,97.4
+S00132,Gregory Brown,Male,Grade 9,A,15,High School,Yes,11.5,67.3
+S00133,Benjamin Yang,Female,Grade 11,A,16,PhD,No,10.3,99.6
+S00134,Christopher Miller,Female,Grade 9,C,14,PhD,No,11.2,79.8
+S00135,Sheila Lambert,Female,Grade 10,A,14,Bachelor's,No,12.6,80.0
+S00136,David Carter,Female,Grade 12,A,17,Bachelor's,No,15.6,84.9
+S00137,Christopher Griffin,Female,Grade 12,A,17,High School,No,7.1,90.0
+S00138,Vernon Kaufman,Male,Grade 12,C,18,PhD,No,13.7,91.0
+S00139,Dana Sheppard,Male,Grade 9,C,13,Bachelor's,No,8.3,79.3
+S00140,Howard Smith,Male,Grade 9,C,13,Bachelor's,Yes,13.6,61.9
+S00141,John Shaw,Female,Grade 12,B,16,Bachelor's,No,1.5,79.1
+S00142,Jonathan Smith,Male,Grade 11,A,17,High School,No,9.1,67.3
+S00143,Brandon Ross,Female,Grade 11,C,16,PhD,No,9.6,92.6
+S00144,Alexander Torres,Male,Grade 10,A,14,Master's,Yes,5.6,89.7
+S00145,Kevin Rice,Male,Grade 12,A,17,PhD,Yes,13.5,71.6
+S00146,Mary Baldwin,Female,Grade 9,A,15,Not Specified,Yes,9.9,89.9
+S00147,Jean Nguyen,Female,Grade 11,B,17,Not Specified,Yes,6.2,97.8
+S00148,Mrs. Misty Day,Female,Grade 12,A,16,High School,Yes,14.1,80.8
+S00149,Russell Mcclain,Male,Grade 11,A,16,Master's,No,10.0,100.0
+S00150,Morgan Burnett,Male,Grade 11,B,16,Master's,Yes,7.6,100.0
+S00151,Joseph Gordon,Male,Grade 11,A,16,High School,Yes,9.3,88.3
+S00152,Regina Mckenzie,Female,Grade 12,C,18,Master's,No,11.0,69.1
+S00153,Stephanie Vega,Male,Grade 12,B,17,High School,No,9.4,94.3
+S00154,Crystal Johnson,Male,Grade 11,C,16,Master's,No,15.6,84.3
+S00155,Isaac Garcia,Male,Grade 12,B,18,Bachelor's,Yes,4.0,72.5
+S00156,Kristin Burton,Male,Grade 10,B,16,Other,No,5.2,78.5
+S00157,Melanie Burns,Female,Grade 11,A,15,Master's,No,11.2,98.5
+S00158,Robert Goodman,Male,Grade 9,A,15,Bachelor's,Yes,7.5,76.4
+S00159,Kimberly Hopkins,Female,Grade 10,A,15,Other,Yes,7.6,100.0
+S00160,Norman King,Female,Grade 9,B,14,Master's,Yes,11.2,85.33849557522124
+S00161,Derek Daniel,Female,Grade 11,C,16,Bachelor's,Yes,10.9,91.4
+S00162,Patrick Daugherty,Male,Grade 10,A,15,Master's,Yes,5.4,75.9
+S00163,James Mendoza DDS,Female,Grade 9,B,14,High School,No,9.8,91.0
+S00164,Lisa Day,Male,Grade 12,A,17,PhD,Yes,14.7,68.6
+S00165,Charles King,Female,Grade 11,A,15,Bachelor's,Yes,9.0,92.8
+S00166,Elizabeth Bradley,Female,Grade 10,A,15,PhD,Yes,10.9,82.4
+S00167,Antonio Adams,Male,Grade 11,C,16,Not Specified,Yes,4.6,78.1
+S00168,Melissa Lowe,Female,Grade 9,B,14,Master's,Yes,4.2,88.2
+S00169,Jose Marshall,Male,Grade 9,C,14,PhD,No,4.2,88.9
+S00170,Bryan English,Female,Grade 11,A,15,PhD,Yes,9.5,84.0
+S00171,William Mayer,Female,Grade 12,A,18,Other,Yes,5.7,100.0
+S00172,Jimmy Wilkins,Male,Grade 10,C,16,Master's,No,7.4,70.9
+S00173,Joanna Adams,Female,Grade 12,B,16,Master's,Yes,7.6,73.8
+S00174,Tony Clark,Female,Grade 11,B,16,Bachelor's,Yes,13.1,89.2
+S00175,Brenda Warren,Female,Grade 12,C,16,PhD,Yes,7.1,100.0
+S00176,Brandi Wilkins,Male,Grade 10,B,16,Other,No,17.9,100.0
+S00177,Stacie Warner,Male,Grade 11,B,15,Other,Yes,1.0,83.0
+S00178,Steven Tucker,Female,Grade 10,C,15,Other,Yes,10.3,84.2
+S00179,Aaron Vasquez,Female,Grade 10,A,15,High School,Yes,10.3,62.0
+S00180,Eric Taylor,Female,Grade 9,B,14,Master's,No,6.9,83.0
+S00181,Eugene Larsen,Female,Grade 10,A,16,High School,Yes,14.0,91.3
+S00182,Paul Combs,Male,Grade 10,C,15,PhD,No,10.9,80.1
+S00183,Timothy Marquez,Male,Grade 10,C,15,PhD,Yes,6.9,78.5
+S00184,Donna Watson,Male,Grade 11,A,16,Not Specified,Yes,12.1,85.8
+S00185,Zachary Lawrence,Female,Grade 9,C,15,Other,Yes,1.1,79.4
+S00186,Jeffrey Hill,Female,Grade 11,C,16,PhD,Yes,3.6,90.9
+S00187,Brian Davenport,Female,Grade 12,C,18,Bachelor's,Yes,17.1,86.2
+S00188,Timothy Wright,Female,Grade 9,A,15,Other,Yes,5.2,84.8
+S00189,Jorge Lee,Female,Grade 12,A,16,Bachelor's,Yes,14.7,70.4
+S00190,Tyler Henson,Female,Grade 11,B,17,Other,Yes,12.2,84.8
+S00191,Lynn Gentry,Male,Grade 9,A,14,Other,Yes,9.8,94.3
+S00192,Kirsten Ball,Female,Grade 9,A,14,High School,No,6.2,81.9
+S00193,Nicholas Hayes,Male,Grade 9,C,15,Master's,Yes,3.9,54.2
+S00194,Maria Mitchell,Male,Grade 10,C,15,Other,Yes,9.3,84.3
+S00195,Timothy Anderson,Female,Grade 11,A,16,PhD,No,9.5,89.0
+S00196,Greg Evans,Female,Grade 10,B,15,Other,Yes,13.2,86.6
+S00197,Vanessa Green,Female,Grade 10,B,15,PhD,Yes,8.9,76.1
+S00198,Elizabeth Grant,Female,Grade 10,C,16,Bachelor's,No,13.9,68.9
+S00199,Christopher Martin,Male,Grade 11,A,16,PhD,No,12.0,85.4
+S00200,Taylor Crawford,Female,Grade 9,B,14,Master's,No,14.3,100.0
+S00201,Terrance Davies,Male,Grade 12,B,16,PhD,Yes,13.2,84.4
+S00202,Charles Lee,Male,Grade 10,A,15,Master's,Yes,11.7,70.7
+S00203,Glenn Davis,Male,Grade 11,C,16,Bachelor's,No,3.5,86.4
+S00204,David Hudson,Female,Grade 11,C,16,High School,Yes,7.2,98.4
+S00205,Nicole Gutierrez,Male,Grade 10,B,14,High School,No,8.3,91.8
+S00206,Joseph Bennett,Female,Grade 9,A,14,Other,Yes,15.2,94.9
+S00207,Antonio Ramirez,Female,Grade 10,B,15,Master's,No,3.9,76.7
+S00208,Beth Gordon,Male,Grade 12,A,17,Bachelor's,Yes,13.4,83.7
+S00209,Shari Robinson,Male,Grade 12,A,17,PhD,No,7.5,81.3
+S00210,David Ross,Male,Grade 11,A,16,Other,No,1.0,89.9
+S00211,Troy Allison,Female,Grade 12,C,16,High School,Yes,4.5,78.4
+S00212,Alison Johnson,Male,Grade 9,C,14,Bachelor's,Yes,7.1,87.9
+S00213,Stephanie Kennedy,Male,Grade 9,A,14,Bachelor's,No,8.6,73.8
+S00214,April Myers,Female,Grade 12,A,17,Other,No,9.9,70.3
+S00215,Samantha Foley,Female,Grade 11,A,17,Other,No,8.5,78.2
+S00216,Danielle Rodriguez,Female,Grade 9,B,15,High School,No,13.6,77.8
+S00217,Joseph Fleming,Male,Grade 12,A,17,Bachelor's,No,12.1,83.9
+S00218,Mindy Holland,Female,Grade 9,A,14,High School,No,6.8,89.8
+S00219,Judith Arnold,Female,Grade 11,C,16,Master's,No,11.4,90.7
+S00220,Richard Hall,Male,Grade 10,A,15,Bachelor's,Yes,8.4,88.1
+S00221,Maria Torres,Female,Grade 10,C,16,Master's,Yes,13.1,80.7
+S00222,David Fields,Female,Grade 10,B,14,High School,Yes,6.7,100.0
+S00223,Ashley Jones,Male,Grade 12,C,17,Bachelor's,No,8.5,90.3
+S00224,Lauren Hughes,Male,Grade 12,C,17,Bachelor's,No,11.8,92.8
+S00225,Kyle Smith,Male,Grade 9,A,14,Master's,Yes,1.0,95.6
+S00226,Joe Haley,Male,Grade 10,C,15,High School,Yes,6.0,79.0
+S00227,Stacey Alvarez,Male,Grade 9,C,14,Bachelor's,Yes,7.1,83.9
+S00228,David Yu,Female,Grade 9,C,14,Bachelor's,Yes,12.7,85.33849557522124
+S00229,Elizabeth Johnson,Male,Grade 9,A,13,Master's,No,1.0,100.0
+S00230,Mr. Jason Scott DDS,Male,Grade 12,A,17,Master's,Yes,11.2,81.9
+S00231,Cristina Johnson,Female,Grade 11,B,16,Master's,Yes,8.6,85.0
+S00232,Jason Fleming,Female,Grade 11,A,17,Master's,No,6.2,71.5
+S00233,Robert Stevenson,Male,Grade 9,B,13,Master's,Yes,14.3,92.2
+S00234,Christine Booker,Male,Grade 12,C,17,High School,Yes,6.7,86.0
+S00235,Robert Hall,Female,Grade 11,A,16,Master's,Yes,9.0,86.0
+S00236,Philip Phillips,Female,Grade 9,A,15,Bachelor's,Yes,10.5,90.5
+S00237,Kathleen Lopez,Female,Grade 12,C,17,Other,No,10.8,78.8
+S00238,Jason Ortega,Male,Grade 10,B,15,PhD,No,13.3,73.2
+S00239,Brianna Long,Male,Grade 10,A,14,Master's,Yes,5.3,96.8
+S00240,William Thomas,Female,Grade 11,A,15,PhD,No,6.0,89.2
+S00241,Antonio Long,Male,Grade 9,B,15,Other,Yes,13.6,95.7
+S00242,Sophia Oconnor,Male,Grade 10,B,15,Other,No,14.0,82.7
+S00243,Dr. Erin Lopez DVM,Female,Grade 9,B,15,Other,Yes,7.4,80.7
+S00244,Amanda Beck,Female,Grade 11,A,16,Other,Yes,9.4,79.3
+S00245,James Rivera,Female,Grade 10,A,15,Other,Yes,10.6,81.8
+S00246,Aaron Ramirez,Female,Grade 10,B,15,Bachelor's,No,13.1,78.8
+S00247,Tyler Martinez,Female,Grade 10,C,15,Bachelor's,No,8.0,95.2
+S00248,Christine Kelly,Male,Grade 10,B,14,Bachelor's,Yes,12.9,70.7
+S00249,Samantha Reynolds,Female,Grade 9,A,14,Master's,Yes,9.3,96.4
+S00250,John Watson,Female,Grade 11,B,15,Master's,Yes,11.1,72.1
+S00251,Cheryl Diaz,Female,Grade 10,B,16,PhD,Yes,2.5,100.0
+S00252,Amanda Jenkins,Female,Grade 10,C,15,Not Specified,Yes,8.7,89.8
+S00253,Pamela Williams,Male,Grade 12,A,18,Other,No,12.0,76.4
+S00254,Arthur Mora,Male,Grade 12,A,16,PhD,No,11.2,72.0
+S00255,Paul Roach,Female,Grade 12,B,16,PhD,No,10.7,98.1
+S00256,Dominic Rosario,Male,Grade 10,B,16,PhD,Yes,2.9,76.2
+S00257,Deborah Moran,Female,Grade 12,A,17,Master's,Yes,2.6,72.2
+S00258,Donald Smith,Female,Grade 9,B,13,High School,No,9.0,100.0
+S00259,Sydney Walters,Male,Grade 11,C,16,Other,Yes,4.8,74.5
+S00260,Allison Hall,Female,Grade 11,A,17,Other,Yes,8.7,74.3
+S00261,Tyler Finley,Female,Grade 9,C,15,PhD,Yes,16.7,72.2
+S00262,David Jordan,Male,Grade 10,C,14,Other,Yes,6.9,77.5
+S00263,Timothy White PhD,Male,Grade 11,C,17,PhD,Yes,15.8,88.1
+S00264,Samantha Mejia,Male,Grade 9,A,15,Master's,Yes,8.0,98.2
+S00265,Erin Flores,Male,Grade 11,A,17,Other,Yes,10.6,87.6
+S00266,Richard Miller,Female,Grade 10,B,15,High School,Yes,11.0,90.3
+S00267,Paul Wright,Male,Grade 10,B,15,Master's,No,5.0,75.6
+S00268,Andrew Tran,Female,Grade 12,B,17,PhD,No,5.3,86.8
+S00269,William Stephenson,Female,Grade 11,A,16,Not Specified,No,10.2,98.6
+S00270,Deborah Miller MD,Male,Grade 10,B,15,Master's,No,8.7,74.7
+S00271,Dr. Jeremy Young MD,Female,Grade 10,C,16,PhD,Yes,9.5,79.9
+S00272,Megan Adkins,Female,Grade 9,C,14,PhD,Yes,4.2,94.5
+S00273,Mary Martinez,Female,Grade 9,A,14,Other,No,11.4,66.3
+S00274,Elizabeth Bradley,Male,Grade 11,C,16,High School,No,10.7,83.2
+S00275,Oscar Gonzalez,Male,Grade 11,B,16,Bachelor's,No,9.3,89.4
+S00276,David Hernandez,Male,Grade 12,B,18,Other,Yes,6.4,93.0
+S00277,Laura Nguyen,Male,Grade 10,C,15,Bachelor's,No,6.7,85.6
+S00278,Willie Romero,Male,Grade 12,C,18,High School,Yes,12.5,73.7
+S00279,Robert Valdez,Female,Grade 9,B,14,PhD,Yes,2.2,90.7
+S00280,Ashley Wells DVM,Male,Grade 12,C,17,PhD,Yes,11.2,73.8
+S00281,Suzanne Williams,Male,Grade 10,B,14,Bachelor's,Yes,7.3,95.7
+S00282,Bryan Lopez,Female,Grade 11,B,17,Master's,No,4.3,83.2
+S00283,Lauren Conrad,Male,Grade 12,B,17,High School,Yes,11.9,100.0
+S00284,Sean Cole,Male,Grade 9,C,14,High School,No,12.6,93.9
+S00285,Richard Bautista,Male,Grade 12,B,18,Bachelor's,Yes,12.4,94.3
+S00286,Kyle Harvey,Female,Grade 11,A,16,Master's,Yes,13.0,81.6
+S00287,Jacob Thomas,Female,Grade 12,B,16,Master's,Yes,15.2,85.8
+S00288,David Greene,Female,Grade 11,B,16,Other,Yes,7.8,77.6
+S00289,Christina Smith,Female,Grade 11,A,16,Bachelor's,No,15.1,91.6
+S00290,Michael Lopez,Female,Grade 11,C,15,High School,Yes,7.1,86.5
+S00291,Dalton Pope,Female,Grade 12,C,16,PhD,Yes,8.0,83.8
+S00292,Amy Garcia,Male,Grade 11,A,17,Other,Yes,13.6,100.0
+S00293,Joshua Fowler,Female,Grade 9,C,13,Not Specified,No,11.2,97.6
+S00294,Christopher Dominguez,Female,Grade 9,C,14,High School,No,14.7,79.4
+S00295,Drew Parker,Female,Grade 10,A,14,Master's,No,12.3,100.0
+S00296,Emily Knight,Female,Grade 10,B,15,PhD,No,14.3,84.8
+S00297,Jason Lin,Male,Grade 9,B,13,PhD,Yes,13.1,81.3
+S00298,Helen Gonzalez PhD,Female,Grade 9,A,15,PhD,No,6.1,77.9
+S00299,Aaron Valenzuela,Female,Grade 9,A,14,PhD,No,11.4,90.7
+S00300,Robert Sullivan,Male,Grade 12,C,18,Bachelor's,Yes,8.9,100.0
+S00301,Julia Martin,Male,Grade 10,C,14,High School,Yes,5.4,85.2
+S00302,Juan Davidson,Male,Grade 9,A,13,Master's,Yes,2.9,66.3
+S00303,Ann Dean,Male,Grade 10,B,15,Bachelor's,No,5.3,89.6
+S00304,Jonathan Thomas,Female,Grade 9,B,14,High School,Yes,15.7,96.3
+S00305,Joseph Schaefer,Male,Grade 9,A,13,PhD,Yes,16.6,82.1
+S00306,John Ballard,Male,Grade 11,B,17,Other,No,14.5,87.3
+S00307,Christina Martinez,Female,Grade 9,B,15,PhD,No,13.8,82.7
+S00308,Vanessa Webb,Male,Grade 10,A,15,PhD,Yes,12.5,75.6
+S00309,Timothy Hughes,Female,Grade 12,B,17,Not Specified,No,9.5,80.4
+S00310,Lisa Summers,Female,Grade 11,A,15,Bachelor's,No,10.7,91.3
+S00311,Richard Walker,Female,Grade 11,C,16,PhD,No,12.9,84.3
+S00312,Ryan Calderon,Female,Grade 12,C,17,PhD,No,4.5,93.0
+S00313,Daniel Ross,Male,Grade 11,C,16,PhD,Yes,12.7,90.6
+S00314,Janet Martinez,Male,Grade 10,C,15,Other,Yes,11.5,77.5
+S00315,Nathaniel Merritt,Female,Grade 10,B,14,Other,Yes,15.8,71.8
+S00316,Justin Todd,Male,Grade 12,B,17,Master's,No,9.7,82.6
+S00317,Ryan Wilson,Female,Grade 9,C,14,Master's,Yes,9.4,97.0
+S00318,Krista Sims,Female,Grade 9,B,14,High School,Yes,5.8,91.0
+S00319,Jason Aguilar,Female,Grade 10,B,15,PhD,No,4.4,79.3
+S00320,Matthew Griffin,Male,Grade 10,A,15,Master's,Yes,14.1,82.9
+S00321,Alexander Montgomery,Female,Grade 11,C,16,Bachelor's,Yes,13.5,87.2
+S00322,David Gallagher DDS,Female,Grade 9,B,14,PhD,No,6.5,74.7
+S00323,Christopher Kennedy,Female,Grade 9,A,14,Master's,No,12.3,80.3
+S00324,Carl Jordan,Male,Grade 9,A,15,Other,Yes,9.9,88.6
+S00325,Jeremy Dixon,Female,Grade 10,B,16,Other,Yes,9.4,91.2
+S00326,Mark Miller,Male,Grade 10,B,15,PhD,Yes,15.2,84.8
+S00327,Paula Dixon,Male,Grade 9,A,14,PhD,Yes,10.7,79.1
+S00328,Jonathan Gray,Female,Grade 12,A,16,Master's,No,10.4,100.0
+S00329,Brandy Vincent,Male,Grade 11,C,17,Bachelor's,No,7.6,92.1
+S00330,Monique Briggs MD,Female,Grade 12,A,17,Bachelor's,No,1.0,100.0
+S00331,Mrs. Tina Moon,Female,Grade 9,B,13,High School,Yes,5.8,73.7
+S00332,Richard Arias,Female,Grade 11,C,16,Master's,Yes,11.4,100.0
+S00333,Gregory Avila,Female,Grade 9,A,15,High School,No,4.9,82.4
+S00334,Steven Hill,Female,Grade 12,B,16,Master's,Yes,10.5,88.6
+S00335,Briana Shaw,Male,Grade 12,B,17,High School,Yes,4.0,78.1
+S00336,Christine Baker,Male,Grade 12,C,17,Bachelor's,No,10.9,74.0
+S00337,Emma Johnson,Female,Grade 9,C,14,Not Specified,No,10.3,88.1
+S00338,Christopher Mayer,Male,Grade 9,B,15,Master's,No,2.9,83.5
+S00339,Stephanie Jackson,Female,Grade 11,A,16,Bachelor's,Yes,5.9,85.5
+S00340,Ashley Schmidt,Male,Grade 11,A,17,Not Specified,Yes,11.9,85.4
+S00341,Heather Salas,Male,Grade 10,B,16,Bachelor's,Yes,5.9,78.2
+S00342,Lauren Khan,Female,Grade 10,A,15,Master's,No,11.4,94.9
+S00343,Willie Soto,Female,Grade 10,B,16,PhD,Yes,1.0,78.6
+S00344,Robert Baker,Male,Grade 9,A,14,Other,No,12.5,84.5
+S00345,Laura Ward PhD,Male,Grade 12,B,17,Master's,Yes,7.3,96.2
+S00346,Christopher Manning,Male,Grade 12,B,16,PhD,No,8.2,78.6
+S00347,Robert King,Male,Grade 11,B,16,Bachelor's,Yes,5.3,93.4
+S00348,Victoria Willis,Female,Grade 9,B,15,High School,Yes,6.3,83.9
+S00349,Emily Smith,Female,Grade 11,A,17,Bachelor's,Yes,3.8,87.7
+S00350,Chase Jensen,Male,Grade 11,C,16,Other,Yes,8.0,88.8
+S00351,Jose Woodard,Male,Grade 10,C,14,High School,Yes,12.1,82.8
+S00352,Darren Delgado,Male,Grade 12,B,17,Other,Yes,3.2,96.4
+S00353,Aaron Kelly,Male,Grade 11,A,17,High School,Yes,12.2,95.0
+S00354,Howard Walker,Female,Grade 11,B,17,High School,No,15.6,82.1
+S00355,Leah Harris,Female,Grade 9,B,14,Bachelor's,Yes,15.2,86.9
+S00356,Karen Taylor,Female,Grade 10,C,15,Other,Yes,6.5,79.1
+S00357,Dana Hernandez,Female,Grade 9,B,13,High School,No,18.7,97.2
+S00358,Mark Savage,Male,Grade 11,C,16,PhD,No,13.6,91.3
+S00359,Jennifer Baker,Male,Grade 9,B,15,PhD,No,4.7,80.3
+S00360,Matthew Hart,Male,Grade 9,C,13,Bachelor's,Yes,16.0,82.7
+S00361,Matthew Wallace,Male,Grade 10,A,14,High School,Yes,8.0,66.4
+S00362,Morgan Wright,Male,Grade 9,C,15,Other,Yes,10.4,65.9
+S00363,Amanda Schmidt,Female,Grade 10,C,14,Bachelor's,Yes,5.0,93.7
+S00364,David Brown,Male,Grade 9,B,14,High School,Yes,15.3,80.9
+S00365,Alexandria Pierce,Female,Grade 9,A,14,Bachelor's,No,5.0,84.1
+S00366,Brenda Gonzalez,Female,Grade 10,C,15,High School,No,1.9,71.8
+S00367,Katie May,Female,Grade 12,C,16,PhD,No,7.0,84.17600000000002
+S00368,Carrie Parker,Female,Grade 9,B,14,PhD,Yes,13.5,95.5
+S00369,Anthony Preston,Male,Grade 11,B,16,Master's,Yes,7.9,78.4
+S00370,Michelle Smith,Male,Grade 10,B,15,Not Specified,Yes,10.6,92.8
+S00371,Natasha Marshall,Male,Grade 11,B,15,Bachelor's,Yes,3.4,87.7
+S00372,Jodi Perez,Female,Grade 10,B,16,High School,No,6.5,94.0
+S00373,David Williams,Female,Grade 9,A,14,Other,No,7.5,62.3
+S00374,Paul Neal,Male,Grade 9,C,13,Not Specified,Yes,18.4,89.2
+S00375,Michelle Adams,Female,Grade 10,A,15,Bachelor's,Yes,4.7,81.3
+S00376,Jessica Kramer,Female,Grade 9,A,14,PhD,Yes,10.6,100.0
+S00377,Deborah May,Male,Grade 9,C,15,Other,No,5.7,82.4
+S00378,Claire Beard,Male,Grade 11,B,16,PhD,No,15.9,75.0
+S00379,David Young,Female,Grade 10,C,15,PhD,Yes,7.8,82.3
+S00380,Theresa Reese,Female,Grade 11,C,16,High School,Yes,16.3,79.9
+S00381,Spencer Murphy,Male,Grade 10,B,16,Other,Yes,12.5,79.1
+S00382,Terry Mccoy,Female,Grade 12,A,17,Master's,Yes,11.0,87.7
+S00383,Mary Werner,Female,Grade 11,B,16,Master's,Yes,12.6,76.2
+S00384,Ryan Wolfe,Male,Grade 9,A,14,PhD,No,9.8,100.0
+S00385,Jessica Hardy,Female,Grade 9,C,14,High School,No,4.8,75.8
+S00386,Elizabeth Lewis,Male,Grade 10,C,15,Bachelor's,Yes,8.9,86.9
+S00387,Angela Bartlett,Female,Grade 10,C,14,PhD,No,10.0,84.0
+S00388,Alexander Rodriguez,Male,Grade 11,C,15,High School,Yes,13.1,70.2
+S00389,Haley Thomas,Male,Grade 12,C,17,PhD,Yes,9.7,87.3
+S00390,Andrew Schwartz,Male,Grade 11,C,17,Not Specified,Yes,13.7,87.3
+S00391,Melissa Doyle,Female,Grade 11,C,17,Other,Yes,6.6,85.5
+S00392,Kevin Cox,Female,Grade 12,C,18,PhD,Yes,8.3,96.7
+S00393,Sally Vance,Male,Grade 12,B,17,PhD,Yes,3.8,77.7
+S00394,Sean Rocha,Male,Grade 12,C,17,Master's,Yes,5.8,85.1
+S00395,Ashley Harris,Male,Grade 10,B,14,High School,No,11.8,79.8
+S00396,Andrew Abbott,Female,Grade 9,B,14,Other,Yes,14.1,85.3
+S00397,Madison Bryan,Female,Grade 12,C,17,High School,Yes,8.4,88.1
+S00398,Donna Garcia,Male,Grade 11,B,16,High School,No,8.0,81.7
+S00399,Peter Harris,Female,Grade 12,B,17,Bachelor's,No,10.1,91.5
+S00400,Jeff Smith,Female,Grade 12,B,17,Other,Yes,13.4,80.9
+S00401,Douglas Baldwin,Female,Grade 9,A,13,Master's,Yes,8.1,86.0
+S00402,Frank Maynard,Female,Grade 10,A,16,Bachelor's,No,11.7,69.9
+S00403,Sarah Montgomery,Male,Grade 11,C,16,Not Specified,Yes,10.2,87.4
+S00404,Jason Graham,Male,Grade 10,A,14,PhD,Yes,6.7,80.7
+S00405,Hannah Bush,Female,Grade 9,A,13,Master's,No,10.9,82.7
+S00406,Claire Atkins,Male,Grade 12,A,17,Bachelor's,No,9.4,83.7
+S00407,Robert Jackson,Female,Grade 12,C,17,Other,No,11.4,80.3
+S00408,Dale Gill,Male,Grade 10,B,14,High School,Yes,7.0,87.3
+S00409,April Henry,Male,Grade 9,A,15,PhD,No,13.2,92.6
+S00410,Robert Lopez MD,Male,Grade 12,A,17,Bachelor's,No,9.5,93.1
+S00411,Ronnie Green,Female,Grade 10,B,15,High School,Yes,5.4,83.1
+S00412,Diane Lewis,Male,Grade 9,B,15,High School,Yes,1.5,92.5
+S00413,Kathleen Rodriguez,Female,Grade 9,A,13,PhD,No,8.6,81.1
+S00414,Angela French,Male,Grade 9,C,13,Bachelor's,Yes,10.0,93.6
+S00415,Rachel Burton,Male,Grade 10,B,16,Master's,No,4.3,75.4
+S00416,James Foster,Female,Grade 12,C,18,High School,No,10.4,77.7
+S00417,Angelica Beasley,Female,Grade 10,C,15,PhD,No,9.2,85.6
+S00418,Daniel Baker,Female,Grade 11,B,16,High School,Yes,9.2,78.2
+S00419,Kathryn Gray,Female,Grade 10,A,14,Master's,Yes,5.6,95.0
+S00420,Cynthia Murray,Female,Grade 12,C,18,Master's,Yes,16.5,85.3
+S00421,Nicole Mullins,Male,Grade 12,C,18,Master's,No,8.2,90.5
+S00422,Hannah Murphy,Male,Grade 10,B,15,Bachelor's,Yes,7.0,91.6
+S00423,Ryan Bates,Female,Grade 12,A,17,Bachelor's,No,16.2,85.1
+S00424,Carolyn Gonzales,Male,Grade 10,C,15,Other,Yes,3.2,100.0
+S00425,Lauren Martinez,Female,Grade 10,C,15,Bachelor's,Yes,17.8,92.0
+S00426,Stephen Young,Male,Grade 11,B,17,Other,No,11.0,79.5
+S00427,Eric Warner,Female,Grade 10,B,15,PhD,Yes,8.0,100.0
+S00428,Brittney Moore,Female,Grade 10,C,16,Other,No,9.8,89.5
+S00429,Gabriel Boyd,Male,Grade 11,C,16,Bachelor's,Yes,11.4,65.7
+S00430,Garrett Lopez,Male,Grade 9,C,14,PhD,Yes,13.7,83.2
+S00431,Monica Garcia,Male,Grade 9,C,15,High School,Yes,12.7,100.0
+S00432,Ashley Cruz,Female,Grade 10,A,14,Not Specified,Yes,11.8,81.3
+S00433,Dr. Morgan Graham,Female,Grade 11,C,16,High School,Yes,14.1,87.0
+S00434,Mark Rodriguez,Male,Grade 10,B,16,Master's,No,5.3,70.6
+S00435,James Johnson,Female,Grade 11,B,16,Master's,No,12.4,64.5
+S00436,Richard Steele,Female,Grade 10,A,15,PhD,No,7.4,84.8
+S00437,Mackenzie Ford,Female,Grade 9,C,15,Master's,Yes,7.7,77.7
+S00438,Larry Sullivan,Female,Grade 9,A,14,High School,Yes,8.7,85.33849557522124
+S00439,Susan Jordan,Male,Grade 12,A,17,Bachelor's,Yes,15.6,80.1
+S00440,Nicole Fisher,Male,Grade 12,C,17,Other,No,6.7,88.2
+S00441,Nathan Beard,Female,Grade 10,C,15,PhD,No,14.8,79.2
+S00442,Melissa Phelps,Male,Grade 11,A,16,High School,No,11.2,89.5
+S00443,Margaret Gibson,Male,Grade 9,A,14,Bachelor's,Yes,16.3,92.2
+S00444,Mark Garcia,Male,Grade 11,C,17,Other,Yes,7.0,72.8
+S00445,Richard Marquez,Male,Grade 10,B,16,PhD,Yes,12.0,84.63053097345133
+S00446,Danielle Henderson,Female,Grade 11,C,16,PhD,Yes,7.3,81.2
+S00447,Marc Ortiz,Male,Grade 10,B,15,Bachelor's,Yes,12.8,77.4
+S00448,Tara White,Male,Grade 10,C,15,High School,Yes,7.9,83.6
+S00449,Paula Price,Female,Grade 10,B,15,Master's,Yes,5.8,97.6
+S00450,William Johnson MD,Female,Grade 10,A,15,Bachelor's,No,20.4,72.4
+S00451,Richard Shepard,Female,Grade 9,C,14,Master's,Yes,7.8,81.3
+S00452,Ashley Andrews,Male,Grade 10,C,15,Master's,No,9.5,77.7
+S00453,Michelle Hunt,Female,Grade 9,C,14,Bachelor's,No,13.0,92.8
+S00454,Sandra Boyd,Male,Grade 12,B,17,Not Specified,Yes,8.9,84.17600000000002
+S00455,Travis Clark,Male,Grade 11,B,16,Master's,Yes,11.1,70.1
+S00456,Jenna Farmer,Female,Grade 10,A,14,Bachelor's,Yes,14.3,100.0
+S00457,William Kelly,Female,Grade 11,B,16,Bachelor's,No,13.2,83.3
+S00458,Donald Ross,Male,Grade 9,A,15,High School,Yes,9.8,81.1
+S00459,Jason Fisher,Female,Grade 11,C,17,PhD,Yes,8.7,72.7
+S00460,Heather Baker,Female,Grade 12,A,16,Master's,Yes,9.3,86.4
+S00461,Patrick Case,Male,Grade 11,C,15,High School,Yes,17.5,92.7
+S00462,Colleen Solis,Female,Grade 12,A,17,High School,Yes,8.8,98.2
+S00463,Daniel Anderson,Female,Grade 11,C,16,Master's,Yes,7.4,77.7
+S00464,Rhonda Walters,Male,Grade 10,B,15,Master's,No,10.1,75.2
+S00465,Justin Perez,Male,Grade 10,A,16,High School,Yes,10.7,89.2
+S00466,Heather Fowler,Female,Grade 10,B,15,Master's,Yes,10.6,86.9
+S00467,Rose Mcdonald,Male,Grade 9,A,15,PhD,Yes,7.0,83.7
+S00468,Joshua Martinez,Female,Grade 9,A,14,Master's,Yes,14.2,100.0
+S00469,Heather Jefferson,Female,Grade 9,A,13,High School,Yes,6.4,75.9
+S00470,James King,Male,Grade 12,B,17,Bachelor's,Yes,10.1,79.1
+S00471,Cody Smith,Male,Grade 12,B,17,Other,Yes,14.1,97.6
+S00472,Diana Sanchez,Male,Grade 10,B,16,PhD,Yes,14.4,95.7
+S00473,John Patterson,Male,Grade 10,B,14,Master's,No,12.9,96.1
+S00474,Mary Cox,Female,Grade 11,C,17,Bachelor's,No,9.5,89.5
+S00475,Sarah Brown,Male,Grade 11,B,16,PhD,No,9.5,67.6
+S00476,Susan Bowers,Female,Grade 9,A,15,Not Specified,No,7.8,100.0
+S00477,Ronald Schultz,Female,Grade 10,C,14,Bachelor's,Yes,14.1,78.7
+S00478,Adam Lynn,Male,Grade 10,A,15,High School,Yes,8.1,85.8
+S00479,Danielle Garcia,Female,Grade 10,C,15,Other,No,12.5,100.0
+S00480,David Parsons,Male,Grade 12,A,16,PhD,No,7.7,92.6
+S00481,Christian Strong,Male,Grade 9,B,13,Other,No,11.5,90.0
+S00482,Carol Vance,Female,Grade 9,B,14,Other,Yes,14.6,92.8
+S00483,Rachael Barnett,Male,Grade 12,A,16,PhD,Yes,10.7,96.3
+S00484,Rachel Roberson,Female,Grade 10,A,15,PhD,Yes,5.4,91.9
+S00485,Michael Schmidt,Male,Grade 11,A,15,Other,Yes,12.7,91.4
+S00486,Jessica Andrade,Male,Grade 10,C,15,Bachelor's,No,6.9,81.1
+S00487,Deborah Young,Female,Grade 11,C,15,Master's,No,5.1,84.4
+S00488,Johnny Brown,Female,Grade 9,A,14,PhD,Yes,11.2,88.4
+S00489,Charles Henry,Female,Grade 9,C,14,Other,Yes,10.2,75.5
+S00490,Mr. Scott Smith PhD,Male,Grade 9,A,14,PhD,Yes,14.3,95.7
+S00491,Justin Ortega,Female,Grade 9,C,13,PhD,Yes,9.4,95.1
+S00492,Jaime Barnes,Female,Grade 9,A,14,PhD,Yes,8.4,81.6
+S00493,Angela Walsh,Female,Grade 10,C,15,PhD,Yes,19.4,90.9
+S00494,Alyssa Lynch,Female,Grade 9,A,15,Other,No,16.3,99.1
+S00495,Tara Rivera,Male,Grade 12,A,18,PhD,Yes,3.5,98.5
+S00496,Ms. Kari Merritt,Female,Grade 10,C,14,Master's,Yes,8.3,83.0
+S00497,Nathan Garrett,Male,Grade 11,C,16,Other,Yes,16.8,97.5
+S00498,Scott Diaz,Male,Grade 9,A,15,Master's,No,10.2,78.4
+S00499,Joseph Townsend,Female,Grade 12,B,17,Other,Yes,8.0,90.6
+S00500,Jeffrey Henderson,Male,Grade 12,B,18,Other,Yes,7.3,84.17600000000002
+S00501,Samantha Carter,Male,Grade 9,C,14,Master's,No,6.4,93.8
+S00502,Jennifer Gordon,Male,Grade 12,B,17,Master's,Yes,10.3,96.4
+S00503,Jonathan Proctor,Male,Grade 10,C,14,Bachelor's,No,16.2,92.5
+S00504,Rebecca Rivera,Male,Grade 12,C,17,Bachelor's,Yes,6.7,78.3
+S00505,Edwin Willis,Male,Grade 10,C,15,Master's,Yes,5.9,89.3
+S00506,Rachel Williams,Female,Grade 10,B,15,Master's,Yes,9.5,77.7
+S00507,Stacey Gardner,Female,Grade 12,C,17,Master's,No,5.0,86.6
+S00508,Eric Smith,Male,Grade 10,A,16,PhD,Yes,12.3,81.2
+S00509,Thomas Franklin,Female,Grade 12,B,16,Bachelor's,No,2.2,98.4
+S00510,Rachel Browning,Female,Grade 11,C,16,High School,Yes,13.5,98.0
+S00511,Lisa Sims,Male,Grade 10,C,15,Other,No,4.1,74.2
+S00512,Linda Becker,Female,Grade 11,B,17,High School,No,8.3,89.2
+S00513,Michael Ellis,Male,Grade 12,B,17,Other,Yes,13.4,86.4
+S00514,Ashley White,Female,Grade 9,A,13,Bachelor's,Yes,10.6,81.3
+S00515,Raymond Sloan,Female,Grade 9,B,14,Other,Yes,13.5,89.7
+S00516,Jackie Carson,Male,Grade 9,A,14,Other,No,16.8,100.0
+S00517,Kristina Scott,Male,Grade 9,A,14,Bachelor's,No,9.1,87.4
+S00518,Javier Flores,Female,Grade 9,A,13,Master's,Yes,12.6,100.0
+S00519,Martin Peck,Female,Grade 9,A,13,PhD,Yes,5.6,89.3
+S00520,Keith Williams,Female,Grade 12,C,18,High School,Yes,6.9,92.8
+S00521,Robert Johnston,Female,Grade 9,C,15,Master's,No,4.7,80.4
+S00522,Jill Smith,Male,Grade 12,A,17,High School,No,10.2,79.8
+S00523,Kevin Pace,Female,Grade 12,C,16,Bachelor's,Yes,6.4,70.1
+S00524,Mrs. Jennifer Garcia,Male,Grade 10,A,15,PhD,Yes,5.0,84.63053097345133
+S00525,Christy Hernandez,Male,Grade 11,C,16,Bachelor's,No,6.7,72.5
+S00526,Aaron Sutton,Female,Grade 11,C,16,Other,No,12.4,71.0
+S00527,Vincent Davis,Female,Grade 12,C,17,Bachelor's,Yes,13.1,75.1
+S00528,Betty Smith,Female,Grade 11,A,16,Bachelor's,Yes,5.2,94.2
+S00529,Dana Gross,Male,Grade 10,B,15,Not Specified,No,8.1,85.4
+S00530,Anthony Schroeder,Male,Grade 9,C,14,Master's,No,8.7,73.7
+S00531,Savannah Blair,Male,Grade 11,C,16,Other,No,12.8,82.6
+S00532,Mark Fletcher,Male,Grade 9,B,15,Bachelor's,Yes,5.6,95.2
+S00533,Timothy King,Female,Grade 11,B,15,High School,Yes,12.1,81.0
+S00534,Michelle Smith,Female,Grade 9,A,14,Not Specified,No,1.0,96.7
+S00535,Matthew Roth,Female,Grade 10,C,16,Bachelor's,Yes,9.3,97.7
+S00536,Eric Blair,Male,Grade 9,B,15,Bachelor's,Yes,8.3,100.0
+S00537,Scott Tucker,Male,Grade 10,B,16,Master's,Yes,10.2,76.7
+S00538,Jacob Andrews,Male,Grade 11,B,16,PhD,No,10.1,96.7
+S00539,Michael Thomas,Female,Grade 11,A,16,High School,Yes,12.7,61.5
+S00540,Heidi Newman,Male,Grade 12,A,18,Bachelor's,Yes,6.1,68.9
+S00541,Jennifer Cruz,Female,Grade 9,A,15,Bachelor's,Yes,2.7,73.4
+S00542,Theresa Mueller,Female,Grade 12,A,16,Bachelor's,No,6.1,72.5
+S00543,Ebony Brown,Female,Grade 9,A,14,High School,Yes,9.8,78.9
+S00544,Michele Wilcox,Female,Grade 10,B,15,PhD,Yes,4.1,81.7
+S00545,Larry Madden,Male,Grade 11,A,15,High School,Yes,13.9,83.2
+S00546,Lindsay Parker,Male,Grade 10,C,14,High School,No,10.5,94.5
+S00547,Stephen Bennett,Male,Grade 9,B,13,PhD,No,13.6,91.2
+S00548,Lindsay Kemp,Female,Grade 10,C,15,Other,Yes,16.8,98.6
+S00549,Diane Smith,Male,Grade 10,C,16,High School,Yes,8.9,81.8
+S00550,Jay Willis,Male,Grade 11,A,16,Bachelor's,No,16.2,99.7
+S00551,Stacy Williams,Female,Grade 9,B,13,Bachelor's,Yes,1.0,100.0
+S00552,Robin Camacho,Female,Grade 9,B,14,High School,Yes,1.0,82.8
+S00553,Denise Rosales,Female,Grade 12,C,18,Master's,Yes,10.2,92.3
+S00554,Melinda Mcintyre,Female,Grade 12,B,18,Bachelor's,Yes,9.4,85.5
+S00555,Bradley Spencer,Female,Grade 12,B,16,Bachelor's,No,8.8,98.0
+S00556,Christina Christensen,Female,Grade 11,C,16,High School,No,12.2,95.3
+S00557,Cynthia Lawson,Male,Grade 9,C,13,PhD,No,11.9,88.6
+S00558,Julie Clark,Female,Grade 11,C,16,PhD,Yes,5.6,86.1
+S00559,Paul Conner,Female,Grade 9,B,15,Bachelor's,Yes,12.9,92.2
+S00560,Brandon Drake,Male,Grade 12,B,17,Other,Yes,12.9,83.6
+S00561,Crystal Riley,Male,Grade 11,A,16,Master's,No,4.9,94.0
+S00562,Stacey Boyd,Female,Grade 12,C,18,Other,Yes,8.2,83.6
+S00563,Kevin Lopez,Male,Grade 10,A,15,Other,No,11.3,75.9
+S00564,Christopher Haynes,Male,Grade 10,C,15,Bachelor's,No,8.3,76.6
+S00565,Justin Powell,Female,Grade 10,C,14,Master's,Yes,11.4,87.5
+S00566,Brittany Williams,Female,Grade 12,B,17,Master's,Yes,18.9,88.2
+S00567,Jacqueline Rodriguez DDS,Female,Grade 12,A,17,PhD,Yes,11.0,80.0
+S00568,Brooke Harper,Female,Grade 9,B,15,High School,Yes,11.9,72.9
+S00569,Joseph Smith,Female,Grade 12,C,17,Other,No,14.9,96.5
+S00570,William Cline,Male,Grade 10,A,15,Not Specified,Yes,8.9,78.6
+S00571,Mr. Dennis Maxwell,Female,Grade 11,C,16,High School,No,9.6,97.6
+S00572,Travis Saunders,Female,Grade 10,A,15,Master's,Yes,6.1,94.6
+S00573,Tracey King,Female,Grade 11,B,17,High School,Yes,14.1,98.8
+S00574,Curtis White,Male,Grade 12,A,17,Other,Yes,6.8,89.6
+S00575,Anthony Grant,Female,Grade 11,A,15,Master's,Yes,10.6,83.4
+S00576,Judy Valentine,Female,Grade 12,B,18,Other,Yes,9.6,87.6
+S00577,Amy George,Male,Grade 10,C,15,High School,No,10.8,82.8
+S00578,Bryan Chung,Male,Grade 10,B,16,PhD,Yes,2.0,99.0
+S00579,Justin Davidson,Female,Grade 12,C,16,High School,Yes,3.8,71.3
+S00580,Mckenzie Long,Female,Grade 12,B,18,Bachelor's,Yes,3.0,78.1
+S00581,Christopher Sheppard,Female,Grade 9,B,13,Bachelor's,Yes,10.4,85.33849557522124
+S00582,Courtney Johnson MD,Male,Grade 10,B,15,Other,No,7.3,84.63053097345133
+S00583,Steven Conway,Female,Grade 11,B,16,High School,Yes,10.7,86.6
+S00584,Amber Hartman,Female,Grade 9,A,14,Other,Yes,7.1,88.3
+S00585,Maria Duke,Male,Grade 12,A,18,High School,No,4.1,91.5
+S00586,Charles Fischer,Male,Grade 12,C,16,Bachelor's,No,1.0,97.5
+S00587,Megan Evans,Male,Grade 11,B,15,Bachelor's,Yes,5.2,79.1
+S00588,Norma Garcia,Female,Grade 11,C,17,Master's,Yes,4.1,92.9
+S00589,David Martinez,Female,Grade 11,C,17,High School,Yes,3.8,100.0
+S00590,Mr. David Thomas,Male,Grade 11,B,17,Other,No,11.8,100.0
+S00591,Alexandria Love,Male,Grade 11,B,16,Other,Yes,11.7,85.3
+S00592,Andrew Pennington,Female,Grade 11,B,16,Master's,No,13.6,100.0
+S00593,Timothy Delacruz,Female,Grade 11,A,15,Master's,No,14.8,62.7
+S00594,Brenda West,Male,Grade 9,C,14,High School,Yes,3.5,87.3
+S00595,Timothy Kirby,Female,Grade 11,A,16,Other,Yes,5.2,92.6
+S00596,Jodi Morgan,Female,Grade 12,B,17,High School,Yes,10.9,86.8
+S00597,Karen Fuller,Male,Grade 10,B,14,Other,Yes,12.6,78.5
+S00598,Daniel Brown,Male,Grade 12,A,17,PhD,No,10.8,74.8
+S00599,Kristen Thomas,Female,Grade 10,C,15,Bachelor's,No,9.3,79.5
+S00600,Deborah Jenkins,Male,Grade 10,C,15,High School,Yes,10.4,100.0
+S00601,Devin Franco,Male,Grade 9,B,14,PhD,No,9.5,74.1
+S00602,Christopher Henry,Male,Grade 12,A,17,High School,No,10.1,77.3
+S00603,Steven Wilson,Female,Grade 10,B,15,Not Specified,No,10.3,86.6
+S00604,Amy Jacobson,Female,Grade 10,B,15,Not Specified,Yes,7.8,85.8
+S00605,Christine Woods,Male,Grade 10,B,15,Master's,Yes,14.2,89.5
+S00606,David Harris,Male,Grade 10,C,15,Not Specified,Yes,9.8,78.8
+S00607,William Bolton,Female,Grade 12,B,17,High School,Yes,15.0,85.6
+S00608,Anne Roberts,Male,Grade 10,C,15,High School,Yes,7.1,95.8
+S00609,Amy Barber,Male,Grade 12,A,17,Other,Yes,4.0,85.7
+S00610,William Smith,Male,Grade 9,A,14,Other,Yes,10.1,75.3
+S00611,Glenda Taylor,Male,Grade 11,A,16,Bachelor's,No,13.8,85.12707423580785
+S00612,Ronnie Rose,Female,Grade 10,C,15,Master's,Yes,4.6,81.9
+S00613,Jeffrey Barr,Male,Grade 12,B,17,Bachelor's,Yes,9.3,84.17600000000002
+S00614,Kenneth Taylor,Male,Grade 9,B,15,High School,No,10.6,89.2
+S00615,Randy Dawson,Female,Grade 9,A,13,High School,Yes,12.6,92.2
+S00616,Bobby Miller,Male,Grade 9,B,14,High School,Yes,8.2,93.4
+S00617,Kathleen Hill,Male,Grade 11,C,15,Master's,Yes,8.0,95.0
+S00618,Logan Zimmerman,Female,Grade 9,C,14,High School,Yes,17.4,85.8
+S00619,Lauren Harris,Male,Grade 9,A,14,Other,Yes,5.3,88.6
+S00620,Nicholas Russell,Female,Grade 9,B,13,Other,Yes,14.0,99.9
+S00621,Amy Cochran,Male,Grade 11,B,16,Bachelor's,Yes,10.8,96.4
+S00622,Ryan Lin,Male,Grade 10,C,14,High School,No,9.1,88.5
+S00623,Alan Kent MD,Male,Grade 9,B,14,High School,No,16.1,78.0
+S00624,Deborah Lopez,Female,Grade 10,A,16,PhD,No,8.1,81.3
+S00625,Holly Martin,Male,Grade 9,B,14,Bachelor's,Yes,17.4,80.6
+S00626,Kurt Smith,Male,Grade 10,C,14,Other,No,8.5,93.8
+S00627,Jill Robertson,Male,Grade 11,A,16,Master's,Yes,12.0,84.5
+S00628,Miguel Velasquez,Female,Grade 11,A,16,High School,No,3.6,93.8
+S00629,Erica Dawson,Female,Grade 11,B,16,Bachelor's,Yes,9.1,94.0
+S00630,Paul Brown,Female,Grade 10,A,15,Bachelor's,No,8.4,78.1
+S00631,Tiffany Simpson,Female,Grade 10,C,14,High School,No,17.0,92.9
+S00632,Kerry Medina,Female,Grade 12,A,17,High School,Yes,12.2,86.5
+S00633,Walter Walker,Male,Grade 9,A,15,High School,No,12.0,76.9
+S00634,Brian King,Male,Grade 11,C,17,Not Specified,No,4.0,93.2
+S00635,Amanda Davis,Female,Grade 10,B,16,Other,No,13.2,79.9
+S00636,Chloe Smith,Female,Grade 10,B,15,Other,No,8.5,67.4
+S00637,Laura Mills,Female,Grade 9,A,14,Bachelor's,No,3.2,91.0
+S00638,Ashley Kane,Female,Grade 10,C,16,Other,No,10.2,81.0
+S00639,Amber Martinez,Female,Grade 9,B,14,PhD,No,4.9,93.9
+S00640,Jonathan Ramirez Jr.,Male,Grade 12,A,17,Other,No,11.2,96.1
+S00641,Chad Vargas,Male,Grade 12,B,16,High School,Yes,14.7,97.0
+S00642,Bridget Berry,Female,Grade 12,B,18,Bachelor's,No,11.9,88.4
+S00643,Carly Mckenzie,Male,Grade 11,C,17,PhD,Yes,4.6,67.6
+S00644,Jasmine Fisher,Female,Grade 9,B,14,Bachelor's,Yes,8.6,74.9
+S00645,Kelly Foster,Male,Grade 12,B,16,PhD,Yes,2.9,94.3
+S00646,Paula Morgan,Female,Grade 10,B,15,Master's,Yes,4.7,81.8
+S00647,George Graham,Female,Grade 10,A,16,Master's,No,15.9,69.4
+S00648,Dr. Susan Briggs,Male,Grade 12,B,17,PhD,No,16.5,86.0
+S00649,Amy Holmes,Male,Grade 9,A,14,PhD,Yes,6.3,96.8
+S00650,Taylor Wright,Female,Grade 11,C,17,Bachelor's,No,18.3,66.5
+S00651,Mark Diaz,Female,Grade 11,C,16,PhD,Yes,5.4,85.12707423580785
+S00652,Andrea Hamilton,Female,Grade 11,B,17,Other,Yes,10.5,91.9
+S00653,Alisha Taylor,Female,Grade 9,C,13,High School,Yes,8.6,78.3
+S00654,Paula Giles,Female,Grade 9,C,14,Other,Yes,10.3,86.6
+S00655,Rhonda Wilkerson,Female,Grade 12,A,16,Master's,Yes,8.6,92.6
+S00656,Amanda May,Male,Grade 10,A,15,Not Specified,No,12.4,81.6
+S00657,Michael Hill,Male,Grade 11,C,15,PhD,Yes,14.4,88.1
+S00658,Tammy Howell,Male,Grade 12,C,18,PhD,No,9.6,82.5
+S00659,Joseph Hamilton,Female,Grade 11,C,17,High School,Yes,16.0,73.4
+S00660,Donna Torres,Male,Grade 11,A,15,Bachelor's,Yes,10.8,71.1
+S00661,Barbara Wheeler,Male,Grade 11,C,15,Other,No,11.3,76.1
+S00662,Kayla Adams,Female,Grade 11,B,16,Master's,No,3.4,92.4
+S00663,Joseph Hernandez,Male,Grade 11,B,17,PhD,No,3.0,82.9
+S00664,Carlos Carter,Female,Grade 9,C,14,PhD,Yes,8.2,99.0
+S00665,Dwayne Sanchez,Male,Grade 12,B,18,Other,Yes,7.2,69.2
+S00666,Joshua Franco,Male,Grade 12,C,17,High School,No,16.0,98.1
+S00667,Laura Santos,Female,Grade 10,B,16,High School,No,6.9,97.7
+S00668,Michael Murray,Female,Grade 11,B,17,Other,No,16.5,83.5
+S00669,Lisa Harrison,Male,Grade 11,C,15,High School,Yes,8.7,77.7
+S00670,David Walker,Female,Grade 11,B,16,High School,Yes,5.3,75.5
+S00671,Janet Willis,Female,Grade 9,C,13,Not Specified,No,12.5,97.1
+S00672,Harold Atkins,Male,Grade 10,C,14,PhD,No,12.3,89.5
+S00673,Justin Henry,Female,Grade 12,C,18,Master's,Yes,16.0,95.2
+S00674,William Phillips,Male,Grade 11,A,17,Master's,Yes,8.6,84.9
+S00675,Caitlin Jones,Female,Grade 10,A,16,High School,No,14.3,74.8
+S00676,Jessica Brown,Male,Grade 9,C,15,Bachelor's,No,4.0,79.9
+S00677,Jeremiah Moss,Male,Grade 11,C,16,Other,Yes,10.1,82.3
+S00678,Danny Chung,Male,Grade 9,B,15,Master's,No,14.0,93.3
+S00679,Brittany Rogers,Female,Grade 10,C,15,High School,No,6.8,77.7
+S00680,Michael Jensen,Male,Grade 11,C,16,High School,No,5.2,81.7
+S00681,Samantha Holmes,Male,Grade 11,C,15,High School,Yes,11.8,83.9
+S00682,Natalie Malone,Male,Grade 11,A,16,PhD,Yes,3.5,85.4
+S00683,Richard Erickson,Male,Grade 11,C,15,High School,No,15.1,73.1
+S00684,Bethany Pitts,Female,Grade 12,A,17,Master's,Yes,13.0,74.9
+S00685,Ralph Willis,Male,Grade 10,A,14,Bachelor's,Yes,8.7,91.3
+S00686,Dr. Kenneth Butler DDS,Female,Grade 10,A,14,Master's,Yes,10.8,84.63053097345133
+S00687,Lisa Gray,Male,Grade 9,C,15,Bachelor's,Yes,9.3,76.1
+S00688,Jimmy Sharp,Female,Grade 9,B,14,High School,No,7.1,86.1
+S00689,James Peters,Male,Grade 12,C,18,Bachelor's,Yes,8.8,82.7
+S00690,Frank Cobb,Male,Grade 11,C,16,Master's,Yes,9.2,72.6
+S00691,Kathryn Wallace,Male,Grade 10,A,15,Bachelor's,Yes,2.7,78.6
+S00692,Eric Thomas,Female,Grade 11,A,15,Other,No,8.9,81.6
+S00693,Lauren Miller,Female,Grade 9,A,13,Other,Yes,1.8,79.0
+S00694,Erica Bridges,Female,Grade 11,C,16,Master's,No,12.7,92.8
+S00695,Tina Harris,Male,Grade 11,A,16,PhD,No,11.3,91.5
+S00696,Thomas Smith,Female,Grade 9,C,14,High School,No,10.5,72.4
+S00697,Karl Crawford,Female,Grade 10,B,14,Master's,Yes,18.8,75.7
+S00698,Patricia Ryan,Male,Grade 11,B,16,Other,No,12.7,79.8
+S00699,Ms. Kelly Jennings MD,Female,Grade 12,A,16,Bachelor's,Yes,5.3,69.5
+S00700,Kurt Bell,Female,Grade 11,C,17,Bachelor's,No,12.8,79.6
+S00701,Megan Fox,Male,Grade 12,A,17,Other,Yes,11.2,90.5
+S00702,James Morales,Male,Grade 12,A,16,PhD,No,14.5,66.5
+S00703,Laura Hobbs,Male,Grade 9,A,14,Other,No,16.5,75.7
+S00704,Katelyn Alexander,Male,Grade 12,B,17,Master's,Yes,13.3,100.0
+S00705,Whitney Cooper,Male,Grade 12,A,17,Bachelor's,No,5.0,94.9
+S00706,Rose Jackson,Female,Grade 12,B,16,PhD,No,10.9,100.0
+S00707,William Mckenzie,Male,Grade 10,B,16,PhD,No,6.6,95.0
+S00708,Ashley Kline,Female,Grade 10,A,14,Bachelor's,No,5.3,84.3
+S00709,Samantha Branch,Female,Grade 10,A,15,High School,No,10.1,82.6
+S00710,Jennifer Moore,Male,Grade 10,A,14,PhD,No,15.6,87.6
+S00711,Jorge Wagner,Male,Grade 9,B,14,High School,No,11.0,89.8
+S00712,Clarence Mccoy,Male,Grade 12,B,16,PhD,Yes,18.0,85.4
+S00713,Heather Chaney,Male,Grade 9,C,14,Other,Yes,14.8,79.2
+S00714,Amanda Jenkins,Female,Grade 11,A,15,High School,No,6.5,65.4
+S00715,Elizabeth Vazquez,Male,Grade 9,C,13,High School,Yes,9.4,89.1
+S00716,Eric Wilkinson,Female,Grade 11,B,16,High School,No,20.3,100.0
+S00717,Mary Gonzalez,Female,Grade 10,C,15,PhD,Yes,5.7,69.8
+S00718,Mr. Derek Lucas MD,Male,Grade 9,C,14,High School,Yes,17.0,83.6
+S00719,Laura Jenkins MD,Male,Grade 9,C,13,High School,No,11.3,96.4
+S00720,Peter Rodriguez,Female,Grade 11,B,16,Bachelor's,Yes,6.6,70.9
+S00721,Christopher Mills,Female,Grade 12,C,16,High School,No,3.9,58.2
+S00722,Lisa Drake,Male,Grade 9,A,14,Other,No,13.2,89.3
+S00723,Adam Townsend,Female,Grade 12,B,17,High School,No,10.4,72.0
+S00724,Mike Gomez,Male,Grade 9,A,14,PhD,No,10.7,100.0
+S00725,Derek Garcia,Female,Grade 9,A,14,Master's,Yes,12.5,82.0
+S00726,Lauren Bailey,Male,Grade 11,B,15,Bachelor's,Yes,10.3,90.3
+S00727,James Brown,Female,Grade 12,A,17,Master's,No,8.3,79.7
+S00728,Lauren Moyer,Female,Grade 10,A,15,Bachelor's,Yes,7.8,86.0
+S00729,Manuel Wright,Male,Grade 11,B,16,Master's,No,13.6,98.4
+S00730,Timothy Bond,Male,Grade 9,C,14,PhD,Yes,18.1,95.9
+S00731,Steven Cabrera,Male,Grade 11,B,17,Bachelor's,Yes,15.7,100.0
+S00732,Lance Choi,Male,Grade 10,C,15,PhD,No,9.2,88.8
+S00733,Travis Sanchez MD,Male,Grade 9,C,13,Master's,Yes,7.3,100.0
+S00734,Connie Parker,Male,Grade 12,C,17,Other,No,6.5,78.9
+S00735,Kari Sparks,Male,Grade 12,C,17,PhD,No,11.7,87.2
+S00736,Christopher Howard,Female,Grade 10,B,14,Bachelor's,No,9.1,95.3
+S00737,Wesley Roberts,Male,Grade 11,C,15,PhD,No,11.3,67.7
+S00738,Ashley Ferguson,Male,Grade 11,A,15,High School,No,10.1,94.8
+S00739,Jamie Jones,Male,Grade 11,A,17,Other,No,12.3,83.7
+S00740,Roger Bell,Male,Grade 11,B,16,Master's,No,9.8,99.4
+S00741,Corey Campbell,Male,Grade 12,B,16,Not Specified,Yes,7.8,70.8
+S00742,Andrew Beck,Male,Grade 11,B,16,High School,Yes,2.8,83.4
+S00743,Christopher Mccarthy,Female,Grade 10,B,14,Bachelor's,Yes,6.9,92.7
+S00744,Derrick Conley,Male,Grade 9,A,14,Master's,No,10.8,90.1
+S00745,Jeremy Huff,Male,Grade 10,A,14,PhD,Yes,16.5,81.9
+S00746,Caitlin Gomez,Male,Grade 11,C,16,High School,No,7.3,79.4
+S00747,Jamie Mullen,Male,Grade 9,B,14,Master's,Yes,13.4,87.9
+S00748,Trevor Wagner,Male,Grade 11,C,16,Master's,Yes,6.1,85.0
+S00749,Jesse Anderson,Male,Grade 11,A,16,Master's,No,12.4,91.9
+S00750,Debbie Lam,Male,Grade 12,A,17,PhD,No,9.1,100.0
+S00751,Isabel Sanchez,Female,Grade 11,A,15,High School,Yes,7.7,87.1
+S00752,Christy Brennan,Female,Grade 9,C,14,Master's,No,10.3,70.1
+S00753,Jose Daniels,Female,Grade 9,B,13,PhD,Yes,5.9,93.5
+S00754,Raymond Cruz,Female,Grade 12,A,18,Bachelor's,Yes,5.3,78.3
+S00755,Latoya Collins,Female,Grade 10,B,15,High School,Yes,7.5,98.4
+S00756,Brandon Thompson,Female,Grade 11,B,16,Other,Yes,6.5,90.8
+S00757,Erica Bates,Male,Grade 9,A,14,Other,Yes,7.5,85.8
+S00758,Justin Ward,Male,Grade 12,A,16,Bachelor's,No,10.3,61.5
+S00759,Elizabeth Jones,Female,Grade 10,C,14,PhD,Yes,1.7,90.3
+S00760,Darrell Martinez,Female,Grade 11,B,16,Not Specified,No,8.3,85.12707423580785
+S00761,Diane Powell,Female,Grade 12,C,17,Master's,Yes,9.0,74.2
+S00762,Patricia Andrade,Female,Grade 9,A,14,Not Specified,Yes,11.0,65.6
+S00763,Brandi Hill,Male,Grade 9,C,13,Other,No,5.0,96.9
+S00764,Michael Alvarado,Male,Grade 10,B,15,PhD,No,15.7,84.3
+S00765,Jason Hopkins,Male,Grade 11,C,16,Bachelor's,No,7.9,86.2
+S00766,Danielle Bradford,Female,Grade 10,A,14,PhD,No,10.7,75.9
+S00767,Mark White,Female,Grade 10,A,15,Bachelor's,Yes,12.5,83.7
+S00768,Thomas Gross,Female,Grade 11,C,15,PhD,No,14.3,69.8
+S00769,Amanda Williams,Male,Grade 9,C,15,Bachelor's,Yes,12.6,81.0
+S00770,Craig Turner,Female,Grade 9,B,15,Bachelor's,Yes,4.8,77.8
+S00771,Andrew Collins,Female,Grade 10,A,16,Master's,Yes,6.2,84.63053097345133
+S00772,Catherine Franco,Male,Grade 10,B,15,PhD,Yes,12.6,81.3
+S00773,Michelle Scott,Female,Grade 9,C,14,Not Specified,No,10.8,95.8
+S00774,Michael Bailey,Female,Grade 10,C,16,Other,No,8.2,79.6
+S00775,Ruben Frank,Female,Grade 12,A,16,Master's,Yes,14.5,90.9
+S00776,Andrew Dickerson,Male,Grade 12,A,17,Other,No,9.5,81.8
+S00777,Amber Sanchez,Male,Grade 11,A,16,Not Specified,Yes,10.8,77.5
+S00778,Rick Clark,Female,Grade 12,B,17,Bachelor's,No,1.0,94.6
+S00779,Nicole Miller,Female,Grade 11,C,17,High School,Yes,7.8,87.6
+S00780,Jennifer Adkins,Male,Grade 9,B,14,Bachelor's,Yes,11.3,61.7
+S00781,Diana Davis,Female,Grade 12,A,16,PhD,No,11.5,84.1
+S00782,Jessica Conrad,Female,Grade 10,B,15,PhD,No,18.5,71.3
+S00783,Nancy Greer,Female,Grade 9,C,14,Master's,No,8.6,86.1
+S00784,Jodi Brown,Female,Grade 10,B,15,Not Specified,No,12.6,100.0
+S00785,Jessica Hunt,Female,Grade 9,C,14,High School,Yes,14.7,93.3
+S00786,Bethany Gill,Female,Grade 12,B,17,PhD,No,16.7,64.3
+S00787,Michael Shaffer,Female,Grade 11,A,16,Other,Yes,11.1,81.5
+S00788,Joshua Montes,Male,Grade 12,B,17,Master's,No,7.2,94.2
+S00789,Kimberly Wright,Female,Grade 11,B,16,Bachelor's,No,13.1,88.2
+S00790,Hunter Jenkins,Male,Grade 10,B,15,PhD,Yes,12.0,84.6
+S00791,Eric Taylor,Male,Grade 12,C,18,Master's,Yes,5.2,68.9
+S00792,Meagan Young,Female,Grade 11,B,17,High School,Yes,11.5,73.5
+S00793,Jose Wallace,Female,Grade 10,B,15,Other,Yes,11.1,100.0
+S00794,Heather Evans,Male,Grade 10,C,15,Master's,No,9.7,83.5
+S00795,Brenda Elliott,Female,Grade 11,C,15,Other,Yes,12.9,94.8
+S00796,Robert Kelley,Male,Grade 12,C,16,Not Specified,Yes,14.1,73.5
+S00797,Caroline Estrada,Female,Grade 12,C,16,Bachelor's,Yes,13.3,84.8
+S00798,Julia Miranda,Male,Grade 9,C,14,Bachelor's,Yes,3.8,65.0
+S00799,Ashley Roberts,Male,Grade 11,C,15,High School,Yes,2.8,91.0
+S00800,Daniel Brown,Male,Grade 9,A,13,Other,Yes,11.4,88.9
+S00801,Craig Miles,Female,Grade 11,B,17,Master's,Yes,11.4,86.5
+S00802,Brian Nguyen,Male,Grade 11,A,16,High School,Yes,11.8,87.7
+S00803,Jack Jackson,Male,Grade 9,C,14,Bachelor's,No,9.9,80.9
+S00804,Adam Gay,Female,Grade 11,B,15,Bachelor's,Yes,14.5,85.12707423580785
+S00805,Angela Love,Female,Grade 12,B,17,Master's,No,11.6,91.1
+S00806,Ms. Ashley Burns,Male,Grade 9,B,14,Bachelor's,Yes,10.9,77.7
+S00807,Colton Daniels,Male,Grade 12,B,18,Other,No,13.8,82.5
+S00808,Thomas Newman,Male,Grade 12,A,17,High School,Yes,1.0,75.8
+S00809,Taylor Delgado,Female,Grade 12,A,17,High School,Yes,12.8,79.4
+S00810,David Taylor,Male,Grade 9,A,14,Bachelor's,Yes,14.1,100.0
+S00811,Raymond Franco,Male,Grade 12,C,17,Master's,No,9.1,75.2
+S00812,Cody Little,Male,Grade 11,A,17,Master's,Yes,9.3,75.5
+S00813,Tammy Jackson,Female,Grade 11,B,16,High School,Yes,3.4,76.0
+S00814,Sandra Newton,Female,Grade 11,A,16,Bachelor's,Yes,10.8,89.4
+S00815,Cody Bryan,Male,Grade 10,C,15,Master's,Yes,11.4,83.3
+S00816,Jacob Arnold,Female,Grade 9,C,15,Other,No,10.5,100.0
+S00817,Ronald Allen,Male,Grade 11,A,17,PhD,No,13.5,81.2
+S00818,Keith Fuller,Female,Grade 12,A,17,PhD,No,13.0,68.6
+S00819,Michele Stein,Female,Grade 11,B,16,Other,No,6.7,77.3
+S00820,Kathleen Porter,Female,Grade 12,C,16,PhD,No,16.7,86.1
+S00821,Elijah Perkins,Female,Grade 9,C,14,High School,Yes,13.8,77.5
+S00822,Michael Martin,Male,Grade 12,C,16,Master's,Yes,4.4,88.8
+S00823,Wayne Davis,Male,Grade 12,C,16,Not Specified,Yes,6.7,94.2
+S00824,Jeffrey Lee,Male,Grade 9,B,13,Master's,Yes,6.8,70.3
+S00825,April Randall,Female,Grade 10,C,15,PhD,Yes,12.4,77.7
+S00826,Rachel Coleman,Female,Grade 12,C,17,PhD,Yes,16.0,77.7
+S00827,Matthew Robertson,Female,Grade 9,A,15,PhD,No,7.1,87.2
+S00828,George Gonzales,Female,Grade 10,A,16,Bachelor's,No,10.9,76.7
+S00829,Samantha Mckee,Male,Grade 10,C,16,High School,No,1.3,64.7
+S00830,Edward Ramos,Male,Grade 11,A,17,Bachelor's,Yes,12.5,76.2
+S00831,Hannah Gonzalez,Male,Grade 11,B,16,Bachelor's,No,10.1,86.8
+S00832,Franklin Stevens,Male,Grade 12,A,17,High School,No,1.3,82.9
+S00833,Susan Grimes,Male,Grade 11,C,16,Not Specified,No,2.9,81.7
+S00834,Tonya Harvey,Female,Grade 11,B,16,PhD,Yes,10.0,93.4
+S00835,Amy Rhodes,Male,Grade 12,B,16,PhD,No,11.6,84.1
+S00836,Elizabeth Duncan,Male,Grade 10,C,15,Bachelor's,No,10.9,88.2
+S00837,Karen Holland,Female,Grade 11,B,16,Bachelor's,Yes,7.6,88.5
+S00838,Greg Dyer,Female,Grade 10,C,14,Master's,No,11.4,71.6
+S00839,Colin Gregory,Male,Grade 10,B,14,Other,No,14.0,99.5
+S00840,Bradley Guerrero,Female,Grade 12,B,17,Not Specified,No,12.4,82.9
+S00841,Kevin Butler,Male,Grade 11,A,16,High School,Yes,11.5,80.6
+S00842,Krystal Sanders,Female,Grade 9,A,13,PhD,Yes,10.6,78.9
+S00843,Christopher Wu,Female,Grade 9,A,14,PhD,No,13.1,100.0
+S00844,Ashley Atkins,Female,Grade 12,B,17,Master's,Yes,6.9,100.0
+S00845,Brandon Schmidt,Male,Grade 11,C,15,PhD,No,9.8,78.1
+S00846,John Spencer,Male,Grade 12,B,17,Bachelor's,No,9.2,90.6
+S00847,Kenneth Rodriguez,Female,Grade 10,B,14,Other,No,7.8,95.1
+S00848,Leah Miller,Female,Grade 9,B,14,PhD,Yes,13.9,98.6
+S00849,Benjamin Gonzales,Female,Grade 9,A,14,High School,No,12.3,73.8
+S00850,Krista Klein,Male,Grade 10,C,16,Bachelor's,Yes,14.1,84.63053097345133
+S00851,Ashley Ewing,Male,Grade 12,C,17,Master's,No,11.2,79.6
+S00852,Ashley Greer,Male,Grade 11,B,15,Bachelor's,Yes,1.0,90.5
+S00853,Christopher Choi,Male,Grade 12,C,16,Other,Yes,10.5,66.2
+S00854,Patricia Taylor,Male,Grade 11,A,15,Other,Yes,14.1,83.7
+S00855,Amy Young,Female,Grade 10,C,15,Not Specified,No,4.9,87.3
+S00856,Adrian Wheeler,Female,Grade 10,C,16,Bachelor's,No,7.0,88.3
+S00857,Elijah Zimmerman,Female,Grade 11,C,16,Other,Yes,8.0,82.7
+S00858,Stephen Howell,Male,Grade 12,A,17,Bachelor's,No,4.3,88.5
+S00859,Kristine Lowery,Female,Grade 10,C,15,Bachelor's,Yes,1.1,73.8
+S00860,Carol Mcgee,Male,Grade 10,A,15,Master's,No,6.0,100.0
+S00861,Phillip Becker,Male,Grade 12,C,16,PhD,Yes,5.4,76.4
+S00862,Barbara Watson,Female,Grade 9,A,15,Bachelor's,Yes,8.2,78.6
+S00863,Tiffany Bowen,Female,Grade 10,C,15,Bachelor's,Yes,10.7,91.1
+S00864,Larry Garcia,Female,Grade 10,A,16,Master's,Yes,7.6,88.3
+S00865,Regina Rodriguez,Male,Grade 11,A,16,Bachelor's,Yes,14.9,84.3
+S00866,Megan Scott,Female,Grade 11,A,17,PhD,Yes,11.2,84.8
+S00867,Jeremy Massey,Female,Grade 12,B,17,PhD,Yes,12.1,64.7
+S00868,Ashley Smith,Male,Grade 10,C,15,PhD,Yes,15.2,87.6
+S00869,Robert Lopez,Male,Grade 9,B,15,Master's,Yes,10.1,57.5
+S00870,Donna Mcdaniel,Female,Grade 11,C,17,Other,No,10.3,83.7
+S00871,Charles Hutchinson,Female,Grade 9,A,15,Not Specified,Yes,10.8,78.6
+S00872,Melissa Morton,Male,Grade 11,A,16,Master's,No,10.1,91.9
+S00873,Alexis Peterson,Male,Grade 12,B,17,Other,Yes,9.1,81.9
+S00874,Jonathan Marks,Male,Grade 12,C,17,High School,Yes,10.1,81.0
+S00875,Amanda White,Female,Grade 11,B,16,Other,Yes,2.0,77.6
+S00876,Meghan Long,Female,Grade 9,B,15,High School,No,2.9,98.4
+S00877,Christopher Bruce,Female,Grade 11,B,16,High School,No,4.7,83.6
+S00878,Shane Bishop,Male,Grade 11,B,15,Master's,Yes,6.0,81.9
+S00879,Gary Robinson,Female,Grade 11,B,17,High School,Yes,6.5,84.3
+S00880,Leah Williams,Male,Grade 9,A,14,Bachelor's,Yes,11.1,71.7
+S00881,Isaac Mcdonald,Male,Grade 11,A,16,High School,Yes,11.3,98.0
+S00882,Jasmine Gomez,Male,Grade 9,A,14,PhD,No,5.7,85.8
+S00883,Kerry Cook,Female,Grade 10,A,16,PhD,No,11.6,83.8
+S00884,Joe Downs,Male,Grade 9,C,14,High School,No,13.5,78.1
+S00885,Charles Lambert,Male,Grade 9,A,13,Master's,Yes,11.3,84.2
+S00886,Donald Porter,Female,Grade 10,A,15,Bachelor's,Yes,7.9,79.6
+S00887,Keith Rice,Male,Grade 11,C,17,Master's,Yes,11.4,86.8
+S00888,Wendy Johnson,Female,Grade 12,B,18,High School,Yes,5.8,88.1
+S00889,Patricia Brennan,Male,Grade 10,A,15,High School,No,9.7,77.2
+S00890,Madeline Walters,Male,Grade 12,C,16,PhD,No,14.0,66.0
+S00891,Douglas Pope,Female,Grade 12,A,17,High School,No,10.0,87.7
+S00892,Teresa Maldonado,Male,Grade 10,B,15,High School,No,13.1,77.4
+S00893,Phillip Stevenson,Female,Grade 9,B,14,Other,No,17.4,81.8
+S00894,Madison Bell,Female,Grade 12,C,18,Other,Yes,3.8,88.4
+S00895,Jennifer Brown,Female,Grade 10,B,15,Other,Yes,7.7,91.8
+S00896,Frank Mcneil,Female,Grade 9,C,14,Other,Yes,8.8,79.3
+S00897,Mr. David Young,Female,Grade 11,A,15,PhD,No,10.8,83.2
+S00898,Chad Smith,Female,Grade 9,A,15,Master's,No,11.6,92.1
+S00899,Jody Griffin,Male,Grade 12,C,17,High School,Yes,4.4,77.2
+S00900,Elizabeth Jackson,Male,Grade 12,B,18,PhD,No,11.2,76.4

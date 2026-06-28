@@ -1,0 +1,4501 @@
+student_id,subject,exam_score,term
+S00001,Mathematics,92.4,Term 2
+S00001,Science,73.6,Term 1
+S00001,English,82.1,Term 2
+S00001,Social Studies,80.3,Term 2
+S00001,Computer Science,79.2,Term 1
+S00002,Mathematics,70.5,Term 1
+S00002,Science,70.4,Term 2
+S00002,English,68.1,Term 2
+S00002,Social Studies,74.3,Term 1
+S00002,Computer Science,78.3,Term 1
+S00003,Mathematics,84.9,Term 2
+S00003,Science,81.7,Term 2
+S00003,English,86.5,Term 2
+S00003,Social Studies,83.1,Term 1
+S00003,Computer Science,94.2,Term 2
+S00004,Mathematics,53.9,Term 2
+S00004,Science,45.4,Term 2
+S00004,English,51.4,Term 2
+S00004,Social Studies,54.7,Term 2
+S00004,Computer Science,62.7,Term 2
+S00005,Mathematics,68.8,Term 1
+S00005,Science,54.1,Term 1
+S00005,English,59.3,Term 1
+S00005,Social Studies,61.7,Term 2
+S00005,Computer Science,63.6,Term 1
+S00006,Mathematics,75.7,Term 1
+S00006,Science,62.3,Term 2
+S00006,English,75.1,Term 2
+S00006,Social Studies,65.2,Term 1
+S00006,Computer Science,82.9,Term 2
+S00007,Mathematics,75.5,Term 1
+S00007,Science,73.5,Term 2
+S00007,English,74.4,Term 2
+S00007,Social Studies,74.6,Term 1
+S00007,Computer Science,70.5,Term 1
+S00008,Mathematics,75.7,Term 1
+S00008,Science,78.6,Term 1
+S00008,English,73.7,Term 1
+S00008,Social Studies,78.2,Term 2
+S00008,Computer Science,69.5,Term 2
+S00009,Mathematics,100.0,Term 1
+S00009,Science,100.0,Term 2
+S00009,English,100.0,Term 2
+S00009,Social Studies,100.0,Term 1
+S00009,Computer Science,100.0,Term 1
+S00010,Mathematics,37.8,Term 1
+S00010,Science,40.2,Term 1
+S00010,English,41.5,Term 2
+S00010,Social Studies,45.2,Term 2
+S00010,Computer Science,52.4,Term 1
+S00011,Mathematics,83.9,Term 1
+S00011,Science,90.8,Term 1
+S00011,English,92.8,Term 2
+S00011,Social Studies,95.9,Term 1
+S00011,Computer Science,86.6,Term 2
+S00012,Mathematics,71.4,Term 2
+S00012,Science,76.0,Term 1
+S00012,English,63.8,Term 1
+S00012,Social Studies,78.6,Term 1
+S00012,Computer Science,77.2,Term 2
+S00013,Mathematics,51.5,Term 1
+S00013,Science,57.3,Term 2
+S00013,English,58.8,Term 2
+S00013,Social Studies,64.1,Term 1
+S00013,Computer Science,50.9,Term 1
+S00014,Mathematics,100.0,Term 2
+S00014,Science,85.4,Term 2
+S00014,English,78.6,Term 2
+S00014,Social Studies,88.7,Term 1
+S00014,Computer Science,92.3,Term 2
+S00015,Mathematics,92.0,Term 1
+S00015,Science,86.5,Term 2
+S00015,English,75.9,Term 2
+S00015,Social Studies,90.7,Term 1
+S00015,Computer Science,92.7,Term 2
+S00016,Mathematics,69.8,Term 1
+S00016,Science,69.3,Term 1
+S00016,English,66.6,Term 2
+S00016,Social Studies,61.2,Term 2
+S00016,Computer Science,70.2,Term 1
+S00017,Mathematics,59.2,Term 1
+S00017,Science,45.4,Term 2
+S00017,English,53.7,Term 2
+S00017,Social Studies,46.4,Term 2
+S00017,Computer Science,53.0,Term 2
+S00018,Mathematics,63.6,Term 2
+S00018,Science,55.7,Term 1
+S00018,English,50.6,Term 2
+S00018,Social Studies,58.7,Term 2
+S00018,Computer Science,58.3,Term 1
+S00019,Mathematics,48.1,Term 2
+S00019,Science,42.2,Term 1
+S00019,English,52.9,Term 2
+S00019,Social Studies,50.0,Term 2
+S00019,Computer Science,52.3,Term 1
+S00020,Mathematics,100.0,Term 1
+S00020,Science,100.0,Term 2
+S00020,English,100.0,Term 2
+S00020,Social Studies,100.0,Term 2
+S00020,Computer Science,99.1,Term 2
+S00021,Mathematics,86.9,Term 1
+S00021,Science,63.2,Term 2
+S00021,English,79.8,Term 1
+S00021,Social Studies,78.7,Term 2
+S00021,Computer Science,77.3,Term 1
+S00022,Mathematics,80.9,Term 2
+S00022,Science,89.2,Term 1
+S00022,English,80.8,Term 2
+S00022,Social Studies,81.6,Term 2
+S00022,Computer Science,88.4,Term 2
+S00023,Mathematics,48.7,Term 2
+S00023,Science,43.1,Term 2
+S00023,English,44.4,Term 1
+S00023,Social Studies,54.0,Term 1
+S00023,Computer Science,53.2,Term 2
+S00024,Mathematics,57.4,Term 1
+S00024,Science,79.8,Term 1
+S00024,English,60.7,Term 2
+S00024,Social Studies,59.3,Term 2
+S00024,Computer Science,67.6,Term 1
+S00025,Mathematics,56.1,Term 1
+S00025,Science,63.6,Term 2
+S00025,English,64.2,Term 1
+S00025,Social Studies,57.1,Term 1
+S00025,Computer Science,66.3,Term 1
+S00026,Mathematics,71.4,Term 1
+S00026,Science,72.8,Term 1
+S00026,English,71.0,Term 1
+S00026,Social Studies,76.0,Term 1
+S00026,Computer Science,74.5,Term 2
+S00027,Mathematics,62.9,Term 1
+S00027,Science,58.6,Term 1
+S00027,English,58.3,Term 1
+S00027,Social Studies,61.0,Term 2
+S00027,Computer Science,67.9,Term 1
+S00028,Mathematics,78.2,Term 2
+S00028,Science,80.0,Term 1
+S00028,English,70.4,Term 2
+S00028,Social Studies,67.0,Term 2
+S00028,Computer Science,65.9,Term 1
+S00029,Mathematics,75.1,Term 2
+S00029,Science,79.4,Term 2
+S00029,English,62.1,Term 1
+S00029,Social Studies,75.5,Term 1
+S00029,Computer Science,76.4,Term 1
+S00030,Mathematics,100.0,Term 1
+S00030,Science,100.0,Term 1
+S00030,English,93.8,Term 1
+S00030,Social Studies,98.3,Term 1
+S00030,Computer Science,96.3,Term 1
+S00031,Mathematics,45.6,Term 2
+S00031,Science,41.8,Term 2
+S00031,English,50.5,Term 2
+S00031,Social Studies,53.4,Term 2
+S00031,Computer Science,55.6,Term 1
+S00032,Mathematics,79.1,Term 1
+S00032,Science,79.2,Term 2
+S00032,English,63.7,Term 1
+S00032,Social Studies,71.1,Term 2
+S00032,Computer Science,65.3,Term 1
+S00033,Mathematics,54.3,Term 2
+S00033,Science,52.4,Term 2
+S00033,English,62.0,Term 1
+S00033,Social Studies,65.5,Term 1
+S00033,Computer Science,55.7,Term 1
+S00034,Mathematics,59.3,Term 2
+S00034,Science,60.1,Term 2
+S00034,English,63.6,Term 1
+S00034,Social Studies,55.8,Term 2
+S00034,Computer Science,63.7,Term 2
+S00035,Mathematics,69.3,Term 1
+S00035,Science,71.1,Term 2
+S00035,English,73.4,Term 2
+S00035,Social Studies,62.0,Term 2
+S00035,Computer Science,54.9,Term 1
+S00036,Mathematics,51.4,Term 1
+S00036,Science,44.6,Term 1
+S00036,English,43.2,Term 1
+S00036,Social Studies,51.0,Term 1
+S00036,Computer Science,47.2,Term 1
+S00037,Mathematics,93.8,Term 1
+S00037,Science,80.8,Term 1
+S00037,English,84.1,Term 2
+S00037,Social Studies,72.7,Term 1
+S00037,Computer Science,83.3,Term 2
+S00038,Mathematics,58.6,Term 2
+S00038,Science,54.0,Term 2
+S00038,English,74.8,Term 1
+S00038,Social Studies,55.5,Term 1
+S00038,Computer Science,58.0,Term 1
+S00039,Mathematics,75.6,Term 2
+S00039,Science,75.7,Term 1
+S00039,English,74.6,Term 1
+S00039,Social Studies,68.6,Term 1
+S00039,Computer Science,78.5,Term 1
+S00040,Mathematics,58.2,Term 2
+S00040,Science,76.5,Term 1
+S00040,English,64.8,Term 1
+S00040,Social Studies,72.6,Term 2
+S00040,Computer Science,58.2,Term 2
+S00041,Mathematics,57.6,Term 2
+S00041,Science,56.8,Term 2
+S00041,English,67.1,Term 2
+S00041,Social Studies,51.3,Term 1
+S00041,Computer Science,62.0,Term 1
+S00042,Mathematics,59.8,Term 1
+S00042,Science,58.0,Term 2
+S00042,English,53.4,Term 1
+S00042,Social Studies,70.1,Term 1
+S00042,Computer Science,56.5,Term 1
+S00043,Mathematics,73.6,Term 1
+S00043,Science,80.9,Term 1
+S00043,English,82.1,Term 2
+S00043,Social Studies,82.4,Term 1
+S00043,Computer Science,79.5,Term 2
+S00044,Mathematics,45.8,Term 1
+S00044,Science,61.0,Term 2
+S00044,English,58.9,Term 1
+S00044,Social Studies,62.8,Term 2
+S00044,Computer Science,69.5,Term 2
+S00045,Mathematics,100.0,Term 1
+S00045,Science,100.0,Term 2
+S00045,English,100.0,Term 1
+S00045,Social Studies,100.0,Term 1
+S00045,Computer Science,100.0,Term 1
+S00046,Mathematics,69.5,Term 2
+S00046,Science,73.4,Term 2
+S00046,English,82.3,Term 2
+S00046,Social Studies,76.2,Term 1
+S00046,Computer Science,81.1,Term 2
+S00047,Mathematics,,Term 1
+S00047,Science,56.3,Term 1
+S00047,English,57.0,Term 2
+S00047,Social Studies,45.7,Term 1
+S00047,Computer Science,42.8,Term 1
+S00048,Mathematics,41.6,Term 1
+S00048,Science,58.0,Term 2
+S00048,English,45.3,Term 1
+S00048,Social Studies,36.7,Term 2
+S00048,Computer Science,46.0,Term 1
+S00049,Mathematics,73.8,Term 1
+S00049,Science,70.1,Term 1
+S00049,English,65.0,Term 2
+S00049,Social Studies,69.6,Term 1
+S00049,Computer Science,77.1,Term 1
+S00050,Mathematics,78.5,Term 1
+S00050,Science,64.8,Term 2
+S00050,English,77.5,Term 2
+S00050,Social Studies,71.6,Term 2
+S00050,Computer Science,72.4,Term 1
+S00051,Mathematics,84.9,Term 1
+S00051,Science,87.2,Term 2
+S00051,English,89.5,Term 1
+S00051,Social Studies,89.6,Term 1
+S00051,Computer Science,90.6,Term 2
+S00052,Mathematics,85.3,Term 1
+S00052,Science,79.5,Term 1
+S00052,English,96.9,Term 2
+S00052,Social Studies,,Term 1
+S00052,Computer Science,84.5,Term 2
+S00053,Mathematics,47.9,Term 2
+S00053,Science,56.3,Term 2
+S00053,English,61.4,Term 1
+S00053,Social Studies,64.2,Term 2
+S00053,Computer Science,61.2,Term 2
+S00054,Mathematics,90.2,Term 1
+S00054,Science,90.1,Term 1
+S00054,English,84.2,Term 2
+S00054,Social Studies,84.7,Term 2
+S00054,Computer Science,82.9,Term 2
+S00055,Mathematics,72.6,Term 1
+S00055,Science,56.6,Term 1
+S00055,English,63.6,Term 1
+S00055,Social Studies,65.4,Term 1
+S00055,Computer Science,51.2,Term 1
+S00056,Mathematics,79.3,Term 1
+S00056,Science,82.7,Term 2
+S00056,English,79.4,Term 1
+S00056,Social Studies,,Term 2
+S00056,Computer Science,82.6,Term 2
+S00057,Mathematics,84.0,Term 2
+S00057,Science,80.8,Term 1
+S00057,English,67.9,Term 1
+S00057,Social Studies,84.6,Term 2
+S00057,Computer Science,82.8,Term 2
+S00058,Mathematics,81.9,Term 2
+S00058,Science,74.7,Term 1
+S00058,English,82.1,Term 2
+S00058,Social Studies,76.8,Term 1
+S00058,Computer Science,96.2,Term 1
+S00059,Mathematics,60.0,Term 1
+S00059,Science,64.6,Term 2
+S00059,English,75.3,Term 2
+S00059,Social Studies,63.2,Term 1
+S00059,Computer Science,52.0,Term 1
+S00060,Mathematics,95.8,Term 1
+S00060,Science,90.9,Term 1
+S00060,English,98.2,Term 1
+S00060,Social Studies,88.3,Term 1
+S00060,Computer Science,86.8,Term 2
+S00061,Mathematics,76.9,Term 1
+S00061,Science,83.2,Term 1
+S00061,English,80.1,Term 1
+S00061,Social Studies,85.0,Term 2
+S00061,Computer Science,80.7,Term 2
+S00062,Mathematics,53.8,Term 1
+S00062,Science,46.8,Term 2
+S00062,English,55.0,Term 2
+S00062,Social Studies,50.4,Term 2
+S00062,Computer Science,58.2,Term 1
+S00063,Mathematics,58.4,Term 2
+S00063,Science,68.9,Term 2
+S00063,English,73.9,Term 1
+S00063,Social Studies,68.7,Term 1
+S00063,Computer Science,68.0,Term 1
+S00064,Mathematics,89.9,Term 1
+S00064,Science,97.1,Term 2
+S00064,English,91.7,Term 1
+S00064,Social Studies,82.1,Term 1
+S00064,Computer Science,85.1,Term 2
+S00065,Mathematics,72.1,Term 1
+S00065,Science,65.4,Term 1
+S00065,English,61.8,Term 2
+S00065,Social Studies,64.2,Term 1
+S00065,Computer Science,67.1,Term 1
+S00066,Mathematics,55.4,Term 1
+S00066,Science,70.1,Term 1
+S00066,English,60.6,Term 1
+S00066,Social Studies,54.0,Term 2
+S00066,Computer Science,58.9,Term 1
+S00067,Mathematics,92.9,Term 2
+S00067,Science,88.4,Term 2
+S00067,English,80.8,Term 2
+S00067,Social Studies,78.8,Term 1
+S00067,Computer Science,86.9,Term 2
+S00068,Mathematics,51.1,Term 1
+S00068,Science,52.8,Term 2
+S00068,English,60.6,Term 2
+S00068,Social Studies,47.5,Term 1
+S00068,Computer Science,50.5,Term 2
+S00069,Mathematics,69.4,Term 2
+S00069,Science,67.9,Term 1
+S00069,English,72.0,Term 2
+S00069,Social Studies,75.5,Term 1
+S00069,Computer Science,71.4,Term 1
+S00070,Mathematics,76.6,Term 2
+S00070,Science,73.9,Term 2
+S00070,English,69.4,Term 1
+S00070,Social Studies,58.9,Term 1
+S00070,Computer Science,66.2,Term 2
+S00071,Mathematics,43.4,Term 2
+S00071,Science,30.5,Term 1
+S00071,English,42.9,Term 2
+S00071,Social Studies,51.6,Term 2
+S00071,Computer Science,45.6,Term 2
+S00072,Mathematics,86.8,Term 1
+S00072,Science,87.4,Term 2
+S00072,English,85.0,Term 2
+S00072,Social Studies,90.0,Term 2
+S00072,Computer Science,86.6,Term 2
+S00073,Mathematics,91.7,Term 1
+S00073,Science,84.3,Term 2
+S00073,English,75.3,Term 2
+S00073,Social Studies,85.4,Term 2
+S00073,Computer Science,90.2,Term 1
+S00074,Mathematics,78.7,Term 2
+S00074,Science,82.6,Term 2
+S00074,English,84.9,Term 2
+S00074,Social Studies,61.3,Term 2
+S00074,Computer Science,86.1,Term 2
+S00075,Mathematics,79.1,Term 1
+S00075,Science,72.9,Term 2
+S00075,English,77.6,Term 1
+S00075,Social Studies,79.9,Term 1
+S00075,Computer Science,67.3,Term 2
+S00076,Mathematics,,Term 2
+S00076,Science,83.1,Term 2
+S00076,English,78.4,Term 1
+S00076,Social Studies,73.3,Term 2
+S00076,Computer Science,74.6,Term 1
+S00077,Mathematics,81.4,Term 2
+S00077,Science,83.8,Term 2
+S00077,English,76.3,Term 2
+S00077,Social Studies,73.1,Term 1
+S00077,Computer Science,77.1,Term 2
+S00078,Mathematics,,Term 2
+S00078,Science,65.8,Term 1
+S00078,English,53.9,Term 2
+S00078,Social Studies,56.3,Term 2
+S00078,Computer Science,68.1,Term 2
+S00079,Mathematics,63.2,Term 1
+S00079,Science,55.8,Term 1
+S00079,English,57.0,Term 2
+S00079,Social Studies,61.4,Term 1
+S00079,Computer Science,73.0,Term 2
+S00080,Mathematics,74.0,Term 1
+S00080,Science,86.7,Term 2
+S00080,English,89.6,Term 2
+S00080,Social Studies,88.2,Term 1
+S00080,Computer Science,76.7,Term 1
+S00081,Mathematics,83.5,Term 2
+S00081,Science,65.1,Term 2
+S00081,English,72.7,Term 2
+S00081,Social Studies,66.2,Term 2
+S00081,Computer Science,63.1,Term 2
+S00082,Mathematics,72.5,Term 1
+S00082,Science,73.3,Term 2
+S00082,English,61.1,Term 1
+S00082,Social Studies,63.5,Term 1
+S00082,Computer Science,61.0,Term 1
+S00083,Mathematics,56.0,Term 2
+S00083,Science,,Term 2
+S00083,English,61.4,Term 1
+S00083,Social Studies,49.6,Term 1
+S00083,Computer Science,60.4,Term 2
+S00084,Mathematics,83.8,Term 1
+S00084,Science,85.8,Term 1
+S00084,English,83.6,Term 1
+S00084,Social Studies,87.3,Term 2
+S00084,Computer Science,96.7,Term 2
+S00085,Mathematics,47.7,Term 1
+S00085,Science,60.1,Term 1
+S00085,English,55.2,Term 2
+S00085,Social Studies,43.5,Term 1
+S00085,Computer Science,48.8,Term 1
+S00086,Mathematics,56.3,Term 2
+S00086,Science,61.9,Term 2
+S00086,English,65.9,Term 2
+S00086,Social Studies,59.0,Term 2
+S00086,Computer Science,60.8,Term 1
+S00087,Mathematics,72.8,Term 2
+S00087,Science,74.8,Term 2
+S00087,English,65.1,Term 1
+S00087,Social Studies,62.3,Term 2
+S00087,Computer Science,79.2,Term 1
+S00088,Mathematics,74.4,Term 2
+S00088,Science,69.6,Term 1
+S00088,English,78.0,Term 2
+S00088,Social Studies,87.0,Term 2
+S00088,Computer Science,76.5,Term 1
+S00089,Mathematics,69.7,Term 1
+S00089,Science,76.6,Term 1
+S00089,English,81.0,Term 1
+S00089,Social Studies,65.1,Term 1
+S00089,Computer Science,70.9,Term 1
+S00090,Mathematics,64.2,Term 2
+S00090,Science,60.8,Term 1
+S00090,English,72.9,Term 1
+S00090,Social Studies,68.9,Term 1
+S00090,Computer Science,72.3,Term 1
+S00091,Mathematics,87.5,Term 2
+S00091,Science,93.0,Term 2
+S00091,English,87.3,Term 1
+S00091,Social Studies,89.2,Term 1
+S00091,Computer Science,91.7,Term 2
+S00092,Mathematics,66.7,Term 1
+S00092,Science,84.8,Term 2
+S00092,English,76.7,Term 1
+S00092,Social Studies,68.9,Term 1
+S00092,Computer Science,62.5,Term 1
+S00093,Mathematics,71.1,Term 2
+S00093,Science,73.2,Term 2
+S00093,English,73.9,Term 2
+S00093,Social Studies,64.9,Term 2
+S00093,Computer Science,71.0,Term 1
+S00094,Mathematics,52.9,Term 1
+S00094,Science,57.5,Term 1
+S00094,English,48.3,Term 2
+S00094,Social Studies,51.0,Term 2
+S00094,Computer Science,52.6,Term 1
+S00095,Mathematics,86.7,Term 2
+S00095,Science,71.3,Term 1
+S00095,English,85.8,Term 2
+S00095,Social Studies,70.3,Term 1
+S00095,Computer Science,73.8,Term 2
+S00096,Mathematics,61.5,Term 1
+S00096,Science,,Term 2
+S00096,English,65.0,Term 2
+S00096,Social Studies,62.1,Term 2
+S00096,Computer Science,75.3,Term 2
+S00097,Mathematics,76.4,Term 2
+S00097,Science,80.1,Term 1
+S00097,English,81.5,Term 1
+S00097,Social Studies,76.7,Term 2
+S00097,Computer Science,71.2,Term 2
+S00098,Mathematics,64.5,Term 1
+S00098,Science,68.5,Term 1
+S00098,English,66.3,Term 2
+S00098,Social Studies,62.9,Term 2
+S00098,Computer Science,66.8,Term 1
+S00099,Mathematics,66.0,Term 1
+S00099,Science,73.0,Term 2
+S00099,English,71.1,Term 2
+S00099,Social Studies,72.6,Term 1
+S00099,Computer Science,62.2,Term 2
+S00100,Mathematics,72.3,Term 2
+S00100,Science,83.9,Term 1
+S00100,English,75.8,Term 1
+S00100,Social Studies,70.5,Term 1
+S00100,Computer Science,75.4,Term 1
+S00101,Mathematics,60.4,Term 1
+S00101,Science,65.2,Term 1
+S00101,English,79.6,Term 2
+S00101,Social Studies,74.3,Term 1
+S00101,Computer Science,73.4,Term 2
+S00102,Mathematics,55.3,Term 2
+S00102,Science,52.0,Term 2
+S00102,English,50.0,Term 2
+S00102,Social Studies,39.1,Term 2
+S00102,Computer Science,49.3,Term 2
+S00103,Mathematics,85.0,Term 1
+S00103,Science,85.4,Term 1
+S00103,English,84.1,Term 2
+S00103,Social Studies,,Term 1
+S00103,Computer Science,85.5,Term 2
+S00104,Mathematics,63.8,Term 2
+S00104,Science,62.5,Term 1
+S00104,English,78.1,Term 1
+S00104,Social Studies,82.0,Term 2
+S00104,Computer Science,77.7,Term 2
+S00105,Mathematics,85.1,Term 2
+S00105,Science,88.0,Term 2
+S00105,English,90.6,Term 2
+S00105,Social Studies,87.3,Term 1
+S00105,Computer Science,98.4,Term 2
+S00106,Mathematics,48.2,Term 1
+S00106,Science,49.5,Term 2
+S00106,English,47.4,Term 2
+S00106,Social Studies,56.7,Term 1
+S00106,Computer Science,,Term 2
+S00107,Mathematics,92.5,Term 1
+S00107,Science,89.0,Term 2
+S00107,English,95.5,Term 1
+S00107,Social Studies,100.0,Term 2
+S00107,Computer Science,88.2,Term 1
+S00108,Mathematics,83.5,Term 2
+S00108,Science,84.3,Term 1
+S00108,English,78.1,Term 2
+S00108,Social Studies,76.8,Term 1
+S00108,Computer Science,84.8,Term 1
+S00109,Mathematics,71.1,Term 1
+S00109,Science,70.3,Term 2
+S00109,English,62.9,Term 2
+S00109,Social Studies,67.7,Term 2
+S00109,Computer Science,66.0,Term 2
+S00110,Mathematics,78.3,Term 1
+S00110,Science,71.8,Term 1
+S00110,English,72.9,Term 2
+S00110,Social Studies,59.9,Term 1
+S00110,Computer Science,75.1,Term 2
+S00111,Mathematics,59.8,Term 1
+S00111,Science,71.7,Term 1
+S00111,English,72.8,Term 2
+S00111,Social Studies,59.8,Term 1
+S00111,Computer Science,54.6,Term 2
+S00112,Mathematics,74.5,Term 2
+S00112,Science,78.9,Term 1
+S00112,English,68.8,Term 2
+S00112,Social Studies,83.6,Term 2
+S00112,Computer Science,86.1,Term 1
+S00113,Mathematics,48.9,Term 1
+S00113,Science,49.3,Term 1
+S00113,English,57.9,Term 1
+S00113,Social Studies,41.7,Term 1
+S00113,Computer Science,54.7,Term 2
+S00114,Mathematics,65.2,Term 1
+S00114,Science,74.2,Term 1
+S00114,English,58.3,Term 2
+S00114,Social Studies,61.7,Term 2
+S00114,Computer Science,65.3,Term 1
+S00115,Mathematics,82.0,Term 2
+S00115,Science,79.1,Term 1
+S00115,English,87.0,Term 1
+S00115,Social Studies,81.2,Term 2
+S00115,Computer Science,80.3,Term 2
+S00116,Mathematics,68.4,Term 2
+S00116,Science,82.5,Term 1
+S00116,English,59.8,Term 1
+S00116,Social Studies,68.0,Term 2
+S00116,Computer Science,65.4,Term 2
+S00117,Mathematics,82.3,Term 1
+S00117,Science,77.9,Term 2
+S00117,English,77.2,Term 2
+S00117,Social Studies,70.5,Term 2
+S00117,Computer Science,68.2,Term 1
+S00118,Mathematics,80.3,Term 1
+S00118,Science,78.6,Term 1
+S00118,English,86.0,Term 1
+S00118,Social Studies,74.8,Term 1
+S00118,Computer Science,77.7,Term 1
+S00119,Mathematics,83.0,Term 2
+S00119,Science,87.5,Term 1
+S00119,English,78.4,Term 1
+S00119,Social Studies,87.7,Term 1
+S00119,Computer Science,,Term 1
+S00120,Mathematics,94.5,Term 1
+S00120,Science,92.5,Term 2
+S00120,English,98.9,Term 1
+S00120,Social Studies,91.8,Term 2
+S00120,Computer Science,85.9,Term 1
+S00121,Mathematics,86.8,Term 1
+S00121,Science,92.0,Term 1
+S00121,English,85.7,Term 2
+S00121,Social Studies,91.7,Term 2
+S00121,Computer Science,79.6,Term 1
+S00122,Mathematics,52.3,Term 1
+S00122,Science,65.3,Term 2
+S00122,English,49.0,Term 2
+S00122,Social Studies,50.1,Term 1
+S00122,Computer Science,52.3,Term 1
+S00123,Mathematics,76.2,Term 1
+S00123,Science,68.7,Term 1
+S00123,English,78.3,Term 1
+S00123,Social Studies,75.5,Term 1
+S00123,Computer Science,80.9,Term 2
+S00124,Mathematics,81.3,Term 2
+S00124,Science,86.6,Term 2
+S00124,English,84.4,Term 1
+S00124,Social Studies,88.2,Term 1
+S00124,Computer Science,86.6,Term 2
+S00125,Mathematics,74.2,Term 2
+S00125,Science,70.3,Term 1
+S00125,English,74.3,Term 1
+S00125,Social Studies,70.1,Term 2
+S00125,Computer Science,69.0,Term 1
+S00126,Mathematics,90.0,Term 2
+S00126,Science,91.8,Term 1
+S00126,English,88.1,Term 2
+S00126,Social Studies,83.1,Term 1
+S00126,Computer Science,85.5,Term 2
+S00127,Mathematics,65.3,Term 2
+S00127,Science,69.1,Term 2
+S00127,English,84.9,Term 2
+S00127,Social Studies,75.5,Term 1
+S00127,Computer Science,58.7,Term 1
+S00128,Mathematics,77.3,Term 2
+S00128,Science,68.9,Term 2
+S00128,English,89.9,Term 1
+S00128,Social Studies,83.0,Term 1
+S00128,Computer Science,81.2,Term 2
+S00129,Mathematics,70.7,Term 2
+S00129,Science,72.8,Term 1
+S00129,English,70.6,Term 1
+S00129,Social Studies,63.8,Term 1
+S00129,Computer Science,68.9,Term 1
+S00130,Mathematics,78.2,Term 2
+S00130,Science,70.2,Term 2
+S00130,English,78.0,Term 2
+S00130,Social Studies,76.4,Term 2
+S00130,Computer Science,77.8,Term 2
+S00131,Mathematics,73.8,Term 1
+S00131,Science,87.5,Term 2
+S00131,English,86.9,Term 2
+S00131,Social Studies,74.3,Term 1
+S00131,Computer Science,81.8,Term 1
+S00132,Mathematics,58.0,Term 2
+S00132,Science,66.7,Term 2
+S00132,English,63.9,Term 2
+S00132,Social Studies,72.5,Term 1
+S00132,Computer Science,61.2,Term 1
+S00133,Mathematics,63.6,Term 2
+S00133,Science,48.3,Term 1
+S00133,English,73.5,Term 2
+S00133,Social Studies,64.4,Term 1
+S00133,Computer Science,65.5,Term 1
+S00134,Mathematics,68.5,Term 1
+S00134,Science,72.9,Term 2
+S00134,English,68.9,Term 1
+S00134,Social Studies,70.5,Term 2
+S00134,Computer Science,75.5,Term 2
+S00135,Mathematics,68.0,Term 2
+S00135,Science,51.8,Term 1
+S00135,English,63.1,Term 2
+S00135,Social Studies,54.3,Term 2
+S00135,Computer Science,50.7,Term 2
+S00136,Mathematics,81.4,Term 1
+S00136,Science,79.0,Term 2
+S00136,English,80.0,Term 2
+S00136,Social Studies,76.6,Term 1
+S00136,Computer Science,82.8,Term 2
+S00137,Mathematics,64.2,Term 2
+S00137,Science,70.7,Term 1
+S00137,English,56.2,Term 1
+S00137,Social Studies,60.6,Term 1
+S00137,Computer Science,60.0,Term 2
+S00138,Mathematics,57.5,Term 1
+S00138,Science,63.9,Term 2
+S00138,English,66.4,Term 2
+S00138,Social Studies,64.8,Term 2
+S00138,Computer Science,55.9,Term 2
+S00139,Mathematics,79.9,Term 1
+S00139,Science,76.1,Term 1
+S00139,English,69.7,Term 1
+S00139,Social Studies,70.5,Term 2
+S00139,Computer Science,87.2,Term 1
+S00140,Mathematics,92.2,Term 1
+S00140,Science,83.9,Term 2
+S00140,English,96.9,Term 1
+S00140,Social Studies,90.4,Term 2
+S00140,Computer Science,99.3,Term 2
+S00141,Mathematics,57.8,Term 2
+S00141,Science,53.7,Term 1
+S00141,English,59.5,Term 1
+S00141,Social Studies,51.2,Term 1
+S00141,Computer Science,60.5,Term 1
+S00142,Mathematics,55.0,Term 1
+S00142,Science,63.7,Term 2
+S00142,English,61.7,Term 1
+S00142,Social Studies,47.7,Term 2
+S00142,Computer Science,60.1,Term 2
+S00143,Mathematics,74.0,Term 1
+S00143,Science,85.1,Term 1
+S00143,English,69.0,Term 1
+S00143,Social Studies,72.7,Term 2
+S00143,Computer Science,62.7,Term 1
+S00144,Mathematics,48.4,Term 1
+S00144,Science,51.0,Term 2
+S00144,English,50.6,Term 1
+S00144,Social Studies,55.6,Term 2
+S00144,Computer Science,56.2,Term 1
+S00145,Mathematics,82.0,Term 1
+S00145,Science,85.9,Term 2
+S00145,English,78.7,Term 2
+S00145,Social Studies,85.2,Term 1
+S00145,Computer Science,85.9,Term 2
+S00146,Mathematics,47.4,Term 1
+S00146,Science,62.7,Term 1
+S00146,English,82.0,Term 2
+S00146,Social Studies,66.1,Term 1
+S00146,Computer Science,62.8,Term 2
+S00147,Mathematics,79.6,Term 1
+S00147,Science,74.9,Term 1
+S00147,English,71.7,Term 1
+S00147,Social Studies,65.2,Term 1
+S00147,Computer Science,71.1,Term 1
+S00148,Mathematics,61.5,Term 1
+S00148,Science,68.4,Term 1
+S00148,English,65.7,Term 2
+S00148,Social Studies,55.8,Term 2
+S00148,Computer Science,53.5,Term 1
+S00149,Mathematics,59.7,Term 2
+S00149,Science,60.4,Term 2
+S00149,English,61.7,Term 1
+S00149,Social Studies,59.0,Term 2
+S00149,Computer Science,49.8,Term 1
+S00150,Mathematics,56.9,Term 2
+S00150,Science,45.2,Term 2
+S00150,English,61.5,Term 1
+S00150,Social Studies,37.5,Term 2
+S00150,Computer Science,43.5,Term 1
+S00151,Mathematics,61.9,Term 2
+S00151,Science,64.3,Term 1
+S00151,English,57.0,Term 1
+S00151,Social Studies,63.9,Term 1
+S00151,Computer Science,52.5,Term 1
+S00152,Mathematics,53.3,Term 2
+S00152,Science,57.2,Term 1
+S00152,English,56.7,Term 2
+S00152,Social Studies,,Term 2
+S00152,Computer Science,81.1,Term 1
+S00153,Mathematics,53.8,Term 1
+S00153,Science,59.2,Term 1
+S00153,English,55.5,Term 2
+S00153,Social Studies,63.6,Term 1
+S00153,Computer Science,48.9,Term 2
+S00154,Mathematics,78.5,Term 2
+S00154,Science,88.1,Term 2
+S00154,English,84.2,Term 2
+S00154,Social Studies,84.7,Term 1
+S00154,Computer Science,79.7,Term 2
+S00155,Mathematics,34.4,Term 2
+S00155,Science,45.3,Term 1
+S00155,English,39.5,Term 2
+S00155,Social Studies,45.4,Term 2
+S00155,Computer Science,33.1,Term 2
+S00156,Mathematics,77.9,Term 2
+S00156,Science,58.6,Term 1
+S00156,English,73.8,Term 2
+S00156,Social Studies,83.5,Term 2
+S00156,Computer Science,67.3,Term 1
+S00157,Mathematics,86.2,Term 1
+S00157,Science,91.1,Term 1
+S00157,English,83.7,Term 2
+S00157,Social Studies,81.3,Term 1
+S00157,Computer Science,83.4,Term 1
+S00158,Mathematics,59.2,Term 1
+S00158,Science,57.4,Term 2
+S00158,English,69.3,Term 2
+S00158,Social Studies,59.2,Term 1
+S00158,Computer Science,55.5,Term 1
+S00159,Mathematics,64.8,Term 2
+S00159,Science,48.5,Term 2
+S00159,English,64.8,Term 1
+S00159,Social Studies,66.1,Term 1
+S00159,Computer Science,69.5,Term 2
+S00160,Mathematics,60.1,Term 1
+S00160,Science,66.1,Term 2
+S00160,English,65.9,Term 2
+S00160,Social Studies,72.9,Term 1
+S00160,Computer Science,65.4,Term 1
+S00161,Mathematics,60.6,Term 2
+S00161,Science,67.3,Term 1
+S00161,English,69.0,Term 2
+S00161,Social Studies,75.6,Term 1
+S00161,Computer Science,69.2,Term 2
+S00162,Mathematics,89.0,Term 2
+S00162,Science,77.0,Term 2
+S00162,English,74.8,Term 1
+S00162,Social Studies,77.8,Term 2
+S00162,Computer Science,80.2,Term 1
+S00163,Mathematics,65.8,Term 1
+S00163,Science,65.6,Term 1
+S00163,English,68.8,Term 1
+S00163,Social Studies,63.2,Term 2
+S00163,Computer Science,59.0,Term 1
+S00164,Mathematics,70.6,Term 2
+S00164,Science,76.9,Term 2
+S00164,English,71.4,Term 1
+S00164,Social Studies,82.9,Term 1
+S00164,Computer Science,60.0,Term 1
+S00165,Mathematics,88.1,Term 1
+S00165,Science,82.5,Term 2
+S00165,English,84.8,Term 1
+S00165,Social Studies,84.0,Term 2
+S00165,Computer Science,90.6,Term 1
+S00166,Mathematics,91.5,Term 2
+S00166,Science,100.0,Term 2
+S00166,English,87.6,Term 1
+S00166,Social Studies,93.9,Term 1
+S00166,Computer Science,94.0,Term 2
+S00167,Mathematics,52.3,Term 2
+S00167,Science,46.3,Term 2
+S00167,English,55.1,Term 2
+S00167,Social Studies,45.0,Term 2
+S00167,Computer Science,39.7,Term 1
+S00168,Mathematics,52.2,Term 2
+S00168,Science,53.9,Term 1
+S00168,English,54.1,Term 2
+S00168,Social Studies,47.5,Term 1
+S00168,Computer Science,56.8,Term 2
+S00169,Mathematics,58.4,Term 2
+S00169,Science,65.6,Term 2
+S00169,English,58.8,Term 2
+S00169,Social Studies,48.5,Term 2
+S00169,Computer Science,64.0,Term 1
+S00170,Mathematics,68.5,Term 1
+S00170,Science,78.6,Term 2
+S00170,English,67.1,Term 2
+S00170,Social Studies,74.8,Term 1
+S00170,Computer Science,71.7,Term 1
+S00171,Mathematics,92.2,Term 2
+S00171,Science,100.0,Term 2
+S00171,English,100.0,Term 2
+S00171,Social Studies,100.0,Term 2
+S00171,Computer Science,100.0,Term 1
+S00172,Mathematics,65.1,Term 1
+S00172,Science,54.2,Term 2
+S00172,English,58.4,Term 1
+S00172,Social Studies,56.4,Term 2
+S00172,Computer Science,59.0,Term 1
+S00173,Mathematics,47.3,Term 1
+S00173,Science,50.2,Term 1
+S00173,English,51.2,Term 2
+S00173,Social Studies,57.2,Term 1
+S00173,Computer Science,53.6,Term 1
+S00174,Mathematics,81.5,Term 2
+S00174,Science,89.4,Term 2
+S00174,English,78.2,Term 2
+S00174,Social Studies,81.3,Term 1
+S00174,Computer Science,73.0,Term 1
+S00175,Mathematics,65.4,Term 1
+S00175,Science,60.0,Term 2
+S00175,English,49.2,Term 2
+S00175,Social Studies,60.0,Term 1
+S00175,Computer Science,58.9,Term 2
+S00176,Mathematics,68.4,Term 2
+S00176,Science,64.8,Term 1
+S00176,English,66.4,Term 2
+S00176,Social Studies,72.0,Term 1
+S00176,Computer Science,62.7,Term 1
+S00177,Mathematics,75.0,Term 1
+S00177,Science,75.1,Term 1
+S00177,English,84.3,Term 1
+S00177,Social Studies,78.9,Term 1
+S00177,Computer Science,74.2,Term 1
+S00178,Mathematics,71.3,Term 1
+S00178,Science,61.3,Term 1
+S00178,English,74.0,Term 1
+S00178,Social Studies,70.0,Term 2
+S00178,Computer Science,62.2,Term 2
+S00179,Mathematics,59.7,Term 2
+S00179,Science,47.0,Term 2
+S00179,English,67.4,Term 1
+S00179,Social Studies,48.1,Term 2
+S00179,Computer Science,55.8,Term 1
+S00180,Mathematics,35.8,Term 1
+S00180,Science,33.1,Term 2
+S00180,English,39.1,Term 2
+S00180,Social Studies,37.3,Term 1
+S00180,Computer Science,34.2,Term 1
+S00181,Mathematics,100.0,Term 1
+S00181,Science,97.3,Term 2
+S00181,English,100.0,Term 1
+S00181,Social Studies,84.4,Term 1
+S00181,Computer Science,98.2,Term 2
+S00182,Mathematics,80.5,Term 2
+S00182,Science,84.7,Term 2
+S00182,English,76.9,Term 1
+S00182,Social Studies,88.6,Term 2
+S00182,Computer Science,84.5,Term 1
+S00183,Mathematics,72.3,Term 2
+S00183,Science,76.5,Term 2
+S00183,English,71.5,Term 2
+S00183,Social Studies,56.3,Term 2
+S00183,Computer Science,69.1,Term 2
+S00184,Mathematics,68.9,Term 1
+S00184,Science,66.0,Term 1
+S00184,English,73.3,Term 2
+S00184,Social Studies,73.9,Term 2
+S00184,Computer Science,75.3,Term 1
+S00185,Mathematics,54.2,Term 2
+S00185,Science,55.0,Term 1
+S00185,English,51.5,Term 2
+S00185,Social Studies,55.5,Term 2
+S00185,Computer Science,49.7,Term 2
+S00186,Mathematics,47.9,Term 2
+S00186,Science,53.2,Term 1
+S00186,English,64.1,Term 2
+S00186,Social Studies,35.2,Term 2
+S00186,Computer Science,44.9,Term 1
+S00187,Mathematics,67.5,Term 2
+S00187,Science,60.6,Term 2
+S00187,English,66.6,Term 2
+S00187,Social Studies,71.8,Term 1
+S00187,Computer Science,61.4,Term 1
+S00188,Mathematics,75.4,Term 1
+S00188,Science,71.0,Term 1
+S00188,English,56.0,Term 1
+S00188,Social Studies,78.1,Term 2
+S00188,Computer Science,61.6,Term 1
+S00189,Mathematics,71.8,Term 2
+S00189,Science,71.5,Term 2
+S00189,English,70.1,Term 1
+S00189,Social Studies,78.0,Term 2
+S00189,Computer Science,69.6,Term 2
+S00190,Mathematics,53.8,Term 1
+S00190,Science,57.2,Term 1
+S00190,English,45.2,Term 2
+S00190,Social Studies,61.9,Term 1
+S00190,Computer Science,52.9,Term 1
+S00191,Mathematics,89.8,Term 2
+S00191,Science,83.4,Term 2
+S00191,English,84.7,Term 1
+S00191,Social Studies,78.8,Term 1
+S00191,Computer Science,77.5,Term 2
+S00192,Mathematics,41.5,Term 2
+S00192,Science,39.3,Term 2
+S00192,English,28.4,Term 1
+S00192,Social Studies,44.3,Term 2
+S00192,Computer Science,51.7,Term 2
+S00193,Mathematics,69.9,Term 2
+S00193,Science,61.3,Term 2
+S00193,English,,Term 2
+S00193,Social Studies,63.3,Term 1
+S00193,Computer Science,60.9,Term 2
+S00194,Mathematics,62.5,Term 1
+S00194,Science,57.4,Term 2
+S00194,English,52.4,Term 2
+S00194,Social Studies,57.5,Term 1
+S00194,Computer Science,55.5,Term 1
+S00195,Mathematics,86.8,Term 1
+S00195,Science,73.6,Term 1
+S00195,English,70.1,Term 1
+S00195,Social Studies,85.5,Term 2
+S00195,Computer Science,91.6,Term 2
+S00196,Mathematics,61.0,Term 2
+S00196,Science,59.3,Term 2
+S00196,English,66.4,Term 2
+S00196,Social Studies,67.1,Term 2
+S00196,Computer Science,64.9,Term 2
+S00197,Mathematics,72.9,Term 1
+S00197,Science,,Term 1
+S00197,English,70.3,Term 1
+S00197,Social Studies,86.1,Term 1
+S00197,Computer Science,84.2,Term 1
+S00198,Mathematics,79.1,Term 1
+S00198,Science,92.2,Term 2
+S00198,English,85.9,Term 2
+S00198,Social Studies,88.5,Term 1
+S00198,Computer Science,,Term 1
+S00199,Mathematics,66.3,Term 1
+S00199,Science,58.1,Term 1
+S00199,English,64.1,Term 2
+S00199,Social Studies,66.0,Term 2
+S00199,Computer Science,60.4,Term 2
+S00200,Mathematics,85.6,Term 1
+S00200,Science,75.0,Term 2
+S00200,English,72.1,Term 1
+S00200,Social Studies,72.8,Term 2
+S00200,Computer Science,79.1,Term 1
+S00201,Mathematics,95.4,Term 2
+S00201,Science,94.8,Term 1
+S00201,English,87.0,Term 2
+S00201,Social Studies,96.4,Term 2
+S00201,Computer Science,98.2,Term 1
+S00202,Mathematics,63.9,Term 2
+S00202,Science,60.1,Term 2
+S00202,English,68.5,Term 1
+S00202,Social Studies,72.1,Term 1
+S00202,Computer Science,66.3,Term 1
+S00203,Mathematics,71.2,Term 2
+S00203,Science,67.0,Term 2
+S00203,English,66.2,Term 1
+S00203,Social Studies,68.5,Term 1
+S00203,Computer Science,71.6,Term 1
+S00204,Mathematics,78.2,Term 2
+S00204,Science,76.6,Term 2
+S00204,English,81.1,Term 1
+S00204,Social Studies,,Term 1
+S00204,Computer Science,70.7,Term 2
+S00205,Mathematics,61.5,Term 2
+S00205,Science,81.2,Term 1
+S00205,English,67.7,Term 1
+S00205,Social Studies,68.7,Term 2
+S00205,Computer Science,82.1,Term 1
+S00206,Mathematics,61.3,Term 1
+S00206,Science,64.6,Term 1
+S00206,English,,Term 2
+S00206,Social Studies,65.6,Term 1
+S00206,Computer Science,66.5,Term 2
+S00207,Mathematics,69.8,Term 1
+S00207,Science,74.5,Term 2
+S00207,English,68.4,Term 2
+S00207,Social Studies,74.0,Term 2
+S00207,Computer Science,77.4,Term 2
+S00208,Mathematics,51.7,Term 1
+S00208,Science,54.1,Term 1
+S00208,English,41.7,Term 1
+S00208,Social Studies,34.8,Term 2
+S00208,Computer Science,54.9,Term 2
+S00209,Mathematics,63.9,Term 1
+S00209,Science,59.1,Term 2
+S00209,English,59.1,Term 2
+S00209,Social Studies,57.1,Term 1
+S00209,Computer Science,59.8,Term 2
+S00210,Mathematics,50.0,Term 1
+S00210,Science,57.7,Term 1
+S00210,English,51.5,Term 2
+S00210,Social Studies,56.0,Term 2
+S00210,Computer Science,53.0,Term 2
+S00211,Mathematics,55.5,Term 2
+S00211,Science,66.3,Term 2
+S00211,English,56.3,Term 2
+S00211,Social Studies,63.5,Term 2
+S00211,Computer Science,51.9,Term 2
+S00212,Mathematics,75.3,Term 2
+S00212,Science,69.1,Term 2
+S00212,English,63.3,Term 1
+S00212,Social Studies,72.0,Term 1
+S00212,Computer Science,73.6,Term 1
+S00213,Mathematics,55.6,Term 1
+S00213,Science,65.1,Term 1
+S00213,English,59.0,Term 1
+S00213,Social Studies,57.2,Term 1
+S00213,Computer Science,64.7,Term 1
+S00214,Mathematics,61.6,Term 2
+S00214,Science,71.0,Term 2
+S00214,English,63.7,Term 1
+S00214,Social Studies,71.3,Term 2
+S00214,Computer Science,61.8,Term 2
+S00215,Mathematics,78.1,Term 2
+S00215,Science,73.5,Term 1
+S00215,English,73.7,Term 1
+S00215,Social Studies,73.4,Term 1
+S00215,Computer Science,75.9,Term 1
+S00216,Mathematics,74.5,Term 2
+S00216,Science,70.5,Term 1
+S00216,English,83.4,Term 1
+S00216,Social Studies,66.7,Term 2
+S00216,Computer Science,76.8,Term 1
+S00217,Mathematics,62.8,Term 1
+S00217,Science,67.4,Term 2
+S00217,English,53.1,Term 2
+S00217,Social Studies,70.0,Term 1
+S00217,Computer Science,53.9,Term 2
+S00218,Mathematics,60.7,Term 1
+S00218,Science,52.2,Term 1
+S00218,English,64.6,Term 1
+S00218,Social Studies,61.7,Term 2
+S00218,Computer Science,42.6,Term 1
+S00219,Mathematics,51.2,Term 2
+S00219,Science,57.9,Term 2
+S00219,English,49.1,Term 2
+S00219,Social Studies,51.2,Term 2
+S00219,Computer Science,59.1,Term 2
+S00220,Mathematics,60.7,Term 1
+S00220,Science,50.9,Term 1
+S00220,English,64.9,Term 2
+S00220,Social Studies,67.4,Term 1
+S00220,Computer Science,52.2,Term 2
+S00221,Mathematics,34.6,Term 1
+S00221,Science,50.3,Term 1
+S00221,English,41.2,Term 2
+S00221,Social Studies,50.8,Term 1
+S00221,Computer Science,36.6,Term 1
+S00222,Mathematics,60.3,Term 1
+S00222,Science,67.4,Term 1
+S00222,English,59.7,Term 2
+S00222,Social Studies,54.9,Term 2
+S00222,Computer Science,62.8,Term 2
+S00223,Mathematics,73.6,Term 2
+S00223,Science,69.6,Term 1
+S00223,English,67.0,Term 2
+S00223,Social Studies,70.8,Term 2
+S00223,Computer Science,56.0,Term 1
+S00224,Mathematics,83.3,Term 2
+S00224,Science,79.3,Term 2
+S00224,English,70.4,Term 2
+S00224,Social Studies,67.0,Term 1
+S00224,Computer Science,83.8,Term 2
+S00225,Mathematics,59.2,Term 2
+S00225,Science,61.7,Term 1
+S00225,English,56.9,Term 2
+S00225,Social Studies,60.6,Term 1
+S00225,Computer Science,69.3,Term 2
+S00226,Mathematics,71.8,Term 1
+S00226,Science,62.7,Term 2
+S00226,English,62.3,Term 2
+S00226,Social Studies,66.0,Term 1
+S00226,Computer Science,65.9,Term 1
+S00227,Mathematics,84.2,Term 2
+S00227,Science,77.5,Term 2
+S00227,English,90.6,Term 1
+S00227,Social Studies,80.0,Term 2
+S00227,Computer Science,76.0,Term 2
+S00228,Mathematics,86.1,Term 1
+S00228,Science,82.1,Term 2
+S00228,English,82.7,Term 1
+S00228,Social Studies,85.7,Term 2
+S00228,Computer Science,93.7,Term 2
+S00229,Mathematics,57.8,Term 2
+S00229,Science,61.9,Term 1
+S00229,English,68.3,Term 2
+S00229,Social Studies,64.0,Term 1
+S00229,Computer Science,61.3,Term 2
+S00230,Mathematics,84.3,Term 2
+S00230,Science,78.7,Term 1
+S00230,English,81.6,Term 2
+S00230,Social Studies,76.1,Term 1
+S00230,Computer Science,76.3,Term 2
+S00231,Mathematics,57.8,Term 2
+S00231,Science,67.9,Term 1
+S00231,English,65.4,Term 2
+S00231,Social Studies,62.9,Term 2
+S00231,Computer Science,66.5,Term 1
+S00232,Mathematics,60.1,Term 2
+S00232,Science,61.0,Term 1
+S00232,English,59.8,Term 1
+S00232,Social Studies,72.5,Term 2
+S00232,Computer Science,54.5,Term 1
+S00233,Mathematics,79.9,Term 1
+S00233,Science,68.5,Term 1
+S00233,English,69.2,Term 1
+S00233,Social Studies,69.0,Term 2
+S00233,Computer Science,64.1,Term 1
+S00234,Mathematics,80.2,Term 2
+S00234,Science,,Term 1
+S00234,English,77.8,Term 2
+S00234,Social Studies,82.5,Term 1
+S00234,Computer Science,79.5,Term 1
+S00235,Mathematics,61.0,Term 1
+S00235,Science,52.7,Term 2
+S00235,English,55.6,Term 2
+S00235,Social Studies,58.9,Term 2
+S00235,Computer Science,53.6,Term 1
+S00236,Mathematics,67.7,Term 2
+S00236,Science,87.3,Term 1
+S00236,English,69.1,Term 2
+S00236,Social Studies,75.6,Term 2
+S00236,Computer Science,66.4,Term 1
+S00237,Mathematics,52.2,Term 2
+S00237,Science,50.9,Term 2
+S00237,English,50.9,Term 1
+S00237,Social Studies,52.7,Term 1
+S00237,Computer Science,58.1,Term 1
+S00238,Mathematics,,Term 1
+S00238,Science,89.6,Term 2
+S00238,English,100.0,Term 1
+S00238,Social Studies,99.3,Term 2
+S00238,Computer Science,85.5,Term 2
+S00239,Mathematics,61.0,Term 1
+S00239,Science,73.2,Term 1
+S00239,English,60.7,Term 2
+S00239,Social Studies,60.1,Term 1
+S00239,Computer Science,69.7,Term 2
+S00240,Mathematics,61.1,Term 1
+S00240,Science,65.5,Term 1
+S00240,English,63.0,Term 2
+S00240,Social Studies,47.6,Term 1
+S00240,Computer Science,54.5,Term 2
+S00241,Mathematics,73.0,Term 1
+S00241,Science,88.7,Term 1
+S00241,English,81.0,Term 1
+S00241,Social Studies,82.9,Term 2
+S00241,Computer Science,83.1,Term 1
+S00242,Mathematics,43.0,Term 1
+S00242,Science,41.0,Term 1
+S00242,English,48.7,Term 2
+S00242,Social Studies,56.3,Term 1
+S00242,Computer Science,45.9,Term 1
+S00243,Mathematics,53.5,Term 2
+S00243,Science,62.9,Term 2
+S00243,English,63.7,Term 1
+S00243,Social Studies,64.0,Term 1
+S00243,Computer Science,68.7,Term 2
+S00244,Mathematics,82.1,Term 2
+S00244,Science,84.6,Term 1
+S00244,English,73.0,Term 2
+S00244,Social Studies,85.8,Term 2
+S00244,Computer Science,82.4,Term 2
+S00245,Mathematics,48.5,Term 1
+S00245,Science,42.5,Term 1
+S00245,English,52.5,Term 2
+S00245,Social Studies,49.2,Term 1
+S00245,Computer Science,47.0,Term 1
+S00246,Mathematics,86.5,Term 1
+S00246,Science,85.6,Term 1
+S00246,English,87.6,Term 1
+S00246,Social Studies,88.1,Term 2
+S00246,Computer Science,82.4,Term 1
+S00247,Mathematics,76.5,Term 2
+S00247,Science,70.9,Term 2
+S00247,English,64.8,Term 1
+S00247,Social Studies,81.2,Term 2
+S00247,Computer Science,81.9,Term 2
+S00248,Mathematics,83.6,Term 1
+S00248,Science,88.5,Term 2
+S00248,English,79.8,Term 1
+S00248,Social Studies,87.6,Term 1
+S00248,Computer Science,77.1,Term 2
+S00249,Mathematics,61.4,Term 2
+S00249,Science,59.4,Term 1
+S00249,English,64.3,Term 1
+S00249,Social Studies,72.1,Term 1
+S00249,Computer Science,63.9,Term 1
+S00250,Mathematics,92.6,Term 1
+S00250,Science,90.7,Term 1
+S00250,English,80.5,Term 2
+S00250,Social Studies,76.0,Term 1
+S00250,Computer Science,92.7,Term 1
+S00251,Mathematics,44.2,Term 1
+S00251,Science,43.2,Term 2
+S00251,English,62.1,Term 1
+S00251,Social Studies,46.3,Term 2
+S00251,Computer Science,53.6,Term 2
+S00252,Mathematics,76.6,Term 1
+S00252,Science,60.7,Term 1
+S00252,English,69.2,Term 2
+S00252,Social Studies,70.7,Term 2
+S00252,Computer Science,77.3,Term 1
+S00253,Mathematics,67.0,Term 1
+S00253,Science,63.7,Term 2
+S00253,English,71.9,Term 2
+S00253,Social Studies,71.0,Term 2
+S00253,Computer Science,63.1,Term 2
+S00254,Mathematics,64.3,Term 1
+S00254,Science,73.6,Term 2
+S00254,English,67.9,Term 1
+S00254,Social Studies,70.7,Term 2
+S00254,Computer Science,79.2,Term 2
+S00255,Mathematics,99.9,Term 2
+S00255,Science,97.8,Term 2
+S00255,English,96.6,Term 1
+S00255,Social Studies,100.0,Term 1
+S00255,Computer Science,97.6,Term 2
+S00256,Mathematics,83.8,Term 2
+S00256,Science,78.3,Term 2
+S00256,English,72.3,Term 2
+S00256,Social Studies,79.1,Term 1
+S00256,Computer Science,70.4,Term 2
+S00257,Mathematics,47.4,Term 2
+S00257,Science,52.1,Term 2
+S00257,English,48.5,Term 1
+S00257,Social Studies,38.5,Term 1
+S00257,Computer Science,20.4,Term 2
+S00258,Mathematics,67.2,Term 1
+S00258,Science,61.1,Term 2
+S00258,English,71.7,Term 2
+S00258,Social Studies,58.5,Term 2
+S00258,Computer Science,66.4,Term 2
+S00259,Mathematics,68.1,Term 2
+S00259,Science,58.1,Term 2
+S00259,English,65.9,Term 1
+S00259,Social Studies,68.1,Term 1
+S00259,Computer Science,64.1,Term 1
+S00260,Mathematics,48.1,Term 2
+S00260,Science,45.3,Term 1
+S00260,English,53.1,Term 1
+S00260,Social Studies,56.9,Term 2
+S00260,Computer Science,53.0,Term 2
+S00261,Mathematics,75.9,Term 2
+S00261,Science,78.1,Term 2
+S00261,English,65.3,Term 1
+S00261,Social Studies,77.4,Term 1
+S00261,Computer Science,82.3,Term 2
+S00262,Mathematics,63.8,Term 1
+S00262,Science,50.6,Term 2
+S00262,English,59.9,Term 2
+S00262,Social Studies,58.5,Term 1
+S00262,Computer Science,62.4,Term 2
+S00263,Mathematics,90.8,Term 2
+S00263,Science,58.3,Term 2
+S00263,English,68.7,Term 2
+S00263,Social Studies,73.3,Term 2
+S00263,Computer Science,77.9,Term 2
+S00264,Mathematics,60.0,Term 1
+S00264,Science,54.6,Term 1
+S00264,English,55.9,Term 2
+S00264,Social Studies,58.8,Term 1
+S00264,Computer Science,73.2,Term 2
+S00265,Mathematics,78.1,Term 1
+S00265,Science,67.9,Term 2
+S00265,English,59.7,Term 2
+S00265,Social Studies,66.4,Term 2
+S00265,Computer Science,67.6,Term 1
+S00266,Mathematics,48.1,Term 2
+S00266,Science,66.7,Term 1
+S00266,English,52.1,Term 2
+S00266,Social Studies,63.1,Term 2
+S00266,Computer Science,61.9,Term 1
+S00267,Mathematics,46.1,Term 1
+S00267,Science,45.6,Term 1
+S00267,English,49.9,Term 1
+S00267,Social Studies,42.0,Term 2
+S00267,Computer Science,44.9,Term 2
+S00268,Mathematics,68.5,Term 1
+S00268,Science,79.8,Term 2
+S00268,English,75.8,Term 2
+S00268,Social Studies,79.2,Term 2
+S00268,Computer Science,72.1,Term 2
+S00269,Mathematics,80.6,Term 2
+S00269,Science,82.6,Term 2
+S00269,English,92.4,Term 1
+S00269,Social Studies,85.0,Term 1
+S00269,Computer Science,83.9,Term 1
+S00270,Mathematics,57.5,Term 2
+S00270,Science,68.0,Term 1
+S00270,English,70.0,Term 2
+S00270,Social Studies,65.1,Term 2
+S00270,Computer Science,60.2,Term 2
+S00271,Mathematics,92.2,Term 2
+S00271,Science,83.5,Term 1
+S00271,English,86.1,Term 1
+S00271,Social Studies,79.9,Term 2
+S00271,Computer Science,,Term 2
+S00272,Mathematics,39.8,Term 2
+S00272,Science,47.4,Term 2
+S00272,English,49.3,Term 2
+S00272,Social Studies,44.2,Term 2
+S00272,Computer Science,51.0,Term 2
+S00273,Mathematics,65.0,Term 1
+S00273,Science,66.9,Term 2
+S00273,English,73.7,Term 1
+S00273,Social Studies,76.1,Term 1
+S00273,Computer Science,78.5,Term 1
+S00274,Mathematics,40.5,Term 1
+S00274,Science,64.4,Term 2
+S00274,English,50.6,Term 2
+S00274,Social Studies,58.3,Term 1
+S00274,Computer Science,52.5,Term 1
+S00275,Mathematics,61.2,Term 1
+S00275,Science,55.6,Term 2
+S00275,English,61.7,Term 2
+S00275,Social Studies,56.4,Term 2
+S00275,Computer Science,46.8,Term 2
+S00276,Mathematics,75.2,Term 1
+S00276,Science,65.0,Term 1
+S00276,English,70.3,Term 1
+S00276,Social Studies,76.2,Term 1
+S00276,Computer Science,61.8,Term 1
+S00277,Mathematics,63.2,Term 1
+S00277,Science,68.0,Term 2
+S00277,English,61.6,Term 1
+S00277,Social Studies,57.9,Term 2
+S00277,Computer Science,,Term 2
+S00278,Mathematics,65.1,Term 1
+S00278,Science,64.7,Term 1
+S00278,English,61.4,Term 2
+S00278,Social Studies,67.8,Term 2
+S00278,Computer Science,69.7,Term 1
+S00279,Mathematics,53.4,Term 1
+S00279,Science,49.3,Term 1
+S00279,English,48.5,Term 1
+S00279,Social Studies,50.8,Term 2
+S00279,Computer Science,57.4,Term 2
+S00280,Mathematics,65.4,Term 1
+S00280,Science,59.8,Term 2
+S00280,English,66.4,Term 2
+S00280,Social Studies,67.4,Term 2
+S00280,Computer Science,61.6,Term 2
+S00281,Mathematics,70.8,Term 1
+S00281,Science,76.3,Term 2
+S00281,English,66.3,Term 1
+S00281,Social Studies,80.0,Term 2
+S00281,Computer Science,74.0,Term 1
+S00282,Mathematics,78.9,Term 1
+S00282,Science,75.9,Term 2
+S00282,English,71.6,Term 2
+S00282,Social Studies,75.0,Term 1
+S00282,Computer Science,75.7,Term 2
+S00283,Mathematics,,Term 1
+S00283,Science,91.0,Term 1
+S00283,English,82.2,Term 2
+S00283,Social Studies,85.0,Term 2
+S00283,Computer Science,74.9,Term 2
+S00284,Mathematics,50.4,Term 1
+S00284,Science,52.5,Term 1
+S00284,English,59.4,Term 2
+S00284,Social Studies,65.6,Term 2
+S00284,Computer Science,52.6,Term 1
+S00285,Mathematics,98.8,Term 2
+S00285,Science,93.5,Term 1
+S00285,English,97.1,Term 1
+S00285,Social Studies,94.5,Term 2
+S00285,Computer Science,100.0,Term 2
+S00286,Mathematics,47.4,Term 2
+S00286,Science,62.1,Term 2
+S00286,English,66.9,Term 2
+S00286,Social Studies,67.6,Term 1
+S00286,Computer Science,57.9,Term 1
+S00287,Mathematics,79.5,Term 2
+S00287,Science,87.5,Term 1
+S00287,English,79.0,Term 2
+S00287,Social Studies,77.0,Term 2
+S00287,Computer Science,89.1,Term 2
+S00288,Mathematics,45.1,Term 2
+S00288,Science,58.7,Term 1
+S00288,English,54.6,Term 1
+S00288,Social Studies,40.1,Term 1
+S00288,Computer Science,61.1,Term 2
+S00289,Mathematics,59.4,Term 2
+S00289,Science,61.4,Term 2
+S00289,English,74.2,Term 1
+S00289,Social Studies,62.0,Term 2
+S00289,Computer Science,67.5,Term 1
+S00290,Mathematics,72.1,Term 2
+S00290,Science,60.6,Term 1
+S00290,English,69.0,Term 2
+S00290,Social Studies,65.4,Term 1
+S00290,Computer Science,63.0,Term 2
+S00291,Mathematics,,Term 2
+S00291,Science,77.2,Term 1
+S00291,English,72.4,Term 2
+S00291,Social Studies,78.7,Term 2
+S00291,Computer Science,67.7,Term 1
+S00292,Mathematics,86.2,Term 2
+S00292,Science,82.6,Term 1
+S00292,English,81.6,Term 2
+S00292,Social Studies,83.8,Term 2
+S00292,Computer Science,79.7,Term 1
+S00293,Mathematics,77.0,Term 1
+S00293,Science,61.1,Term 2
+S00293,English,80.1,Term 2
+S00293,Social Studies,75.4,Term 2
+S00293,Computer Science,73.9,Term 1
+S00294,Mathematics,59.0,Term 1
+S00294,Science,57.8,Term 2
+S00294,English,65.5,Term 2
+S00294,Social Studies,65.2,Term 1
+S00294,Computer Science,68.3,Term 1
+S00295,Mathematics,65.2,Term 1
+S00295,Science,71.5,Term 2
+S00295,English,75.1,Term 2
+S00295,Social Studies,79.3,Term 1
+S00295,Computer Science,68.3,Term 2
+S00296,Mathematics,72.2,Term 1
+S00296,Science,68.2,Term 1
+S00296,English,70.6,Term 2
+S00296,Social Studies,85.4,Term 2
+S00296,Computer Science,71.6,Term 2
+S00297,Mathematics,98.8,Term 2
+S00297,Science,93.1,Term 2
+S00297,English,100.0,Term 2
+S00297,Social Studies,94.9,Term 2
+S00297,Computer Science,96.9,Term 2
+S00298,Mathematics,40.9,Term 1
+S00298,Science,35.3,Term 1
+S00298,English,45.5,Term 2
+S00298,Social Studies,39.4,Term 1
+S00298,Computer Science,36.5,Term 2
+S00299,Mathematics,60.5,Term 1
+S00299,Science,58.1,Term 2
+S00299,English,55.7,Term 2
+S00299,Social Studies,71.5,Term 2
+S00299,Computer Science,59.4,Term 1
+S00300,Mathematics,94.0,Term 2
+S00300,Science,87.6,Term 2
+S00300,English,88.9,Term 1
+S00300,Social Studies,88.2,Term 2
+S00300,Computer Science,90.9,Term 1
+S00301,Mathematics,77.8,Term 1
+S00301,Science,75.7,Term 2
+S00301,English,71.9,Term 1
+S00301,Social Studies,72.2,Term 2
+S00301,Computer Science,71.0,Term 2
+S00302,Mathematics,71.3,Term 1
+S00302,Science,57.9,Term 1
+S00302,English,,Term 2
+S00302,Social Studies,57.7,Term 2
+S00302,Computer Science,63.2,Term 1
+S00303,Mathematics,77.6,Term 2
+S00303,Science,81.4,Term 2
+S00303,English,65.8,Term 2
+S00303,Social Studies,78.7,Term 2
+S00303,Computer Science,82.5,Term 1
+S00304,Mathematics,61.9,Term 2
+S00304,Science,74.3,Term 2
+S00304,English,70.9,Term 2
+S00304,Social Studies,82.3,Term 1
+S00304,Computer Science,68.1,Term 2
+S00305,Mathematics,71.9,Term 2
+S00305,Science,74.8,Term 2
+S00305,English,63.4,Term 1
+S00305,Social Studies,82.2,Term 1
+S00305,Computer Science,78.0,Term 2
+S00306,Mathematics,69.3,Term 1
+S00306,Science,74.5,Term 1
+S00306,English,73.6,Term 1
+S00306,Social Studies,68.9,Term 1
+S00306,Computer Science,70.4,Term 1
+S00307,Mathematics,74.0,Term 1
+S00307,Science,74.6,Term 1
+S00307,English,74.0,Term 1
+S00307,Social Studies,74.4,Term 2
+S00307,Computer Science,68.8,Term 2
+S00308,Mathematics,62.2,Term 2
+S00308,Science,64.6,Term 2
+S00308,English,59.7,Term 1
+S00308,Social Studies,38.8,Term 1
+S00308,Computer Science,51.2,Term 1
+S00309,Mathematics,83.3,Term 2
+S00309,Science,80.5,Term 2
+S00309,English,72.1,Term 1
+S00309,Social Studies,71.2,Term 1
+S00309,Computer Science,70.8,Term 2
+S00310,Mathematics,94.1,Term 1
+S00310,Science,87.3,Term 1
+S00310,English,98.4,Term 2
+S00310,Social Studies,97.7,Term 2
+S00310,Computer Science,80.8,Term 1
+S00311,Mathematics,70.7,Term 2
+S00311,Science,70.2,Term 1
+S00311,English,57.4,Term 1
+S00311,Social Studies,64.8,Term 1
+S00311,Computer Science,70.0,Term 1
+S00312,Mathematics,65.6,Term 2
+S00312,Science,70.8,Term 1
+S00312,English,75.8,Term 2
+S00312,Social Studies,74.8,Term 1
+S00312,Computer Science,66.2,Term 2
+S00313,Mathematics,100.0,Term 2
+S00313,Science,94.2,Term 1
+S00313,English,100.0,Term 2
+S00313,Social Studies,86.9,Term 2
+S00313,Computer Science,99.0,Term 2
+S00314,Mathematics,84.9,Term 1
+S00314,Science,71.8,Term 2
+S00314,English,72.9,Term 1
+S00314,Social Studies,75.2,Term 2
+S00314,Computer Science,72.0,Term 2
+S00315,Mathematics,74.3,Term 1
+S00315,Science,69.3,Term 1
+S00315,English,75.4,Term 1
+S00315,Social Studies,72.3,Term 2
+S00315,Computer Science,60.7,Term 1
+S00316,Mathematics,62.0,Term 1
+S00316,Science,62.1,Term 2
+S00316,English,67.0,Term 1
+S00316,Social Studies,63.3,Term 1
+S00316,Computer Science,59.7,Term 1
+S00317,Mathematics,100.0,Term 2
+S00317,Science,,Term 2
+S00317,English,85.8,Term 1
+S00317,Social Studies,88.4,Term 2
+S00317,Computer Science,87.6,Term 1
+S00318,Mathematics,54.2,Term 1
+S00318,Science,61.3,Term 2
+S00318,English,61.6,Term 2
+S00318,Social Studies,62.4,Term 2
+S00318,Computer Science,54.4,Term 2
+S00319,Mathematics,80.1,Term 2
+S00319,Science,69.8,Term 2
+S00319,English,66.1,Term 2
+S00319,Social Studies,84.4,Term 1
+S00319,Computer Science,70.2,Term 1
+S00320,Mathematics,72.9,Term 2
+S00320,Science,63.6,Term 1
+S00320,English,65.6,Term 1
+S00320,Social Studies,73.7,Term 1
+S00320,Computer Science,64.2,Term 2
+S00321,Mathematics,62.4,Term 2
+S00321,Science,63.2,Term 1
+S00321,English,50.2,Term 1
+S00321,Social Studies,56.2,Term 1
+S00321,Computer Science,64.7,Term 1
+S00322,Mathematics,73.4,Term 1
+S00322,Science,67.8,Term 1
+S00322,English,64.8,Term 2
+S00322,Social Studies,65.2,Term 2
+S00322,Computer Science,66.7,Term 2
+S00323,Mathematics,58.0,Term 2
+S00323,Science,62.6,Term 1
+S00323,English,73.9,Term 2
+S00323,Social Studies,77.8,Term 2
+S00323,Computer Science,70.0,Term 1
+S00324,Mathematics,67.3,Term 2
+S00324,Science,65.5,Term 1
+S00324,English,74.6,Term 2
+S00324,Social Studies,73.2,Term 1
+S00324,Computer Science,70.6,Term 1
+S00325,Mathematics,59.0,Term 1
+S00325,Science,58.2,Term 1
+S00325,English,57.0,Term 1
+S00325,Social Studies,57.8,Term 2
+S00325,Computer Science,56.4,Term 1
+S00326,Mathematics,85.2,Term 2
+S00326,Science,93.3,Term 2
+S00326,English,91.1,Term 2
+S00326,Social Studies,82.6,Term 1
+S00326,Computer Science,75.7,Term 2
+S00327,Mathematics,75.4,Term 2
+S00327,Science,87.8,Term 1
+S00327,English,70.2,Term 1
+S00327,Social Studies,76.4,Term 2
+S00327,Computer Science,87.9,Term 1
+S00328,Mathematics,79.2,Term 2
+S00328,Science,78.8,Term 1
+S00328,English,72.1,Term 2
+S00328,Social Studies,79.8,Term 2
+S00328,Computer Science,69.8,Term 1
+S00329,Mathematics,79.1,Term 1
+S00329,Science,65.7,Term 2
+S00329,English,68.9,Term 1
+S00329,Social Studies,60.5,Term 2
+S00329,Computer Science,74.6,Term 2
+S00330,Mathematics,52.1,Term 2
+S00330,Science,52.9,Term 1
+S00330,English,50.9,Term 1
+S00330,Social Studies,48.1,Term 1
+S00330,Computer Science,54.7,Term 2
+S00331,Mathematics,59.6,Term 2
+S00331,Science,54.4,Term 1
+S00331,English,,Term 1
+S00331,Social Studies,58.3,Term 1
+S00331,Computer Science,60.1,Term 1
+S00332,Mathematics,65.7,Term 1
+S00332,Science,64.5,Term 1
+S00332,English,72.0,Term 2
+S00332,Social Studies,69.6,Term 1
+S00332,Computer Science,68.8,Term 2
+S00333,Mathematics,73.6,Term 1
+S00333,Science,85.2,Term 1
+S00333,English,78.4,Term 1
+S00333,Social Studies,74.4,Term 2
+S00333,Computer Science,79.6,Term 1
+S00334,Mathematics,70.9,Term 1
+S00334,Science,62.1,Term 1
+S00334,English,51.9,Term 2
+S00334,Social Studies,54.0,Term 2
+S00334,Computer Science,57.6,Term 1
+S00335,Mathematics,61.3,Term 2
+S00335,Science,63.9,Term 2
+S00335,English,64.6,Term 1
+S00335,Social Studies,61.9,Term 1
+S00335,Computer Science,53.3,Term 2
+S00336,Mathematics,,Term 2
+S00336,Science,69.9,Term 1
+S00336,English,77.9,Term 1
+S00336,Social Studies,79.1,Term 2
+S00336,Computer Science,76.7,Term 1
+S00337,Mathematics,86.0,Term 2
+S00337,Science,83.6,Term 1
+S00337,English,76.2,Term 1
+S00337,Social Studies,71.3,Term 2
+S00337,Computer Science,77.8,Term 1
+S00338,Mathematics,49.1,Term 1
+S00338,Science,42.0,Term 2
+S00338,English,45.4,Term 1
+S00338,Social Studies,51.8,Term 1
+S00338,Computer Science,56.3,Term 2
+S00339,Mathematics,60.7,Term 1
+S00339,Science,61.6,Term 2
+S00339,English,61.7,Term 2
+S00339,Social Studies,69.1,Term 1
+S00339,Computer Science,57.4,Term 1
+S00340,Mathematics,67.6,Term 2
+S00340,Science,82.2,Term 2
+S00340,English,,Term 2
+S00340,Social Studies,81.1,Term 1
+S00340,Computer Science,76.0,Term 2
+S00341,Mathematics,57.5,Term 1
+S00341,Science,66.8,Term 2
+S00341,English,72.9,Term 2
+S00341,Social Studies,48.8,Term 1
+S00341,Computer Science,75.2,Term 2
+S00342,Mathematics,66.7,Term 2
+S00342,Science,59.1,Term 2
+S00342,English,63.0,Term 2
+S00342,Social Studies,68.7,Term 1
+S00342,Computer Science,62.8,Term 2
+S00343,Mathematics,84.0,Term 1
+S00343,Science,87.5,Term 2
+S00343,English,80.1,Term 1
+S00343,Social Studies,80.8,Term 2
+S00343,Computer Science,81.4,Term 2
+S00344,Mathematics,87.4,Term 2
+S00344,Science,77.9,Term 1
+S00344,English,70.2,Term 1
+S00344,Social Studies,74.1,Term 2
+S00344,Computer Science,69.7,Term 1
+S00345,Mathematics,77.9,Term 1
+S00345,Science,71.5,Term 1
+S00345,English,75.7,Term 1
+S00345,Social Studies,83.3,Term 1
+S00345,Computer Science,80.5,Term 2
+S00346,Mathematics,64.7,Term 2
+S00346,Science,62.6,Term 2
+S00346,English,57.1,Term 1
+S00346,Social Studies,61.4,Term 1
+S00346,Computer Science,71.2,Term 1
+S00347,Mathematics,62.9,Term 2
+S00347,Science,56.1,Term 2
+S00347,English,60.7,Term 2
+S00347,Social Studies,59.3,Term 2
+S00347,Computer Science,58.6,Term 2
+S00348,Mathematics,66.5,Term 1
+S00348,Science,70.4,Term 1
+S00348,English,69.1,Term 1
+S00348,Social Studies,57.9,Term 2
+S00348,Computer Science,69.1,Term 1
+S00349,Mathematics,87.8,Term 2
+S00349,Science,83.8,Term 2
+S00349,English,71.9,Term 1
+S00349,Social Studies,86.0,Term 1
+S00349,Computer Science,86.4,Term 2
+S00350,Mathematics,82.4,Term 1
+S00350,Science,86.6,Term 1
+S00350,English,84.9,Term 2
+S00350,Social Studies,86.4,Term 2
+S00350,Computer Science,77.9,Term 1
+S00351,Mathematics,64.6,Term 1
+S00351,Science,64.9,Term 1
+S00351,English,76.4,Term 2
+S00351,Social Studies,63.4,Term 2
+S00351,Computer Science,64.4,Term 1
+S00352,Mathematics,78.6,Term 1
+S00352,Science,88.9,Term 1
+S00352,English,84.5,Term 2
+S00352,Social Studies,78.2,Term 2
+S00352,Computer Science,77.7,Term 1
+S00353,Mathematics,76.0,Term 2
+S00353,Science,77.7,Term 1
+S00353,English,73.8,Term 2
+S00353,Social Studies,80.6,Term 1
+S00353,Computer Science,73.2,Term 2
+S00354,Mathematics,66.9,Term 1
+S00354,Science,60.6,Term 2
+S00354,English,66.1,Term 1
+S00354,Social Studies,66.8,Term 1
+S00354,Computer Science,59.5,Term 2
+S00355,Mathematics,62.1,Term 2
+S00355,Science,53.2,Term 1
+S00355,English,54.0,Term 2
+S00355,Social Studies,51.1,Term 1
+S00355,Computer Science,64.1,Term 2
+S00356,Mathematics,54.0,Term 1
+S00356,Science,67.3,Term 2
+S00356,English,58.7,Term 1
+S00356,Social Studies,67.0,Term 1
+S00356,Computer Science,63.7,Term 2
+S00357,Mathematics,97.4,Term 1
+S00357,Science,92.4,Term 2
+S00357,English,100.0,Term 2
+S00357,Social Studies,100.0,Term 2
+S00357,Computer Science,,Term 2
+S00358,Mathematics,89.3,Term 1
+S00358,Science,89.7,Term 2
+S00358,English,79.8,Term 2
+S00358,Social Studies,81.3,Term 2
+S00358,Computer Science,95.4,Term 1
+S00359,Mathematics,63.2,Term 1
+S00359,Science,76.9,Term 1
+S00359,English,73.5,Term 2
+S00359,Social Studies,70.6,Term 1
+S00359,Computer Science,60.6,Term 1
+S00360,Mathematics,84.3,Term 2
+S00360,Science,63.6,Term 1
+S00360,English,66.2,Term 2
+S00360,Social Studies,70.9,Term 2
+S00360,Computer Science,,Term 2
+S00361,Mathematics,70.8,Term 2
+S00361,Science,69.2,Term 2
+S00361,English,68.6,Term 1
+S00361,Social Studies,75.1,Term 2
+S00361,Computer Science,89.3,Term 1
+S00362,Mathematics,80.5,Term 2
+S00362,Science,70.1,Term 2
+S00362,English,82.2,Term 1
+S00362,Social Studies,73.3,Term 2
+S00362,Computer Science,73.8,Term 1
+S00363,Mathematics,59.9,Term 2
+S00363,Science,61.2,Term 2
+S00363,English,58.6,Term 1
+S00363,Social Studies,56.8,Term 1
+S00363,Computer Science,75.4,Term 2
+S00364,Mathematics,86.1,Term 2
+S00364,Science,83.2,Term 1
+S00364,English,71.8,Term 1
+S00364,Social Studies,80.4,Term 1
+S00364,Computer Science,74.9,Term 2
+S00365,Mathematics,55.8,Term 2
+S00365,Science,57.5,Term 1
+S00365,English,57.0,Term 2
+S00365,Social Studies,57.2,Term 1
+S00365,Computer Science,54.7,Term 1
+S00366,Mathematics,68.3,Term 2
+S00366,Science,73.9,Term 1
+S00366,English,67.5,Term 1
+S00366,Social Studies,59.5,Term 1
+S00366,Computer Science,63.2,Term 2
+S00367,Mathematics,87.2,Term 2
+S00367,Science,88.5,Term 2
+S00367,English,88.6,Term 1
+S00367,Social Studies,83.6,Term 2
+S00367,Computer Science,79.5,Term 2
+S00368,Mathematics,65.2,Term 2
+S00368,Science,62.5,Term 1
+S00368,English,53.7,Term 1
+S00368,Social Studies,58.9,Term 1
+S00368,Computer Science,56.4,Term 1
+S00369,Mathematics,73.5,Term 1
+S00369,Science,60.9,Term 2
+S00369,English,77.6,Term 1
+S00369,Social Studies,62.3,Term 2
+S00369,Computer Science,58.8,Term 1
+S00370,Mathematics,90.0,Term 1
+S00370,Science,74.7,Term 2
+S00370,English,78.6,Term 2
+S00370,Social Studies,62.1,Term 2
+S00370,Computer Science,79.1,Term 1
+S00371,Mathematics,49.8,Term 2
+S00371,Science,58.7,Term 2
+S00371,English,49.0,Term 1
+S00371,Social Studies,54.8,Term 2
+S00371,Computer Science,49.2,Term 2
+S00372,Mathematics,67.1,Term 2
+S00372,Science,71.9,Term 1
+S00372,English,66.0,Term 1
+S00372,Social Studies,65.3,Term 2
+S00372,Computer Science,59.7,Term 2
+S00373,Mathematics,42.9,Term 2
+S00373,Science,41.0,Term 2
+S00373,English,43.7,Term 1
+S00373,Social Studies,48.3,Term 1
+S00373,Computer Science,47.0,Term 1
+S00374,Mathematics,70.2,Term 1
+S00374,Science,70.4,Term 2
+S00374,English,67.2,Term 2
+S00374,Social Studies,55.2,Term 1
+S00374,Computer Science,63.9,Term 2
+S00375,Mathematics,69.6,Term 2
+S00375,Science,63.2,Term 2
+S00375,English,56.7,Term 1
+S00375,Social Studies,73.2,Term 1
+S00375,Computer Science,64.8,Term 2
+S00376,Mathematics,73.2,Term 1
+S00376,Science,74.1,Term 1
+S00376,English,69.5,Term 1
+S00376,Social Studies,66.5,Term 1
+S00376,Computer Science,66.6,Term 1
+S00377,Mathematics,74.3,Term 2
+S00377,Science,78.1,Term 2
+S00377,English,63.6,Term 1
+S00377,Social Studies,72.1,Term 2
+S00377,Computer Science,72.8,Term 2
+S00378,Mathematics,54.5,Term 1
+S00378,Science,63.5,Term 1
+S00378,English,75.5,Term 2
+S00378,Social Studies,67.9,Term 1
+S00378,Computer Science,63.0,Term 1
+S00379,Mathematics,51.8,Term 2
+S00379,Science,61.3,Term 1
+S00379,English,55.2,Term 1
+S00379,Social Studies,57.6,Term 1
+S00379,Computer Science,65.3,Term 1
+S00380,Mathematics,89.7,Term 1
+S00380,Science,76.1,Term 2
+S00380,English,82.6,Term 2
+S00380,Social Studies,93.0,Term 1
+S00380,Computer Science,78.9,Term 1
+S00381,Mathematics,86.3,Term 2
+S00381,Science,92.1,Term 1
+S00381,English,83.9,Term 2
+S00381,Social Studies,79.4,Term 2
+S00381,Computer Science,80.3,Term 1
+S00382,Mathematics,87.8,Term 1
+S00382,Science,82.4,Term 2
+S00382,English,94.6,Term 1
+S00382,Social Studies,80.5,Term 2
+S00382,Computer Science,88.8,Term 2
+S00383,Mathematics,76.5,Term 1
+S00383,Science,77.2,Term 1
+S00383,English,74.2,Term 2
+S00383,Social Studies,59.9,Term 2
+S00383,Computer Science,76.2,Term 1
+S00384,Mathematics,71.1,Term 2
+S00384,Science,75.2,Term 1
+S00384,English,76.9,Term 2
+S00384,Social Studies,73.6,Term 2
+S00384,Computer Science,81.3,Term 1
+S00385,Mathematics,90.8,Term 2
+S00385,Science,87.0,Term 2
+S00385,English,81.3,Term 1
+S00385,Social Studies,92.5,Term 1
+S00385,Computer Science,78.4,Term 2
+S00386,Mathematics,96.4,Term 1
+S00386,Science,87.4,Term 1
+S00386,English,94.6,Term 2
+S00386,Social Studies,85.3,Term 2
+S00386,Computer Science,83.9,Term 2
+S00387,Mathematics,72.0,Term 1
+S00387,Science,79.6,Term 1
+S00387,English,77.3,Term 1
+S00387,Social Studies,87.5,Term 1
+S00387,Computer Science,80.0,Term 2
+S00388,Mathematics,93.6,Term 2
+S00388,Science,83.8,Term 2
+S00388,English,81.4,Term 1
+S00388,Social Studies,75.8,Term 1
+S00388,Computer Science,88.6,Term 2
+S00389,Mathematics,32.7,Term 1
+S00389,Science,23.1,Term 2
+S00389,English,33.9,Term 2
+S00389,Social Studies,41.8,Term 2
+S00389,Computer Science,32.3,Term 1
+S00390,Mathematics,64.7,Term 2
+S00390,Science,69.1,Term 2
+S00390,English,58.6,Term 1
+S00390,Social Studies,68.1,Term 2
+S00390,Computer Science,66.8,Term 2
+S00391,Mathematics,49.6,Term 2
+S00391,Science,62.7,Term 1
+S00391,English,59.8,Term 2
+S00391,Social Studies,58.0,Term 1
+S00391,Computer Science,50.5,Term 2
+S00392,Mathematics,60.0,Term 2
+S00392,Science,57.3,Term 2
+S00392,English,65.0,Term 2
+S00392,Social Studies,64.2,Term 2
+S00392,Computer Science,60.3,Term 2
+S00393,Mathematics,51.1,Term 1
+S00393,Science,46.1,Term 1
+S00393,English,39.4,Term 2
+S00393,Social Studies,,Term 1
+S00393,Computer Science,38.4,Term 1
+S00394,Mathematics,63.4,Term 2
+S00394,Science,73.5,Term 1
+S00394,English,69.9,Term 1
+S00394,Social Studies,75.5,Term 2
+S00394,Computer Science,69.0,Term 1
+S00395,Mathematics,68.4,Term 2
+S00395,Science,59.4,Term 1
+S00395,English,58.5,Term 1
+S00395,Social Studies,58.9,Term 1
+S00395,Computer Science,55.4,Term 1
+S00396,Mathematics,87.8,Term 1
+S00396,Science,86.7,Term 2
+S00396,English,79.6,Term 1
+S00396,Social Studies,81.6,Term 1
+S00396,Computer Science,82.3,Term 1
+S00397,Mathematics,71.0,Term 1
+S00397,Science,63.6,Term 1
+S00397,English,51.1,Term 1
+S00397,Social Studies,65.7,Term 1
+S00397,Computer Science,56.6,Term 2
+S00398,Mathematics,73.9,Term 1
+S00398,Science,68.0,Term 1
+S00398,English,71.5,Term 2
+S00398,Social Studies,77.9,Term 2
+S00398,Computer Science,61.6,Term 2
+S00399,Mathematics,47.0,Term 1
+S00399,Science,46.3,Term 1
+S00399,English,60.2,Term 2
+S00399,Social Studies,53.7,Term 2
+S00399,Computer Science,50.9,Term 2
+S00400,Mathematics,58.9,Term 1
+S00400,Science,62.6,Term 2
+S00400,English,68.6,Term 2
+S00400,Social Studies,71.6,Term 1
+S00400,Computer Science,68.0,Term 2
+S00401,Mathematics,74.2,Term 1
+S00401,Science,65.7,Term 2
+S00401,English,67.4,Term 1
+S00401,Social Studies,64.2,Term 2
+S00401,Computer Science,77.2,Term 1
+S00402,Mathematics,45.2,Term 1
+S00402,Science,46.2,Term 2
+S00402,English,29.4,Term 2
+S00402,Social Studies,38.7,Term 2
+S00402,Computer Science,48.1,Term 2
+S00403,Mathematics,56.2,Term 1
+S00403,Science,59.4,Term 2
+S00403,English,67.5,Term 1
+S00403,Social Studies,63.4,Term 1
+S00403,Computer Science,55.5,Term 2
+S00404,Mathematics,40.4,Term 1
+S00404,Science,51.4,Term 1
+S00404,English,36.4,Term 2
+S00404,Social Studies,45.9,Term 2
+S00404,Computer Science,52.9,Term 1
+S00405,Mathematics,51.8,Term 2
+S00405,Science,53.0,Term 2
+S00405,English,58.2,Term 1
+S00405,Social Studies,45.6,Term 2
+S00405,Computer Science,54.1,Term 2
+S00406,Mathematics,67.1,Term 2
+S00406,Science,57.0,Term 2
+S00406,English,69.5,Term 2
+S00406,Social Studies,61.4,Term 1
+S00406,Computer Science,65.8,Term 2
+S00407,Mathematics,69.3,Term 1
+S00407,Science,58.0,Term 2
+S00407,English,70.5,Term 1
+S00407,Social Studies,54.0,Term 2
+S00407,Computer Science,56.0,Term 1
+S00408,Mathematics,83.2,Term 2
+S00408,Science,88.0,Term 1
+S00408,English,92.3,Term 1
+S00408,Social Studies,83.2,Term 1
+S00408,Computer Science,81.3,Term 1
+S00409,Mathematics,75.6,Term 1
+S00409,Science,,Term 2
+S00409,English,77.3,Term 1
+S00409,Social Studies,68.0,Term 2
+S00409,Computer Science,66.7,Term 2
+S00410,Mathematics,54.4,Term 2
+S00410,Science,52.6,Term 1
+S00410,English,55.5,Term 1
+S00410,Social Studies,50.5,Term 2
+S00410,Computer Science,51.9,Term 2
+S00411,Mathematics,67.5,Term 2
+S00411,Science,59.7,Term 2
+S00411,English,58.3,Term 1
+S00411,Social Studies,,Term 2
+S00411,Computer Science,69.8,Term 2
+S00412,Mathematics,59.6,Term 2
+S00412,Science,50.2,Term 2
+S00412,English,51.8,Term 2
+S00412,Social Studies,60.8,Term 1
+S00412,Computer Science,69.4,Term 1
+S00413,Mathematics,93.1,Term 2
+S00413,Science,85.2,Term 2
+S00413,English,91.2,Term 1
+S00413,Social Studies,79.3,Term 1
+S00413,Computer Science,87.7,Term 2
+S00414,Mathematics,57.7,Term 1
+S00414,Science,66.3,Term 1
+S00414,English,70.7,Term 2
+S00414,Social Studies,59.0,Term 2
+S00414,Computer Science,60.0,Term 1
+S00415,Mathematics,37.5,Term 2
+S00415,Science,50.5,Term 1
+S00415,English,48.4,Term 2
+S00415,Social Studies,46.4,Term 2
+S00415,Computer Science,44.1,Term 2
+S00416,Mathematics,84.9,Term 1
+S00416,Science,85.3,Term 2
+S00416,English,100.0,Term 2
+S00416,Social Studies,81.3,Term 2
+S00416,Computer Science,89.2,Term 2
+S00417,Mathematics,72.3,Term 1
+S00417,Science,61.7,Term 1
+S00417,English,61.2,Term 1
+S00417,Social Studies,61.4,Term 1
+S00417,Computer Science,68.1,Term 2
+S00418,Mathematics,46.5,Term 2
+S00418,Science,54.6,Term 1
+S00418,English,53.2,Term 1
+S00418,Social Studies,58.6,Term 1
+S00418,Computer Science,53.3,Term 2
+S00419,Mathematics,63.2,Term 1
+S00419,Science,64.1,Term 2
+S00419,English,67.6,Term 2
+S00419,Social Studies,61.9,Term 2
+S00419,Computer Science,50.6,Term 2
+S00420,Mathematics,74.5,Term 1
+S00420,Science,73.9,Term 1
+S00420,English,77.7,Term 2
+S00420,Social Studies,72.8,Term 2
+S00420,Computer Science,81.2,Term 1
+S00421,Mathematics,73.1,Term 2
+S00421,Science,58.1,Term 2
+S00421,English,50.6,Term 1
+S00421,Social Studies,58.9,Term 2
+S00421,Computer Science,81.8,Term 2
+S00422,Mathematics,65.3,Term 1
+S00422,Science,67.6,Term 2
+S00422,English,63.4,Term 2
+S00422,Social Studies,67.6,Term 1
+S00422,Computer Science,66.7,Term 2
+S00423,Mathematics,100.0,Term 1
+S00423,Science,99.9,Term 1
+S00423,English,100.0,Term 1
+S00423,Social Studies,100.0,Term 2
+S00423,Computer Science,91.8,Term 1
+S00424,Mathematics,78.1,Term 2
+S00424,Science,86.7,Term 1
+S00424,English,82.8,Term 2
+S00424,Social Studies,87.4,Term 2
+S00424,Computer Science,90.5,Term 1
+S00425,Mathematics,82.4,Term 1
+S00425,Science,83.4,Term 1
+S00425,English,88.7,Term 2
+S00425,Social Studies,82.8,Term 2
+S00425,Computer Science,83.0,Term 1
+S00426,Mathematics,64.6,Term 1
+S00426,Science,69.9,Term 2
+S00426,English,64.1,Term 2
+S00426,Social Studies,67.3,Term 2
+S00426,Computer Science,62.4,Term 2
+S00427,Mathematics,56.4,Term 2
+S00427,Science,57.5,Term 1
+S00427,English,48.6,Term 1
+S00427,Social Studies,56.5,Term 1
+S00427,Computer Science,53.5,Term 1
+S00428,Mathematics,63.0,Term 1
+S00428,Science,43.9,Term 2
+S00428,English,55.6,Term 2
+S00428,Social Studies,60.2,Term 1
+S00428,Computer Science,49.3,Term 2
+S00429,Mathematics,82.5,Term 2
+S00429,Science,93.5,Term 2
+S00429,English,84.9,Term 2
+S00429,Social Studies,90.1,Term 1
+S00429,Computer Science,85.7,Term 1
+S00430,Mathematics,100.0,Term 1
+S00430,Science,100.0,Term 1
+S00430,English,100.0,Term 1
+S00430,Social Studies,100.0,Term 2
+S00430,Computer Science,100.0,Term 2
+S00431,Mathematics,87.7,Term 1
+S00431,Science,87.2,Term 1
+S00431,English,85.0,Term 1
+S00431,Social Studies,81.0,Term 2
+S00431,Computer Science,86.0,Term 2
+S00432,Mathematics,59.7,Term 1
+S00432,Science,47.5,Term 1
+S00432,English,55.7,Term 2
+S00432,Social Studies,58.9,Term 2
+S00432,Computer Science,51.3,Term 1
+S00433,Mathematics,67.0,Term 1
+S00433,Science,,Term 1
+S00433,English,68.0,Term 2
+S00433,Social Studies,68.5,Term 1
+S00433,Computer Science,65.3,Term 1
+S00434,Mathematics,74.2,Term 1
+S00434,Science,80.1,Term 1
+S00434,English,63.2,Term 1
+S00434,Social Studies,71.4,Term 1
+S00434,Computer Science,78.6,Term 1
+S00435,Mathematics,77.6,Term 2
+S00435,Science,75.3,Term 1
+S00435,English,82.3,Term 2
+S00435,Social Studies,76.2,Term 2
+S00435,Computer Science,70.5,Term 2
+S00436,Mathematics,79.9,Term 2
+S00436,Science,83.3,Term 1
+S00436,English,72.5,Term 2
+S00436,Social Studies,66.8,Term 2
+S00436,Computer Science,84.9,Term 1
+S00437,Mathematics,74.4,Term 2
+S00437,Science,85.0,Term 2
+S00437,English,91.5,Term 2
+S00437,Social Studies,89.3,Term 1
+S00437,Computer Science,88.5,Term 1
+S00438,Mathematics,62.3,Term 1
+S00438,Science,74.7,Term 2
+S00438,English,73.9,Term 2
+S00438,Social Studies,70.3,Term 1
+S00438,Computer Science,54.3,Term 1
+S00439,Mathematics,94.9,Term 1
+S00439,Science,98.4,Term 2
+S00439,English,100.0,Term 1
+S00439,Social Studies,100.0,Term 1
+S00439,Computer Science,94.7,Term 2
+S00440,Mathematics,85.0,Term 2
+S00440,Science,77.9,Term 2
+S00440,English,82.2,Term 2
+S00440,Social Studies,70.8,Term 1
+S00440,Computer Science,72.0,Term 2
+S00441,Mathematics,83.6,Term 2
+S00441,Science,69.2,Term 1
+S00441,English,82.3,Term 2
+S00441,Social Studies,76.0,Term 2
+S00441,Computer Science,85.9,Term 1
+S00442,Mathematics,86.1,Term 1
+S00442,Science,,Term 2
+S00442,English,66.9,Term 2
+S00442,Social Studies,69.8,Term 1
+S00442,Computer Science,57.3,Term 1
+S00443,Mathematics,81.1,Term 1
+S00443,Science,86.1,Term 2
+S00443,English,81.1,Term 2
+S00443,Social Studies,66.7,Term 2
+S00443,Computer Science,67.3,Term 2
+S00444,Mathematics,50.9,Term 1
+S00444,Science,63.8,Term 1
+S00444,English,52.0,Term 1
+S00444,Social Studies,61.2,Term 2
+S00444,Computer Science,57.5,Term 2
+S00445,Mathematics,88.2,Term 1
+S00445,Science,88.8,Term 1
+S00445,English,81.5,Term 2
+S00445,Social Studies,89.8,Term 1
+S00445,Computer Science,91.6,Term 2
+S00446,Mathematics,71.4,Term 1
+S00446,Science,,Term 2
+S00446,English,65.8,Term 2
+S00446,Social Studies,69.6,Term 1
+S00446,Computer Science,65.2,Term 2
+S00447,Mathematics,90.6,Term 1
+S00447,Science,83.0,Term 1
+S00447,English,81.1,Term 2
+S00447,Social Studies,86.7,Term 1
+S00447,Computer Science,82.4,Term 1
+S00448,Mathematics,58.0,Term 1
+S00448,Science,69.5,Term 1
+S00448,English,65.8,Term 2
+S00448,Social Studies,66.6,Term 2
+S00448,Computer Science,69.7,Term 2
+S00449,Mathematics,44.0,Term 1
+S00449,Science,42.3,Term 2
+S00449,English,47.9,Term 1
+S00449,Social Studies,46.8,Term 2
+S00449,Computer Science,46.9,Term 1
+S00450,Mathematics,79.7,Term 1
+S00450,Science,84.5,Term 1
+S00450,English,98.2,Term 2
+S00450,Social Studies,99.6,Term 1
+S00450,Computer Science,86.0,Term 1
+S00451,Mathematics,87.7,Term 2
+S00451,Science,74.2,Term 1
+S00451,English,78.8,Term 1
+S00451,Social Studies,84.5,Term 1
+S00451,Computer Science,82.0,Term 2
+S00452,Mathematics,93.2,Term 2
+S00452,Science,95.0,Term 2
+S00452,English,85.6,Term 2
+S00452,Social Studies,82.2,Term 1
+S00452,Computer Science,85.9,Term 2
+S00453,Mathematics,100.0,Term 1
+S00453,Science,86.6,Term 1
+S00453,English,90.6,Term 1
+S00453,Social Studies,76.5,Term 2
+S00453,Computer Science,99.2,Term 2
+S00454,Mathematics,62.3,Term 2
+S00454,Science,64.6,Term 2
+S00454,English,48.9,Term 1
+S00454,Social Studies,51.7,Term 2
+S00454,Computer Science,61.2,Term 2
+S00455,Mathematics,82.0,Term 2
+S00455,Science,78.9,Term 1
+S00455,English,87.3,Term 1
+S00455,Social Studies,92.8,Term 1
+S00455,Computer Science,78.5,Term 2
+S00456,Mathematics,76.2,Term 1
+S00456,Science,70.5,Term 2
+S00456,English,64.3,Term 1
+S00456,Social Studies,69.3,Term 2
+S00456,Computer Science,72.1,Term 1
+S00457,Mathematics,86.3,Term 1
+S00457,Science,84.4,Term 2
+S00457,English,74.4,Term 1
+S00457,Social Studies,87.7,Term 2
+S00457,Computer Science,87.6,Term 1
+S00458,Mathematics,72.9,Term 1
+S00458,Science,73.6,Term 2
+S00458,English,78.6,Term 1
+S00458,Social Studies,70.6,Term 1
+S00458,Computer Science,65.5,Term 2
+S00459,Mathematics,75.9,Term 1
+S00459,Science,76.5,Term 2
+S00459,English,80.8,Term 1
+S00459,Social Studies,76.7,Term 1
+S00459,Computer Science,77.8,Term 1
+S00460,Mathematics,65.6,Term 1
+S00460,Science,49.7,Term 1
+S00460,English,65.7,Term 1
+S00460,Social Studies,50.1,Term 1
+S00460,Computer Science,53.5,Term 2
+S00461,Mathematics,79.5,Term 2
+S00461,Science,75.4,Term 2
+S00461,English,71.5,Term 1
+S00461,Social Studies,66.7,Term 2
+S00461,Computer Science,80.2,Term 2
+S00462,Mathematics,76.6,Term 1
+S00462,Science,73.0,Term 2
+S00462,English,71.1,Term 1
+S00462,Social Studies,78.1,Term 2
+S00462,Computer Science,75.9,Term 1
+S00463,Mathematics,82.4,Term 1
+S00463,Science,72.7,Term 2
+S00463,English,85.8,Term 2
+S00463,Social Studies,81.5,Term 1
+S00463,Computer Science,79.8,Term 2
+S00464,Mathematics,,Term 1
+S00464,Science,31.2,Term 2
+S00464,English,26.4,Term 1
+S00464,Social Studies,31.7,Term 2
+S00464,Computer Science,33.8,Term 2
+S00465,Mathematics,67.2,Term 1
+S00465,Science,75.4,Term 2
+S00465,English,75.0,Term 2
+S00465,Social Studies,71.3,Term 1
+S00465,Computer Science,61.4,Term 1
+S00466,Mathematics,62.2,Term 1
+S00466,Science,55.9,Term 1
+S00466,English,46.6,Term 2
+S00466,Social Studies,56.3,Term 1
+S00466,Computer Science,57.7,Term 2
+S00467,Mathematics,78.8,Term 1
+S00467,Science,78.5,Term 1
+S00467,English,71.6,Term 1
+S00467,Social Studies,66.1,Term 1
+S00467,Computer Science,72.5,Term 1
+S00468,Mathematics,85.7,Term 1
+S00468,Science,100.0,Term 1
+S00468,English,85.7,Term 2
+S00468,Social Studies,86.9,Term 2
+S00468,Computer Science,95.4,Term 1
+S00469,Mathematics,54.6,Term 2
+S00469,Science,49.1,Term 2
+S00469,English,56.8,Term 1
+S00469,Social Studies,61.2,Term 2
+S00469,Computer Science,47.3,Term 2
+S00470,Mathematics,78.4,Term 1
+S00470,Science,80.8,Term 2
+S00470,English,62.4,Term 2
+S00470,Social Studies,81.5,Term 2
+S00470,Computer Science,69.1,Term 1
+S00471,Mathematics,71.6,Term 2
+S00471,Science,68.2,Term 1
+S00471,English,69.1,Term 1
+S00471,Social Studies,69.9,Term 2
+S00471,Computer Science,75.3,Term 2
+S00472,Mathematics,83.9,Term 2
+S00472,Science,90.4,Term 1
+S00472,English,86.6,Term 1
+S00472,Social Studies,92.6,Term 1
+S00472,Computer Science,77.7,Term 1
+S00473,Mathematics,75.8,Term 1
+S00473,Science,76.9,Term 1
+S00473,English,,Term 1
+S00473,Social Studies,80.9,Term 1
+S00473,Computer Science,76.9,Term 2
+S00474,Mathematics,74.4,Term 1
+S00474,Science,75.3,Term 1
+S00474,English,72.4,Term 2
+S00474,Social Studies,82.6,Term 2
+S00474,Computer Science,80.8,Term 2
+S00475,Mathematics,77.0,Term 1
+S00475,Science,78.7,Term 2
+S00475,English,94.6,Term 1
+S00475,Social Studies,86.2,Term 2
+S00475,Computer Science,71.1,Term 1
+S00476,Mathematics,82.0,Term 2
+S00476,Science,77.9,Term 1
+S00476,English,78.3,Term 2
+S00476,Social Studies,74.9,Term 2
+S00476,Computer Science,76.8,Term 2
+S00477,Mathematics,56.1,Term 2
+S00477,Science,60.8,Term 2
+S00477,English,57.8,Term 1
+S00477,Social Studies,67.4,Term 1
+S00477,Computer Science,69.3,Term 2
+S00478,Mathematics,65.4,Term 2
+S00478,Science,71.3,Term 1
+S00478,English,66.8,Term 1
+S00478,Social Studies,79.5,Term 1
+S00478,Computer Science,51.7,Term 2
+S00479,Mathematics,40.3,Term 2
+S00479,Science,49.7,Term 1
+S00479,English,51.6,Term 2
+S00479,Social Studies,44.1,Term 1
+S00479,Computer Science,47.0,Term 1
+S00480,Mathematics,68.7,Term 2
+S00480,Science,77.9,Term 1
+S00480,English,52.2,Term 1
+S00480,Social Studies,79.1,Term 2
+S00480,Computer Science,72.2,Term 1
+S00481,Mathematics,71.0,Term 1
+S00481,Science,67.9,Term 2
+S00481,English,70.9,Term 1
+S00481,Social Studies,70.9,Term 1
+S00481,Computer Science,72.8,Term 1
+S00482,Mathematics,68.2,Term 2
+S00482,Science,60.6,Term 1
+S00482,English,62.7,Term 1
+S00482,Social Studies,69.3,Term 1
+S00482,Computer Science,61.9,Term 2
+S00483,Mathematics,79.9,Term 2
+S00483,Science,78.6,Term 1
+S00483,English,70.7,Term 1
+S00483,Social Studies,80.9,Term 2
+S00483,Computer Science,79.1,Term 2
+S00484,Mathematics,89.7,Term 1
+S00484,Science,100.0,Term 2
+S00484,English,93.4,Term 2
+S00484,Social Studies,94.1,Term 1
+S00484,Computer Science,100.0,Term 2
+S00485,Mathematics,,Term 1
+S00485,Science,74.2,Term 2
+S00485,English,68.0,Term 2
+S00485,Social Studies,72.1,Term 2
+S00485,Computer Science,70.8,Term 1
+S00486,Mathematics,74.9,Term 2
+S00486,Science,66.5,Term 1
+S00486,English,53.3,Term 1
+S00486,Social Studies,75.0,Term 1
+S00486,Computer Science,65.9,Term 2
+S00487,Mathematics,86.0,Term 1
+S00487,Science,71.6,Term 1
+S00487,English,78.6,Term 1
+S00487,Social Studies,75.7,Term 2
+S00487,Computer Science,74.5,Term 1
+S00488,Mathematics,70.2,Term 1
+S00488,Science,76.6,Term 1
+S00488,English,74.3,Term 1
+S00488,Social Studies,71.4,Term 1
+S00488,Computer Science,76.9,Term 2
+S00489,Mathematics,41.7,Term 1
+S00489,Science,43.6,Term 2
+S00489,English,43.4,Term 2
+S00489,Social Studies,,Term 2
+S00489,Computer Science,42.5,Term 1
+S00490,Mathematics,93.2,Term 1
+S00490,Science,98.4,Term 1
+S00490,English,94.9,Term 1
+S00490,Social Studies,92.7,Term 1
+S00490,Computer Science,97.4,Term 1
+S00491,Mathematics,75.3,Term 1
+S00491,Science,86.3,Term 1
+S00491,English,79.1,Term 2
+S00491,Social Studies,81.2,Term 1
+S00491,Computer Science,64.5,Term 2
+S00492,Mathematics,57.8,Term 2
+S00492,Science,74.5,Term 2
+S00492,English,64.6,Term 2
+S00492,Social Studies,66.6,Term 2
+S00492,Computer Science,68.2,Term 1
+S00493,Mathematics,64.9,Term 1
+S00493,Science,57.4,Term 2
+S00493,English,63.5,Term 1
+S00493,Social Studies,69.9,Term 1
+S00493,Computer Science,72.4,Term 1
+S00494,Mathematics,94.6,Term 2
+S00494,Science,90.2,Term 2
+S00494,English,98.9,Term 1
+S00494,Social Studies,100.0,Term 2
+S00494,Computer Science,90.7,Term 2
+S00495,Mathematics,85.3,Term 1
+S00495,Science,70.3,Term 1
+S00495,English,86.6,Term 2
+S00495,Social Studies,97.4,Term 2
+S00495,Computer Science,90.5,Term 2
+S00496,Mathematics,85.1,Term 2
+S00496,Science,72.5,Term 2
+S00496,English,68.5,Term 2
+S00496,Social Studies,76.3,Term 2
+S00496,Computer Science,80.3,Term 2
+S00497,Mathematics,63.3,Term 1
+S00497,Science,72.8,Term 2
+S00497,English,76.9,Term 2
+S00497,Social Studies,57.9,Term 2
+S00497,Computer Science,61.7,Term 1
+S00498,Mathematics,,Term 2
+S00498,Science,53.3,Term 1
+S00498,English,85.1,Term 2
+S00498,Social Studies,71.7,Term 2
+S00498,Computer Science,69.6,Term 1
+S00499,Mathematics,50.0,Term 2
+S00499,Science,41.2,Term 2
+S00499,English,51.3,Term 1
+S00499,Social Studies,50.0,Term 1
+S00499,Computer Science,48.5,Term 1
+S00500,Mathematics,69.6,Term 2
+S00500,Science,74.1,Term 2
+S00500,English,58.6,Term 2
+S00500,Social Studies,77.5,Term 2
+S00500,Computer Science,71.9,Term 2
+S00501,Mathematics,100.0,Term 2
+S00501,Science,85.8,Term 2
+S00501,English,100.0,Term 1
+S00501,Social Studies,95.5,Term 2
+S00501,Computer Science,93.1,Term 1
+S00502,Mathematics,81.9,Term 1
+S00502,Science,85.8,Term 2
+S00502,English,71.8,Term 2
+S00502,Social Studies,75.4,Term 1
+S00502,Computer Science,75.5,Term 2
+S00503,Mathematics,66.0,Term 2
+S00503,Science,68.2,Term 2
+S00503,English,,Term 2
+S00503,Social Studies,75.4,Term 2
+S00503,Computer Science,57.4,Term 1
+S00504,Mathematics,75.2,Term 1
+S00504,Science,81.2,Term 1
+S00504,English,70.6,Term 1
+S00504,Social Studies,70.7,Term 2
+S00504,Computer Science,73.6,Term 1
+S00505,Mathematics,58.9,Term 2
+S00505,Science,58.4,Term 2
+S00505,English,58.4,Term 2
+S00505,Social Studies,56.3,Term 1
+S00505,Computer Science,58.8,Term 2
+S00506,Mathematics,55.3,Term 1
+S00506,Science,51.7,Term 1
+S00506,English,65.4,Term 2
+S00506,Social Studies,61.6,Term 1
+S00506,Computer Science,59.4,Term 1
+S00507,Mathematics,57.0,Term 1
+S00507,Science,51.7,Term 2
+S00507,English,52.5,Term 2
+S00507,Social Studies,53.7,Term 2
+S00507,Computer Science,52.4,Term 2
+S00508,Mathematics,79.2,Term 2
+S00508,Science,80.0,Term 2
+S00508,English,84.9,Term 2
+S00508,Social Studies,82.8,Term 1
+S00508,Computer Science,87.3,Term 2
+S00509,Mathematics,86.2,Term 1
+S00509,Science,83.7,Term 1
+S00509,English,76.3,Term 2
+S00509,Social Studies,77.0,Term 2
+S00509,Computer Science,75.7,Term 1
+S00510,Mathematics,89.9,Term 2
+S00510,Science,86.1,Term 1
+S00510,English,85.0,Term 1
+S00510,Social Studies,95.8,Term 2
+S00510,Computer Science,86.0,Term 1
+S00511,Mathematics,35.0,Term 2
+S00511,Science,32.7,Term 2
+S00511,English,35.3,Term 1
+S00511,Social Studies,36.7,Term 1
+S00511,Computer Science,33.8,Term 1
+S00512,Mathematics,74.7,Term 2
+S00512,Science,69.7,Term 2
+S00512,English,61.7,Term 1
+S00512,Social Studies,62.6,Term 2
+S00512,Computer Science,76.6,Term 1
+S00513,Mathematics,84.4,Term 2
+S00513,Science,79.7,Term 2
+S00513,English,88.1,Term 2
+S00513,Social Studies,84.1,Term 1
+S00513,Computer Science,84.3,Term 2
+S00514,Mathematics,59.8,Term 1
+S00514,Science,60.8,Term 1
+S00514,English,69.1,Term 1
+S00514,Social Studies,76.6,Term 1
+S00514,Computer Science,77.4,Term 2
+S00515,Mathematics,76.1,Term 1
+S00515,Science,72.9,Term 1
+S00515,English,74.4,Term 2
+S00515,Social Studies,75.9,Term 2
+S00515,Computer Science,78.9,Term 2
+S00516,Mathematics,76.3,Term 1
+S00516,Science,65.0,Term 1
+S00516,English,59.8,Term 2
+S00516,Social Studies,79.6,Term 2
+S00516,Computer Science,60.4,Term 1
+S00517,Mathematics,65.3,Term 2
+S00517,Science,76.8,Term 1
+S00517,English,53.6,Term 2
+S00517,Social Studies,71.7,Term 1
+S00517,Computer Science,60.2,Term 2
+S00518,Mathematics,100.0,Term 1
+S00518,Science,100.0,Term 1
+S00518,English,91.6,Term 1
+S00518,Social Studies,100.0,Term 2
+S00518,Computer Science,100.0,Term 1
+S00519,Mathematics,70.1,Term 2
+S00519,Science,81.2,Term 1
+S00519,English,64.4,Term 1
+S00519,Social Studies,70.6,Term 1
+S00519,Computer Science,72.0,Term 2
+S00520,Mathematics,79.4,Term 2
+S00520,Science,71.8,Term 2
+S00520,English,66.1,Term 1
+S00520,Social Studies,64.3,Term 2
+S00520,Computer Science,71.8,Term 2
+S00521,Mathematics,76.2,Term 1
+S00521,Science,74.1,Term 1
+S00521,English,62.1,Term 2
+S00521,Social Studies,73.8,Term 2
+S00521,Computer Science,66.4,Term 2
+S00522,Mathematics,82.9,Term 1
+S00522,Science,83.0,Term 2
+S00522,English,81.4,Term 1
+S00522,Social Studies,90.6,Term 1
+S00522,Computer Science,84.0,Term 1
+S00523,Mathematics,100.0,Term 1
+S00523,Science,91.2,Term 2
+S00523,English,98.0,Term 1
+S00523,Social Studies,100.0,Term 1
+S00523,Computer Science,100.0,Term 2
+S00524,Mathematics,76.5,Term 2
+S00524,Science,65.7,Term 2
+S00524,English,66.0,Term 2
+S00524,Social Studies,79.8,Term 1
+S00524,Computer Science,71.2,Term 1
+S00525,Mathematics,68.7,Term 1
+S00525,Science,53.5,Term 2
+S00525,English,53.5,Term 2
+S00525,Social Studies,68.0,Term 1
+S00525,Computer Science,61.3,Term 2
+S00526,Mathematics,71.4,Term 1
+S00526,Science,63.0,Term 1
+S00526,English,64.2,Term 1
+S00526,Social Studies,66.3,Term 2
+S00526,Computer Science,54.2,Term 1
+S00527,Mathematics,95.1,Term 1
+S00527,Science,89.3,Term 1
+S00527,English,99.4,Term 1
+S00527,Social Studies,87.0,Term 1
+S00527,Computer Science,88.5,Term 1
+S00528,Mathematics,54.0,Term 2
+S00528,Science,50.9,Term 1
+S00528,English,56.9,Term 1
+S00528,Social Studies,51.3,Term 2
+S00528,Computer Science,56.9,Term 2
+S00529,Mathematics,76.3,Term 1
+S00529,Science,76.2,Term 1
+S00529,English,74.4,Term 1
+S00529,Social Studies,69.0,Term 1
+S00529,Computer Science,62.0,Term 2
+S00530,Mathematics,62.0,Term 2
+S00530,Science,72.5,Term 2
+S00530,English,70.1,Term 1
+S00530,Social Studies,70.1,Term 2
+S00530,Computer Science,70.5,Term 1
+S00531,Mathematics,72.7,Term 1
+S00531,Science,,Term 2
+S00531,English,85.0,Term 1
+S00531,Social Studies,83.3,Term 2
+S00531,Computer Science,85.2,Term 1
+S00532,Mathematics,66.7,Term 1
+S00532,Science,78.5,Term 2
+S00532,English,70.2,Term 1
+S00532,Social Studies,68.8,Term 2
+S00532,Computer Science,73.2,Term 2
+S00533,Mathematics,60.9,Term 1
+S00533,Science,64.4,Term 2
+S00533,English,61.4,Term 1
+S00533,Social Studies,70.8,Term 2
+S00533,Computer Science,64.4,Term 1
+S00534,Mathematics,71.4,Term 1
+S00534,Science,76.3,Term 1
+S00534,English,76.2,Term 1
+S00534,Social Studies,79.5,Term 1
+S00534,Computer Science,79.3,Term 1
+S00535,Mathematics,77.7,Term 1
+S00535,Science,86.7,Term 1
+S00535,English,74.4,Term 1
+S00535,Social Studies,70.3,Term 1
+S00535,Computer Science,81.4,Term 2
+S00536,Mathematics,92.9,Term 2
+S00536,Science,97.6,Term 1
+S00536,English,79.6,Term 1
+S00536,Social Studies,94.6,Term 1
+S00536,Computer Science,90.7,Term 2
+S00537,Mathematics,97.5,Term 1
+S00537,Science,100.0,Term 1
+S00537,English,95.1,Term 1
+S00537,Social Studies,94.5,Term 1
+S00537,Computer Science,93.0,Term 2
+S00538,Mathematics,55.9,Term 1
+S00538,Science,65.9,Term 1
+S00538,English,50.1,Term 1
+S00538,Social Studies,59.8,Term 1
+S00538,Computer Science,65.9,Term 1
+S00539,Mathematics,74.3,Term 1
+S00539,Science,73.2,Term 1
+S00539,English,74.3,Term 1
+S00539,Social Studies,59.7,Term 2
+S00539,Computer Science,80.1,Term 2
+S00540,Mathematics,65.7,Term 2
+S00540,Science,67.3,Term 2
+S00540,English,68.2,Term 2
+S00540,Social Studies,73.1,Term 2
+S00540,Computer Science,62.0,Term 1
+S00541,Mathematics,40.4,Term 1
+S00541,Science,53.6,Term 1
+S00541,English,42.8,Term 2
+S00541,Social Studies,49.0,Term 1
+S00541,Computer Science,41.4,Term 2
+S00542,Mathematics,60.5,Term 2
+S00542,Science,59.1,Term 2
+S00542,English,70.2,Term 2
+S00542,Social Studies,64.1,Term 2
+S00542,Computer Science,57.8,Term 1
+S00543,Mathematics,93.4,Term 1
+S00543,Science,92.0,Term 2
+S00543,English,89.0,Term 2
+S00543,Social Studies,100.0,Term 1
+S00543,Computer Science,100.0,Term 1
+S00544,Mathematics,77.2,Term 1
+S00544,Science,71.4,Term 2
+S00544,English,74.9,Term 2
+S00544,Social Studies,80.6,Term 2
+S00544,Computer Science,72.2,Term 2
+S00545,Mathematics,85.8,Term 1
+S00545,Science,85.5,Term 2
+S00545,English,93.1,Term 1
+S00545,Social Studies,88.1,Term 2
+S00545,Computer Science,86.3,Term 1
+S00546,Mathematics,45.8,Term 1
+S00546,Science,47.0,Term 1
+S00546,English,51.0,Term 2
+S00546,Social Studies,53.3,Term 2
+S00546,Computer Science,,Term 1
+S00547,Mathematics,75.5,Term 2
+S00547,Science,75.6,Term 2
+S00547,English,78.8,Term 2
+S00547,Social Studies,62.9,Term 1
+S00547,Computer Science,79.5,Term 2
+S00548,Mathematics,100.0,Term 2
+S00548,Science,100.0,Term 1
+S00548,English,99.2,Term 2
+S00548,Social Studies,,Term 1
+S00548,Computer Science,100.0,Term 1
+S00549,Mathematics,62.0,Term 1
+S00549,Science,54.3,Term 2
+S00549,English,75.2,Term 2
+S00549,Social Studies,88.2,Term 2
+S00549,Computer Science,64.4,Term 2
+S00550,Mathematics,71.8,Term 2
+S00550,Science,73.5,Term 1
+S00550,English,76.9,Term 2
+S00550,Social Studies,62.1,Term 2
+S00550,Computer Science,72.3,Term 1
+S00551,Mathematics,65.4,Term 1
+S00551,Science,62.8,Term 2
+S00551,English,67.1,Term 1
+S00551,Social Studies,53.1,Term 1
+S00551,Computer Science,53.8,Term 1
+S00552,Mathematics,52.4,Term 2
+S00552,Science,51.0,Term 1
+S00552,English,47.7,Term 2
+S00552,Social Studies,51.7,Term 2
+S00552,Computer Science,45.5,Term 2
+S00553,Mathematics,82.2,Term 2
+S00553,Science,77.5,Term 2
+S00553,English,86.2,Term 1
+S00553,Social Studies,75.5,Term 2
+S00553,Computer Science,87.3,Term 2
+S00554,Mathematics,77.0,Term 1
+S00554,Science,69.8,Term 2
+S00554,English,61.9,Term 1
+S00554,Social Studies,71.9,Term 2
+S00554,Computer Science,67.3,Term 2
+S00555,Mathematics,61.4,Term 1
+S00555,Science,77.1,Term 2
+S00555,English,77.2,Term 2
+S00555,Social Studies,87.5,Term 1
+S00555,Computer Science,73.4,Term 1
+S00556,Mathematics,77.0,Term 1
+S00556,Science,69.8,Term 2
+S00556,English,74.7,Term 2
+S00556,Social Studies,81.3,Term 1
+S00556,Computer Science,76.8,Term 1
+S00557,Mathematics,69.3,Term 1
+S00557,Science,70.3,Term 2
+S00557,English,71.7,Term 1
+S00557,Social Studies,69.3,Term 2
+S00557,Computer Science,61.0,Term 2
+S00558,Mathematics,65.6,Term 1
+S00558,Science,74.9,Term 1
+S00558,English,59.0,Term 1
+S00558,Social Studies,74.4,Term 2
+S00558,Computer Science,61.8,Term 2
+S00559,Mathematics,81.7,Term 1
+S00559,Science,92.3,Term 1
+S00559,English,79.9,Term 1
+S00559,Social Studies,85.3,Term 2
+S00559,Computer Science,91.3,Term 1
+S00560,Mathematics,73.7,Term 1
+S00560,Science,79.8,Term 1
+S00560,English,73.4,Term 1
+S00560,Social Studies,87.9,Term 1
+S00560,Computer Science,74.8,Term 2
+S00561,Mathematics,100.0,Term 2
+S00561,Science,85.3,Term 2
+S00561,English,93.9,Term 2
+S00561,Social Studies,87.9,Term 1
+S00561,Computer Science,99.5,Term 1
+S00562,Mathematics,83.6,Term 2
+S00562,Science,71.6,Term 1
+S00562,English,70.9,Term 1
+S00562,Social Studies,68.0,Term 1
+S00562,Computer Science,73.4,Term 2
+S00563,Mathematics,73.2,Term 1
+S00563,Science,74.6,Term 2
+S00563,English,77.3,Term 1
+S00563,Social Studies,72.4,Term 2
+S00563,Computer Science,69.0,Term 1
+S00564,Mathematics,50.2,Term 2
+S00564,Science,51.6,Term 1
+S00564,English,59.7,Term 1
+S00564,Social Studies,59.1,Term 1
+S00564,Computer Science,49.3,Term 1
+S00565,Mathematics,74.2,Term 1
+S00565,Science,84.6,Term 2
+S00565,English,69.9,Term 2
+S00565,Social Studies,,Term 2
+S00565,Computer Science,78.5,Term 1
+S00566,Mathematics,81.0,Term 2
+S00566,Science,75.3,Term 1
+S00566,English,82.4,Term 1
+S00566,Social Studies,81.7,Term 2
+S00566,Computer Science,86.2,Term 2
+S00567,Mathematics,85.3,Term 2
+S00567,Science,81.3,Term 2
+S00567,English,71.1,Term 1
+S00567,Social Studies,82.6,Term 2
+S00567,Computer Science,70.7,Term 2
+S00568,Mathematics,61.3,Term 2
+S00568,Science,55.9,Term 2
+S00568,English,58.5,Term 1
+S00568,Social Studies,66.9,Term 1
+S00568,Computer Science,57.3,Term 1
+S00569,Mathematics,57.8,Term 2
+S00569,Science,,Term 2
+S00569,English,62.9,Term 2
+S00569,Social Studies,65.8,Term 2
+S00569,Computer Science,65.9,Term 1
+S00570,Mathematics,78.6,Term 2
+S00570,Science,76.6,Term 2
+S00570,English,79.7,Term 1
+S00570,Social Studies,77.3,Term 2
+S00570,Computer Science,73.4,Term 2
+S00571,Mathematics,50.2,Term 1
+S00571,Science,47.4,Term 1
+S00571,English,58.3,Term 1
+S00571,Social Studies,46.9,Term 2
+S00571,Computer Science,47.8,Term 1
+S00572,Mathematics,74.9,Term 2
+S00572,Science,89.7,Term 1
+S00572,English,80.0,Term 2
+S00572,Social Studies,78.1,Term 2
+S00572,Computer Science,87.2,Term 1
+S00573,Mathematics,72.5,Term 1
+S00573,Science,80.8,Term 1
+S00573,English,,Term 2
+S00573,Social Studies,84.2,Term 1
+S00573,Computer Science,80.1,Term 2
+S00574,Mathematics,62.6,Term 2
+S00574,Science,66.0,Term 1
+S00574,English,61.8,Term 2
+S00574,Social Studies,65.9,Term 2
+S00574,Computer Science,69.0,Term 1
+S00575,Mathematics,54.6,Term 2
+S00575,Science,56.6,Term 1
+S00575,English,51.9,Term 2
+S00575,Social Studies,49.7,Term 2
+S00575,Computer Science,62.6,Term 1
+S00576,Mathematics,70.0,Term 2
+S00576,Science,67.3,Term 1
+S00576,English,68.7,Term 2
+S00576,Social Studies,68.7,Term 1
+S00576,Computer Science,69.9,Term 2
+S00577,Mathematics,42.2,Term 1
+S00577,Science,48.1,Term 2
+S00577,English,49.8,Term 2
+S00577,Social Studies,48.4,Term 1
+S00577,Computer Science,56.1,Term 1
+S00578,Mathematics,72.1,Term 2
+S00578,Science,69.2,Term 2
+S00578,English,54.4,Term 1
+S00578,Social Studies,70.6,Term 2
+S00578,Computer Science,76.4,Term 1
+S00579,Mathematics,64.1,Term 2
+S00579,Science,57.6,Term 2
+S00579,English,65.9,Term 2
+S00579,Social Studies,58.3,Term 1
+S00579,Computer Science,54.0,Term 2
+S00580,Mathematics,71.4,Term 2
+S00580,Science,64.7,Term 2
+S00580,English,65.4,Term 2
+S00580,Social Studies,62.4,Term 1
+S00580,Computer Science,76.0,Term 1
+S00581,Mathematics,75.3,Term 2
+S00581,Science,75.5,Term 1
+S00581,English,,Term 1
+S00581,Social Studies,83.8,Term 1
+S00581,Computer Science,74.1,Term 2
+S00582,Mathematics,58.0,Term 2
+S00582,Science,55.4,Term 1
+S00582,English,47.4,Term 1
+S00582,Social Studies,55.4,Term 2
+S00582,Computer Science,54.3,Term 1
+S00583,Mathematics,67.9,Term 2
+S00583,Science,68.5,Term 2
+S00583,English,77.0,Term 1
+S00583,Social Studies,70.8,Term 1
+S00583,Computer Science,72.0,Term 1
+S00584,Mathematics,64.1,Term 2
+S00584,Science,60.1,Term 2
+S00584,English,59.9,Term 1
+S00584,Social Studies,69.0,Term 1
+S00584,Computer Science,77.0,Term 2
+S00585,Mathematics,77.0,Term 1
+S00585,Science,77.8,Term 2
+S00585,English,79.4,Term 2
+S00585,Social Studies,74.2,Term 1
+S00585,Computer Science,74.3,Term 1
+S00586,Mathematics,82.4,Term 1
+S00586,Science,73.3,Term 1
+S00586,English,62.9,Term 2
+S00586,Social Studies,77.5,Term 2
+S00586,Computer Science,,Term 2
+S00587,Mathematics,51.3,Term 2
+S00587,Science,37.4,Term 2
+S00587,English,51.6,Term 2
+S00587,Social Studies,54.9,Term 1
+S00587,Computer Science,59.3,Term 1
+S00588,Mathematics,61.7,Term 1
+S00588,Science,65.1,Term 2
+S00588,English,67.8,Term 1
+S00588,Social Studies,71.1,Term 1
+S00588,Computer Science,69.3,Term 2
+S00589,Mathematics,68.5,Term 2
+S00589,Science,81.1,Term 1
+S00589,English,81.6,Term 1
+S00589,Social Studies,74.3,Term 1
+S00589,Computer Science,81.1,Term 1
+S00590,Mathematics,61.3,Term 2
+S00590,Science,60.9,Term 1
+S00590,English,71.8,Term 1
+S00590,Social Studies,72.0,Term 2
+S00590,Computer Science,75.1,Term 1
+S00591,Mathematics,84.4,Term 2
+S00591,Science,75.1,Term 1
+S00591,English,80.3,Term 2
+S00591,Social Studies,79.9,Term 1
+S00591,Computer Science,93.5,Term 2
+S00592,Mathematics,58.4,Term 1
+S00592,Science,60.1,Term 2
+S00592,English,72.0,Term 2
+S00592,Social Studies,62.3,Term 1
+S00592,Computer Science,70.4,Term 2
+S00593,Mathematics,68.1,Term 2
+S00593,Science,52.8,Term 1
+S00593,English,59.3,Term 1
+S00593,Social Studies,65.6,Term 1
+S00593,Computer Science,60.6,Term 2
+S00594,Mathematics,64.6,Term 2
+S00594,Science,47.7,Term 1
+S00594,English,51.0,Term 1
+S00594,Social Studies,62.8,Term 2
+S00594,Computer Science,66.2,Term 2
+S00595,Mathematics,61.9,Term 2
+S00595,Science,61.7,Term 1
+S00595,English,64.2,Term 1
+S00595,Social Studies,68.8,Term 2
+S00595,Computer Science,77.3,Term 2
+S00596,Mathematics,89.0,Term 2
+S00596,Science,80.4,Term 2
+S00596,English,87.7,Term 1
+S00596,Social Studies,88.1,Term 1
+S00596,Computer Science,88.4,Term 1
+S00597,Mathematics,69.3,Term 1
+S00597,Science,78.3,Term 2
+S00597,English,,Term 2
+S00597,Social Studies,70.4,Term 1
+S00597,Computer Science,73.8,Term 1
+S00598,Mathematics,90.2,Term 2
+S00598,Science,91.5,Term 1
+S00598,English,81.3,Term 1
+S00598,Social Studies,88.7,Term 1
+S00598,Computer Science,74.0,Term 2
+S00599,Mathematics,39.5,Term 2
+S00599,Science,44.2,Term 1
+S00599,English,33.1,Term 2
+S00599,Social Studies,41.2,Term 2
+S00599,Computer Science,43.1,Term 2
+S00600,Mathematics,77.0,Term 2
+S00600,Science,82.0,Term 2
+S00600,English,73.8,Term 2
+S00600,Social Studies,72.6,Term 1
+S00600,Computer Science,78.6,Term 1
+S00601,Mathematics,77.0,Term 1
+S00601,Science,87.7,Term 2
+S00601,English,84.0,Term 1
+S00601,Social Studies,,Term 2
+S00601,Computer Science,79.4,Term 1
+S00602,Mathematics,62.9,Term 2
+S00602,Science,59.5,Term 2
+S00602,English,70.6,Term 1
+S00602,Social Studies,43.6,Term 2
+S00602,Computer Science,51.7,Term 2
+S00603,Mathematics,67.7,Term 1
+S00603,Science,62.5,Term 2
+S00603,English,60.4,Term 1
+S00603,Social Studies,67.1,Term 2
+S00603,Computer Science,62.1,Term 2
+S00604,Mathematics,78.1,Term 2
+S00604,Science,78.6,Term 2
+S00604,English,63.6,Term 2
+S00604,Social Studies,68.5,Term 1
+S00604,Computer Science,75.4,Term 2
+S00605,Mathematics,69.4,Term 2
+S00605,Science,77.5,Term 2
+S00605,English,74.5,Term 2
+S00605,Social Studies,76.6,Term 1
+S00605,Computer Science,79.3,Term 2
+S00606,Mathematics,71.5,Term 1
+S00606,Science,66.5,Term 2
+S00606,English,67.0,Term 1
+S00606,Social Studies,71.5,Term 2
+S00606,Computer Science,56.0,Term 1
+S00607,Mathematics,,Term 1
+S00607,Science,61.4,Term 2
+S00607,English,57.0,Term 1
+S00607,Social Studies,53.1,Term 1
+S00607,Computer Science,50.2,Term 1
+S00608,Mathematics,53.7,Term 1
+S00608,Science,51.9,Term 2
+S00608,English,54.3,Term 1
+S00608,Social Studies,57.4,Term 2
+S00608,Computer Science,53.7,Term 1
+S00609,Mathematics,80.5,Term 1
+S00609,Science,91.7,Term 2
+S00609,English,85.4,Term 2
+S00609,Social Studies,79.8,Term 2
+S00609,Computer Science,84.0,Term 1
+S00610,Mathematics,87.4,Term 2
+S00610,Science,91.2,Term 2
+S00610,English,92.2,Term 2
+S00610,Social Studies,95.7,Term 1
+S00610,Computer Science,95.1,Term 1
+S00611,Mathematics,95.4,Term 1
+S00611,Science,100.0,Term 2
+S00611,English,93.6,Term 1
+S00611,Social Studies,90.0,Term 2
+S00611,Computer Science,95.7,Term 2
+S00612,Mathematics,67.5,Term 2
+S00612,Science,71.2,Term 2
+S00612,English,60.8,Term 1
+S00612,Social Studies,69.9,Term 1
+S00612,Computer Science,57.5,Term 1
+S00613,Mathematics,83.8,Term 1
+S00613,Science,89.4,Term 1
+S00613,English,93.8,Term 2
+S00613,Social Studies,90.1,Term 2
+S00613,Computer Science,85.7,Term 1
+S00614,Mathematics,73.7,Term 2
+S00614,Science,85.2,Term 1
+S00614,English,71.0,Term 1
+S00614,Social Studies,85.6,Term 1
+S00614,Computer Science,84.4,Term 2
+S00615,Mathematics,87.3,Term 2
+S00615,Science,80.0,Term 2
+S00615,English,80.9,Term 2
+S00615,Social Studies,88.0,Term 2
+S00615,Computer Science,75.1,Term 1
+S00616,Mathematics,67.4,Term 2
+S00616,Science,67.3,Term 1
+S00616,English,67.0,Term 2
+S00616,Social Studies,54.4,Term 2
+S00616,Computer Science,68.5,Term 1
+S00617,Mathematics,82.3,Term 1
+S00617,Science,79.7,Term 2
+S00617,English,71.6,Term 2
+S00617,Social Studies,73.5,Term 2
+S00617,Computer Science,69.6,Term 2
+S00618,Mathematics,69.2,Term 1
+S00618,Science,79.1,Term 1
+S00618,English,75.0,Term 1
+S00618,Social Studies,76.2,Term 1
+S00618,Computer Science,70.6,Term 2
+S00619,Mathematics,69.1,Term 1
+S00619,Science,61.5,Term 1
+S00619,English,69.2,Term 1
+S00619,Social Studies,71.2,Term 2
+S00619,Computer Science,62.8,Term 1
+S00620,Mathematics,72.8,Term 2
+S00620,Science,87.4,Term 1
+S00620,English,80.4,Term 2
+S00620,Social Studies,84.2,Term 1
+S00620,Computer Science,76.5,Term 1
+S00621,Mathematics,63.8,Term 1
+S00621,Science,72.4,Term 1
+S00621,English,73.9,Term 1
+S00621,Social Studies,69.0,Term 1
+S00621,Computer Science,64.3,Term 1
+S00622,Mathematics,81.1,Term 2
+S00622,Science,68.7,Term 2
+S00622,English,79.9,Term 1
+S00622,Social Studies,70.0,Term 2
+S00622,Computer Science,76.3,Term 2
+S00623,Mathematics,83.4,Term 2
+S00623,Science,82.3,Term 1
+S00623,English,89.3,Term 2
+S00623,Social Studies,79.4,Term 1
+S00623,Computer Science,79.7,Term 2
+S00624,Mathematics,58.1,Term 2
+S00624,Science,61.4,Term 1
+S00624,English,56.3,Term 2
+S00624,Social Studies,45.9,Term 1
+S00624,Computer Science,59.5,Term 2
+S00625,Mathematics,78.9,Term 1
+S00625,Science,82.6,Term 1
+S00625,English,84.1,Term 1
+S00625,Social Studies,79.4,Term 1
+S00625,Computer Science,85.5,Term 1
+S00626,Mathematics,65.5,Term 1
+S00626,Science,56.2,Term 2
+S00626,English,66.8,Term 1
+S00626,Social Studies,80.4,Term 1
+S00626,Computer Science,79.2,Term 1
+S00627,Mathematics,63.2,Term 1
+S00627,Science,77.8,Term 2
+S00627,English,73.5,Term 1
+S00627,Social Studies,76.6,Term 1
+S00627,Computer Science,80.2,Term 2
+S00628,Mathematics,72.8,Term 2
+S00628,Science,67.9,Term 1
+S00628,English,73.2,Term 1
+S00628,Social Studies,66.6,Term 2
+S00628,Computer Science,78.6,Term 1
+S00629,Mathematics,79.7,Term 1
+S00629,Science,68.5,Term 1
+S00629,English,73.1,Term 2
+S00629,Social Studies,66.0,Term 1
+S00629,Computer Science,75.7,Term 2
+S00630,Mathematics,65.1,Term 1
+S00630,Science,60.7,Term 1
+S00630,English,46.7,Term 2
+S00630,Social Studies,49.4,Term 1
+S00630,Computer Science,58.9,Term 2
+S00631,Mathematics,88.6,Term 2
+S00631,Science,71.8,Term 1
+S00631,English,75.8,Term 2
+S00631,Social Studies,77.0,Term 2
+S00631,Computer Science,78.3,Term 2
+S00632,Mathematics,93.4,Term 1
+S00632,Science,84.6,Term 2
+S00632,English,100.0,Term 2
+S00632,Social Studies,96.4,Term 1
+S00632,Computer Science,85.2,Term 2
+S00633,Mathematics,60.1,Term 2
+S00633,Science,62.6,Term 1
+S00633,English,66.6,Term 1
+S00633,Social Studies,60.5,Term 1
+S00633,Computer Science,58.8,Term 2
+S00634,Mathematics,55.1,Term 1
+S00634,Science,56.5,Term 2
+S00634,English,58.8,Term 2
+S00634,Social Studies,43.4,Term 2
+S00634,Computer Science,50.8,Term 2
+S00635,Mathematics,86.9,Term 2
+S00635,Science,82.3,Term 1
+S00635,English,63.6,Term 1
+S00635,Social Studies,65.6,Term 1
+S00635,Computer Science,80.3,Term 1
+S00636,Mathematics,65.4,Term 2
+S00636,Science,76.6,Term 1
+S00636,English,58.8,Term 1
+S00636,Social Studies,72.1,Term 1
+S00636,Computer Science,65.6,Term 1
+S00637,Mathematics,47.0,Term 1
+S00637,Science,52.3,Term 1
+S00637,English,68.1,Term 1
+S00637,Social Studies,59.8,Term 2
+S00637,Computer Science,63.9,Term 2
+S00638,Mathematics,75.2,Term 1
+S00638,Science,81.0,Term 2
+S00638,English,77.9,Term 1
+S00638,Social Studies,75.0,Term 2
+S00638,Computer Science,74.2,Term 2
+S00639,Mathematics,61.4,Term 1
+S00639,Science,58.6,Term 2
+S00639,English,66.2,Term 1
+S00639,Social Studies,57.9,Term 1
+S00639,Computer Science,54.3,Term 2
+S00640,Mathematics,56.4,Term 1
+S00640,Science,66.6,Term 2
+S00640,English,51.7,Term 2
+S00640,Social Studies,38.9,Term 2
+S00640,Computer Science,57.4,Term 1
+S00641,Mathematics,74.6,Term 1
+S00641,Science,72.6,Term 1
+S00641,English,74.7,Term 2
+S00641,Social Studies,71.2,Term 2
+S00641,Computer Science,68.9,Term 1
+S00642,Mathematics,83.3,Term 2
+S00642,Science,91.9,Term 1
+S00642,English,81.5,Term 2
+S00642,Social Studies,85.9,Term 1
+S00642,Computer Science,80.6,Term 1
+S00643,Mathematics,69.9,Term 2
+S00643,Science,69.0,Term 1
+S00643,English,79.4,Term 2
+S00643,Social Studies,75.8,Term 2
+S00643,Computer Science,73.3,Term 2
+S00644,Mathematics,55.9,Term 2
+S00644,Science,58.6,Term 2
+S00644,English,60.1,Term 1
+S00644,Social Studies,52.1,Term 2
+S00644,Computer Science,59.2,Term 2
+S00645,Mathematics,46.2,Term 1
+S00645,Science,40.5,Term 2
+S00645,English,50.0,Term 2
+S00645,Social Studies,43.3,Term 2
+S00645,Computer Science,59.3,Term 2
+S00646,Mathematics,70.1,Term 2
+S00646,Science,54.9,Term 1
+S00646,English,60.0,Term 1
+S00646,Social Studies,74.1,Term 2
+S00646,Computer Science,64.2,Term 2
+S00647,Mathematics,79.5,Term 2
+S00647,Science,87.2,Term 1
+S00647,English,78.9,Term 1
+S00647,Social Studies,86.2,Term 1
+S00647,Computer Science,87.6,Term 1
+S00648,Mathematics,81.4,Term 1
+S00648,Science,78.1,Term 2
+S00648,English,89.0,Term 1
+S00648,Social Studies,87.0,Term 1
+S00648,Computer Science,89.7,Term 1
+S00649,Mathematics,61.4,Term 1
+S00649,Science,56.0,Term 2
+S00649,English,50.7,Term 2
+S00649,Social Studies,54.4,Term 1
+S00649,Computer Science,62.4,Term 2
+S00650,Mathematics,74.6,Term 1
+S00650,Science,74.2,Term 2
+S00650,English,71.5,Term 1
+S00650,Social Studies,81.0,Term 1
+S00650,Computer Science,73.9,Term 1
+S00651,Mathematics,41.2,Term 1
+S00651,Science,46.4,Term 1
+S00651,English,47.4,Term 2
+S00651,Social Studies,54.0,Term 2
+S00651,Computer Science,34.4,Term 1
+S00652,Mathematics,89.4,Term 1
+S00652,Science,79.7,Term 2
+S00652,English,89.9,Term 1
+S00652,Social Studies,78.5,Term 1
+S00652,Computer Science,81.5,Term 1
+S00653,Mathematics,72.2,Term 1
+S00653,Science,69.6,Term 2
+S00653,English,69.3,Term 1
+S00653,Social Studies,,Term 2
+S00653,Computer Science,63.4,Term 2
+S00654,Mathematics,59.6,Term 1
+S00654,Science,62.0,Term 2
+S00654,English,66.8,Term 1
+S00654,Social Studies,57.8,Term 2
+S00654,Computer Science,60.1,Term 2
+S00655,Mathematics,64.3,Term 2
+S00655,Science,80.5,Term 1
+S00655,English,73.0,Term 1
+S00655,Social Studies,,Term 1
+S00655,Computer Science,75.7,Term 2
+S00656,Mathematics,52.4,Term 1
+S00656,Science,60.2,Term 1
+S00656,English,61.2,Term 2
+S00656,Social Studies,60.2,Term 2
+S00656,Computer Science,56.1,Term 1
+S00657,Mathematics,80.3,Term 1
+S00657,Science,84.7,Term 1
+S00657,English,79.3,Term 1
+S00657,Social Studies,92.1,Term 1
+S00657,Computer Science,88.4,Term 1
+S00658,Mathematics,76.0,Term 1
+S00658,Science,62.4,Term 1
+S00658,English,72.8,Term 2
+S00658,Social Studies,78.5,Term 1
+S00658,Computer Science,77.9,Term 1
+S00659,Mathematics,91.1,Term 1
+S00659,Science,81.1,Term 2
+S00659,English,89.1,Term 2
+S00659,Social Studies,74.1,Term 1
+S00659,Computer Science,88.4,Term 2
+S00660,Mathematics,46.4,Term 1
+S00660,Science,29.8,Term 2
+S00660,English,46.4,Term 2
+S00660,Social Studies,53.0,Term 1
+S00660,Computer Science,42.4,Term 2
+S00661,Mathematics,83.9,Term 1
+S00661,Science,61.1,Term 1
+S00661,English,65.7,Term 2
+S00661,Social Studies,77.4,Term 1
+S00661,Computer Science,70.7,Term 1
+S00662,Mathematics,78.1,Term 1
+S00662,Science,,Term 1
+S00662,English,65.6,Term 1
+S00662,Social Studies,57.7,Term 2
+S00662,Computer Science,65.0,Term 1
+S00663,Mathematics,67.4,Term 1
+S00663,Science,78.4,Term 1
+S00663,English,56.9,Term 2
+S00663,Social Studies,78.0,Term 1
+S00663,Computer Science,65.9,Term 2
+S00664,Mathematics,89.0,Term 1
+S00664,Science,86.4,Term 2
+S00664,English,85.8,Term 2
+S00664,Social Studies,91.4,Term 1
+S00664,Computer Science,92.0,Term 2
+S00665,Mathematics,100.0,Term 2
+S00665,Science,100.0,Term 2
+S00665,English,95.2,Term 1
+S00665,Social Studies,100.0,Term 2
+S00665,Computer Science,100.0,Term 2
+S00666,Mathematics,58.0,Term 1
+S00666,Science,65.8,Term 1
+S00666,English,55.1,Term 2
+S00666,Social Studies,48.2,Term 1
+S00666,Computer Science,62.6,Term 1
+S00667,Mathematics,89.7,Term 2
+S00667,Science,92.0,Term 1
+S00667,English,98.1,Term 2
+S00667,Social Studies,94.3,Term 1
+S00667,Computer Science,86.8,Term 2
+S00668,Mathematics,70.9,Term 2
+S00668,Science,71.5,Term 1
+S00668,English,78.6,Term 1
+S00668,Social Studies,65.2,Term 2
+S00668,Computer Science,73.9,Term 2
+S00669,Mathematics,54.9,Term 2
+S00669,Science,72.1,Term 1
+S00669,English,68.5,Term 1
+S00669,Social Studies,59.7,Term 1
+S00669,Computer Science,56.7,Term 2
+S00670,Mathematics,88.1,Term 2
+S00670,Science,78.3,Term 1
+S00670,English,76.4,Term 2
+S00670,Social Studies,82.2,Term 2
+S00670,Computer Science,73.7,Term 1
+S00671,Mathematics,75.3,Term 1
+S00671,Science,62.5,Term 2
+S00671,English,76.5,Term 2
+S00671,Social Studies,71.3,Term 2
+S00671,Computer Science,77.5,Term 2
+S00672,Mathematics,59.0,Term 1
+S00672,Science,50.5,Term 1
+S00672,English,54.9,Term 2
+S00672,Social Studies,46.0,Term 1
+S00672,Computer Science,44.7,Term 2
+S00673,Mathematics,96.8,Term 2
+S00673,Science,97.2,Term 1
+S00673,English,98.0,Term 2
+S00673,Social Studies,97.6,Term 1
+S00673,Computer Science,84.2,Term 1
+S00674,Mathematics,65.4,Term 2
+S00674,Science,79.9,Term 1
+S00674,English,75.7,Term 1
+S00674,Social Studies,62.1,Term 1
+S00674,Computer Science,58.3,Term 2
+S00675,Mathematics,84.2,Term 2
+S00675,Science,89.2,Term 2
+S00675,English,73.6,Term 1
+S00675,Social Studies,91.0,Term 2
+S00675,Computer Science,81.9,Term 2
+S00676,Mathematics,82.6,Term 1
+S00676,Science,78.3,Term 2
+S00676,English,76.0,Term 2
+S00676,Social Studies,89.3,Term 1
+S00676,Computer Science,61.1,Term 2
+S00677,Mathematics,89.7,Term 2
+S00677,Science,81.2,Term 1
+S00677,English,90.2,Term 1
+S00677,Social Studies,84.7,Term 1
+S00677,Computer Science,77.4,Term 2
+S00678,Mathematics,76.4,Term 2
+S00678,Science,73.0,Term 2
+S00678,English,68.0,Term 1
+S00678,Social Studies,76.9,Term 2
+S00678,Computer Science,77.3,Term 2
+S00679,Mathematics,82.9,Term 1
+S00679,Science,90.7,Term 1
+S00679,English,77.1,Term 2
+S00679,Social Studies,78.8,Term 2
+S00679,Computer Science,72.6,Term 2
+S00680,Mathematics,65.4,Term 1
+S00680,Science,64.8,Term 1
+S00680,English,57.1,Term 2
+S00680,Social Studies,71.3,Term 2
+S00680,Computer Science,54.5,Term 1
+S00681,Mathematics,43.0,Term 2
+S00681,Science,67.7,Term 2
+S00681,English,66.2,Term 2
+S00681,Social Studies,60.1,Term 2
+S00681,Computer Science,63.3,Term 2
+S00682,Mathematics,44.4,Term 1
+S00682,Science,45.1,Term 1
+S00682,English,53.1,Term 1
+S00682,Social Studies,48.7,Term 1
+S00682,Computer Science,52.2,Term 2
+S00683,Mathematics,49.5,Term 2
+S00683,Science,60.5,Term 1
+S00683,English,59.7,Term 1
+S00683,Social Studies,60.6,Term 1
+S00683,Computer Science,54.0,Term 1
+S00684,Mathematics,65.1,Term 2
+S00684,Science,68.0,Term 1
+S00684,English,76.8,Term 1
+S00684,Social Studies,68.9,Term 1
+S00684,Computer Science,67.2,Term 1
+S00685,Mathematics,70.7,Term 2
+S00685,Science,57.8,Term 1
+S00685,English,62.3,Term 1
+S00685,Social Studies,59.4,Term 2
+S00685,Computer Science,75.5,Term 2
+S00686,Mathematics,75.1,Term 1
+S00686,Science,74.5,Term 1
+S00686,English,71.3,Term 1
+S00686,Social Studies,68.8,Term 1
+S00686,Computer Science,59.3,Term 2
+S00687,Mathematics,89.9,Term 1
+S00687,Science,79.7,Term 1
+S00687,English,89.0,Term 1
+S00687,Social Studies,80.9,Term 1
+S00687,Computer Science,82.1,Term 2
+S00688,Mathematics,62.2,Term 1
+S00688,Science,66.0,Term 2
+S00688,English,70.1,Term 1
+S00688,Social Studies,56.7,Term 2
+S00688,Computer Science,54.2,Term 2
+S00689,Mathematics,68.8,Term 1
+S00689,Science,72.4,Term 2
+S00689,English,80.1,Term 2
+S00689,Social Studies,66.0,Term 2
+S00689,Computer Science,81.1,Term 2
+S00690,Mathematics,75.9,Term 2
+S00690,Science,65.3,Term 2
+S00690,English,85.0,Term 1
+S00690,Social Studies,86.8,Term 1
+S00690,Computer Science,78.8,Term 1
+S00691,Mathematics,68.7,Term 2
+S00691,Science,59.4,Term 2
+S00691,English,66.4,Term 2
+S00691,Social Studies,62.3,Term 1
+S00691,Computer Science,62.8,Term 1
+S00692,Mathematics,54.9,Term 2
+S00692,Science,61.6,Term 2
+S00692,English,66.5,Term 2
+S00692,Social Studies,57.1,Term 2
+S00692,Computer Science,63.3,Term 2
+S00693,Mathematics,57.6,Term 1
+S00693,Science,61.6,Term 2
+S00693,English,55.6,Term 2
+S00693,Social Studies,61.0,Term 2
+S00693,Computer Science,56.4,Term 2
+S00694,Mathematics,59.4,Term 1
+S00694,Science,72.9,Term 1
+S00694,English,65.1,Term 1
+S00694,Social Studies,60.7,Term 1
+S00694,Computer Science,64.6,Term 1
+S00695,Mathematics,60.4,Term 2
+S00695,Science,61.0,Term 1
+S00695,English,52.9,Term 2
+S00695,Social Studies,62.2,Term 2
+S00695,Computer Science,65.9,Term 2
+S00696,Mathematics,69.5,Term 2
+S00696,Science,76.9,Term 1
+S00696,English,65.4,Term 1
+S00696,Social Studies,77.2,Term 1
+S00696,Computer Science,76.4,Term 1
+S00697,Mathematics,87.8,Term 2
+S00697,Science,73.7,Term 2
+S00697,English,80.1,Term 1
+S00697,Social Studies,77.7,Term 1
+S00697,Computer Science,73.8,Term 2
+S00698,Mathematics,69.2,Term 1
+S00698,Science,69.2,Term 1
+S00698,English,70.6,Term 1
+S00698,Social Studies,62.7,Term 1
+S00698,Computer Science,66.2,Term 1
+S00699,Mathematics,58.3,Term 2
+S00699,Science,62.2,Term 1
+S00699,English,49.4,Term 2
+S00699,Social Studies,55.2,Term 1
+S00699,Computer Science,59.3,Term 2
+S00700,Mathematics,70.0,Term 1
+S00700,Science,62.7,Term 2
+S00700,English,76.3,Term 1
+S00700,Social Studies,57.2,Term 1
+S00700,Computer Science,77.2,Term 2
+S00701,Mathematics,55.1,Term 1
+S00701,Science,57.5,Term 1
+S00701,English,58.3,Term 1
+S00701,Social Studies,60.2,Term 1
+S00701,Computer Science,59.2,Term 2
+S00702,Mathematics,78.8,Term 1
+S00702,Science,67.7,Term 2
+S00702,English,81.5,Term 2
+S00702,Social Studies,75.6,Term 1
+S00702,Computer Science,74.1,Term 2
+S00703,Mathematics,82.1,Term 2
+S00703,Science,91.4,Term 1
+S00703,English,75.4,Term 2
+S00703,Social Studies,90.0,Term 1
+S00703,Computer Science,79.9,Term 1
+S00704,Mathematics,83.7,Term 2
+S00704,Science,96.4,Term 1
+S00704,English,88.7,Term 2
+S00704,Social Studies,90.9,Term 2
+S00704,Computer Science,80.0,Term 2
+S00705,Mathematics,51.8,Term 1
+S00705,Science,59.5,Term 1
+S00705,English,51.3,Term 2
+S00705,Social Studies,41.5,Term 1
+S00705,Computer Science,60.6,Term 2
+S00706,Mathematics,72.6,Term 1
+S00706,Science,63.1,Term 1
+S00706,English,63.8,Term 1
+S00706,Social Studies,69.8,Term 2
+S00706,Computer Science,52.2,Term 2
+S00707,Mathematics,54.9,Term 1
+S00707,Science,55.0,Term 1
+S00707,English,47.6,Term 1
+S00707,Social Studies,64.0,Term 2
+S00707,Computer Science,56.0,Term 1
+S00708,Mathematics,51.9,Term 2
+S00708,Science,62.7,Term 2
+S00708,English,67.0,Term 2
+S00708,Social Studies,68.3,Term 2
+S00708,Computer Science,66.7,Term 2
+S00709,Mathematics,65.9,Term 1
+S00709,Science,68.4,Term 2
+S00709,English,71.3,Term 2
+S00709,Social Studies,65.9,Term 2
+S00709,Computer Science,66.0,Term 1
+S00710,Mathematics,76.8,Term 2
+S00710,Science,79.8,Term 2
+S00710,English,79.1,Term 2
+S00710,Social Studies,72.8,Term 1
+S00710,Computer Science,87.3,Term 2
+S00711,Mathematics,73.1,Term 2
+S00711,Science,72.8,Term 1
+S00711,English,75.6,Term 2
+S00711,Social Studies,74.9,Term 1
+S00711,Computer Science,72.6,Term 2
+S00712,Mathematics,76.9,Term 2
+S00712,Science,73.2,Term 2
+S00712,English,88.0,Term 2
+S00712,Social Studies,76.8,Term 2
+S00712,Computer Science,80.8,Term 2
+S00713,Mathematics,49.5,Term 2
+S00713,Science,50.1,Term 2
+S00713,English,61.6,Term 2
+S00713,Social Studies,60.3,Term 1
+S00713,Computer Science,54.6,Term 2
+S00714,Mathematics,58.6,Term 1
+S00714,Science,51.5,Term 1
+S00714,English,55.2,Term 1
+S00714,Social Studies,62.3,Term 1
+S00714,Computer Science,51.3,Term 2
+S00715,Mathematics,77.0,Term 2
+S00715,Science,78.7,Term 1
+S00715,English,76.7,Term 2
+S00715,Social Studies,82.6,Term 2
+S00715,Computer Science,82.7,Term 1
+S00716,Mathematics,76.6,Term 2
+S00716,Science,,Term 1
+S00716,English,93.3,Term 1
+S00716,Social Studies,80.3,Term 2
+S00716,Computer Science,77.2,Term 1
+S00717,Mathematics,64.2,Term 2
+S00717,Science,51.9,Term 2
+S00717,English,61.4,Term 1
+S00717,Social Studies,57.7,Term 1
+S00717,Computer Science,59.2,Term 2
+S00718,Mathematics,78.3,Term 2
+S00718,Science,76.0,Term 1
+S00718,English,80.3,Term 2
+S00718,Social Studies,88.5,Term 1
+S00718,Computer Science,82.9,Term 1
+S00719,Mathematics,74.5,Term 1
+S00719,Science,76.9,Term 1
+S00719,English,72.1,Term 1
+S00719,Social Studies,85.5,Term 1
+S00719,Computer Science,85.9,Term 2
+S00720,Mathematics,73.0,Term 2
+S00720,Science,65.9,Term 1
+S00720,English,66.2,Term 1
+S00720,Social Studies,75.5,Term 1
+S00720,Computer Science,66.0,Term 1
+S00721,Mathematics,78.5,Term 1
+S00721,Science,61.9,Term 1
+S00721,English,63.5,Term 1
+S00721,Social Studies,78.8,Term 1
+S00721,Computer Science,74.6,Term 1
+S00722,Mathematics,100.0,Term 1
+S00722,Science,88.7,Term 1
+S00722,English,100.0,Term 1
+S00722,Social Studies,98.7,Term 1
+S00722,Computer Science,96.6,Term 1
+S00723,Mathematics,67.5,Term 1
+S00723,Science,65.1,Term 2
+S00723,English,61.1,Term 1
+S00723,Social Studies,64.6,Term 1
+S00723,Computer Science,65.0,Term 1
+S00724,Mathematics,71.1,Term 1
+S00724,Science,64.8,Term 1
+S00724,English,76.3,Term 2
+S00724,Social Studies,63.1,Term 2
+S00724,Computer Science,73.2,Term 1
+S00725,Mathematics,70.4,Term 1
+S00725,Science,72.3,Term 2
+S00725,English,,Term 2
+S00725,Social Studies,87.4,Term 1
+S00725,Computer Science,78.7,Term 1
+S00726,Mathematics,67.9,Term 1
+S00726,Science,55.9,Term 1
+S00726,English,57.3,Term 1
+S00726,Social Studies,70.4,Term 2
+S00726,Computer Science,71.1,Term 2
+S00727,Mathematics,73.7,Term 1
+S00727,Science,75.6,Term 1
+S00727,English,62.5,Term 1
+S00727,Social Studies,66.4,Term 1
+S00727,Computer Science,70.6,Term 1
+S00728,Mathematics,81.3,Term 2
+S00728,Science,80.3,Term 2
+S00728,English,73.4,Term 1
+S00728,Social Studies,80.9,Term 1
+S00728,Computer Science,82.4,Term 1
+S00729,Mathematics,,Term 2
+S00729,Science,94.0,Term 1
+S00729,English,74.9,Term 2
+S00729,Social Studies,87.2,Term 2
+S00729,Computer Science,74.2,Term 2
+S00730,Mathematics,68.7,Term 1
+S00730,Science,62.1,Term 1
+S00730,English,60.0,Term 2
+S00730,Social Studies,64.7,Term 1
+S00730,Computer Science,79.8,Term 2
+S00731,Mathematics,69.8,Term 2
+S00731,Science,79.2,Term 2
+S00731,English,68.5,Term 1
+S00731,Social Studies,86.2,Term 1
+S00731,Computer Science,64.2,Term 2
+S00732,Mathematics,73.1,Term 2
+S00732,Science,65.9,Term 1
+S00732,English,64.3,Term 2
+S00732,Social Studies,58.8,Term 2
+S00732,Computer Science,66.4,Term 1
+S00733,Mathematics,81.3,Term 1
+S00733,Science,76.9,Term 2
+S00733,English,90.8,Term 1
+S00733,Social Studies,87.9,Term 2
+S00733,Computer Science,86.3,Term 1
+S00734,Mathematics,57.3,Term 1
+S00734,Science,69.3,Term 1
+S00734,English,62.8,Term 1
+S00734,Social Studies,60.2,Term 1
+S00734,Computer Science,61.3,Term 2
+S00735,Mathematics,80.9,Term 2
+S00735,Science,75.7,Term 1
+S00735,English,73.6,Term 2
+S00735,Social Studies,69.1,Term 1
+S00735,Computer Science,74.2,Term 2
+S00736,Mathematics,70.5,Term 1
+S00736,Science,68.4,Term 1
+S00736,English,65.3,Term 1
+S00736,Social Studies,67.9,Term 2
+S00736,Computer Science,72.3,Term 2
+S00737,Mathematics,63.7,Term 1
+S00737,Science,63.2,Term 1
+S00737,English,62.7,Term 1
+S00737,Social Studies,66.8,Term 1
+S00737,Computer Science,68.4,Term 1
+S00738,Mathematics,67.1,Term 1
+S00738,Science,70.6,Term 2
+S00738,English,72.7,Term 2
+S00738,Social Studies,76.4,Term 2
+S00738,Computer Science,60.3,Term 2
+S00739,Mathematics,78.0,Term 2
+S00739,Science,84.5,Term 1
+S00739,English,86.3,Term 2
+S00739,Social Studies,91.8,Term 1
+S00739,Computer Science,77.9,Term 1
+S00740,Mathematics,70.5,Term 2
+S00740,Science,85.2,Term 1
+S00740,English,71.8,Term 2
+S00740,Social Studies,80.6,Term 2
+S00740,Computer Science,78.2,Term 1
+S00741,Mathematics,48.1,Term 1
+S00741,Science,41.7,Term 1
+S00741,English,41.3,Term 2
+S00741,Social Studies,43.5,Term 1
+S00741,Computer Science,45.1,Term 1
+S00742,Mathematics,67.9,Term 1
+S00742,Science,65.0,Term 1
+S00742,English,60.4,Term 2
+S00742,Social Studies,73.9,Term 1
+S00742,Computer Science,72.2,Term 2
+S00743,Mathematics,73.3,Term 1
+S00743,Science,84.4,Term 2
+S00743,English,80.6,Term 2
+S00743,Social Studies,90.8,Term 1
+S00743,Computer Science,75.2,Term 1
+S00744,Mathematics,90.5,Term 2
+S00744,Science,79.5,Term 1
+S00744,English,80.8,Term 1
+S00744,Social Studies,78.0,Term 1
+S00744,Computer Science,79.3,Term 1
+S00745,Mathematics,85.8,Term 1
+S00745,Science,78.4,Term 1
+S00745,English,99.2,Term 2
+S00745,Social Studies,80.4,Term 2
+S00745,Computer Science,91.5,Term 1
+S00746,Mathematics,70.4,Term 1
+S00746,Science,69.8,Term 1
+S00746,English,71.2,Term 1
+S00746,Social Studies,71.2,Term 1
+S00746,Computer Science,76.7,Term 2
+S00747,Mathematics,58.7,Term 1
+S00747,Science,56.6,Term 1
+S00747,English,54.3,Term 2
+S00747,Social Studies,69.4,Term 2
+S00747,Computer Science,56.0,Term 1
+S00748,Mathematics,50.1,Term 1
+S00748,Science,47.0,Term 1
+S00748,English,49.2,Term 1
+S00748,Social Studies,32.7,Term 1
+S00748,Computer Science,41.1,Term 2
+S00749,Mathematics,54.4,Term 1
+S00749,Science,54.2,Term 1
+S00749,English,56.8,Term 2
+S00749,Social Studies,61.7,Term 2
+S00749,Computer Science,75.1,Term 1
+S00750,Mathematics,70.0,Term 2
+S00750,Science,71.2,Term 2
+S00750,English,65.2,Term 2
+S00750,Social Studies,59.9,Term 2
+S00750,Computer Science,71.0,Term 2
+S00751,Mathematics,83.2,Term 1
+S00751,Science,75.6,Term 2
+S00751,English,66.7,Term 1
+S00751,Social Studies,73.8,Term 2
+S00751,Computer Science,87.1,Term 1
+S00752,Mathematics,73.8,Term 1
+S00752,Science,81.4,Term 2
+S00752,English,87.6,Term 2
+S00752,Social Studies,87.8,Term 2
+S00752,Computer Science,74.4,Term 1
+S00753,Mathematics,67.0,Term 2
+S00753,Science,60.8,Term 1
+S00753,English,77.8,Term 1
+S00753,Social Studies,56.9,Term 1
+S00753,Computer Science,69.9,Term 1
+S00754,Mathematics,80.3,Term 1
+S00754,Science,82.1,Term 1
+S00754,English,64.3,Term 1
+S00754,Social Studies,78.0,Term 2
+S00754,Computer Science,79.5,Term 2
+S00755,Mathematics,,Term 1
+S00755,Science,74.3,Term 1
+S00755,English,70.9,Term 1
+S00755,Social Studies,84.1,Term 1
+S00755,Computer Science,71.9,Term 2
+S00756,Mathematics,67.1,Term 1
+S00756,Science,66.9,Term 2
+S00756,English,78.3,Term 1
+S00756,Social Studies,76.9,Term 1
+S00756,Computer Science,70.5,Term 1
+S00757,Mathematics,62.8,Term 2
+S00757,Science,54.3,Term 2
+S00757,English,65.9,Term 1
+S00757,Social Studies,67.3,Term 1
+S00757,Computer Science,64.4,Term 1
+S00758,Mathematics,60.2,Term 1
+S00758,Science,,Term 2
+S00758,English,54.0,Term 2
+S00758,Social Studies,62.5,Term 1
+S00758,Computer Science,54.6,Term 2
+S00759,Mathematics,86.8,Term 1
+S00759,Science,88.8,Term 2
+S00759,English,84.3,Term 1
+S00759,Social Studies,93.3,Term 2
+S00759,Computer Science,85.0,Term 2
+S00760,Mathematics,,Term 2
+S00760,Science,68.6,Term 2
+S00760,English,86.3,Term 1
+S00760,Social Studies,79.6,Term 1
+S00760,Computer Science,71.7,Term 1
+S00761,Mathematics,80.3,Term 2
+S00761,Science,75.7,Term 1
+S00761,English,89.2,Term 2
+S00761,Social Studies,83.3,Term 2
+S00761,Computer Science,81.9,Term 2
+S00762,Mathematics,78.0,Term 2
+S00762,Science,78.5,Term 2
+S00762,English,75.5,Term 1
+S00762,Social Studies,75.2,Term 1
+S00762,Computer Science,74.7,Term 2
+S00763,Mathematics,50.4,Term 1
+S00763,Science,58.8,Term 1
+S00763,English,60.7,Term 2
+S00763,Social Studies,52.7,Term 2
+S00763,Computer Science,46.8,Term 2
+S00764,Mathematics,82.2,Term 2
+S00764,Science,80.9,Term 1
+S00764,English,78.7,Term 2
+S00764,Social Studies,74.8,Term 2
+S00764,Computer Science,98.2,Term 1
+S00765,Mathematics,52.6,Term 2
+S00765,Science,64.7,Term 1
+S00765,English,59.4,Term 2
+S00765,Social Studies,74.6,Term 2
+S00765,Computer Science,65.6,Term 2
+S00766,Mathematics,63.1,Term 2
+S00766,Science,68.9,Term 1
+S00766,English,54.7,Term 1
+S00766,Social Studies,59.0,Term 1
+S00766,Computer Science,53.4,Term 2
+S00767,Mathematics,85.4,Term 1
+S00767,Science,84.7,Term 1
+S00767,English,79.1,Term 1
+S00767,Social Studies,92.8,Term 2
+S00767,Computer Science,82.2,Term 1
+S00768,Mathematics,90.6,Term 2
+S00768,Science,76.5,Term 2
+S00768,English,82.1,Term 1
+S00768,Social Studies,84.8,Term 2
+S00768,Computer Science,76.9,Term 1
+S00769,Mathematics,73.0,Term 1
+S00769,Science,61.2,Term 1
+S00769,English,69.3,Term 2
+S00769,Social Studies,73.0,Term 1
+S00769,Computer Science,68.3,Term 1
+S00770,Mathematics,49.8,Term 2
+S00770,Science,58.2,Term 2
+S00770,English,59.4,Term 2
+S00770,Social Studies,57.5,Term 1
+S00770,Computer Science,66.3,Term 2
+S00771,Mathematics,64.2,Term 2
+S00771,Science,77.1,Term 2
+S00771,English,70.9,Term 2
+S00771,Social Studies,73.3,Term 1
+S00771,Computer Science,74.5,Term 2
+S00772,Mathematics,60.5,Term 1
+S00772,Science,76.2,Term 1
+S00772,English,55.0,Term 2
+S00772,Social Studies,63.2,Term 2
+S00772,Computer Science,75.8,Term 2
+S00773,Mathematics,69.8,Term 2
+S00773,Science,60.5,Term 1
+S00773,English,79.5,Term 2
+S00773,Social Studies,64.9,Term 1
+S00773,Computer Science,70.2,Term 1
+S00774,Mathematics,55.7,Term 2
+S00774,Science,55.4,Term 1
+S00774,English,48.6,Term 2
+S00774,Social Studies,55.4,Term 2
+S00774,Computer Science,50.1,Term 2
+S00775,Mathematics,78.4,Term 1
+S00775,Science,78.7,Term 1
+S00775,English,74.0,Term 2
+S00775,Social Studies,84.0,Term 1
+S00775,Computer Science,80.2,Term 1
+S00776,Mathematics,70.4,Term 2
+S00776,Science,60.7,Term 1
+S00776,English,59.7,Term 2
+S00776,Social Studies,56.2,Term 2
+S00776,Computer Science,66.1,Term 2
+S00777,Mathematics,67.3,Term 1
+S00777,Science,70.8,Term 1
+S00777,English,75.7,Term 2
+S00777,Social Studies,72.9,Term 2
+S00777,Computer Science,79.2,Term 2
+S00778,Mathematics,90.7,Term 2
+S00778,Science,73.7,Term 1
+S00778,English,77.4,Term 1
+S00778,Social Studies,76.2,Term 1
+S00778,Computer Science,76.2,Term 2
+S00779,Mathematics,69.3,Term 2
+S00779,Science,76.8,Term 1
+S00779,English,64.1,Term 1
+S00779,Social Studies,71.8,Term 1
+S00779,Computer Science,75.2,Term 1
+S00780,Mathematics,78.9,Term 2
+S00780,Science,80.8,Term 2
+S00780,English,79.3,Term 1
+S00780,Social Studies,81.9,Term 1
+S00780,Computer Science,77.9,Term 1
+S00781,Mathematics,87.9,Term 2
+S00781,Science,92.3,Term 1
+S00781,English,77.9,Term 2
+S00781,Social Studies,84.9,Term 1
+S00781,Computer Science,81.5,Term 1
+S00782,Mathematics,76.3,Term 2
+S00782,Science,79.6,Term 1
+S00782,English,,Term 1
+S00782,Social Studies,79.1,Term 2
+S00782,Computer Science,76.5,Term 1
+S00783,Mathematics,85.1,Term 1
+S00783,Science,83.0,Term 2
+S00783,English,84.4,Term 1
+S00783,Social Studies,83.0,Term 2
+S00783,Computer Science,79.9,Term 1
+S00784,Mathematics,81.2,Term 2
+S00784,Science,75.2,Term 2
+S00784,English,88.5,Term 1
+S00784,Social Studies,80.5,Term 1
+S00784,Computer Science,74.0,Term 2
+S00785,Mathematics,72.5,Term 1
+S00785,Science,77.8,Term 1
+S00785,English,69.7,Term 2
+S00785,Social Studies,74.2,Term 1
+S00785,Computer Science,66.9,Term 1
+S00786,Mathematics,54.4,Term 1
+S00786,Science,50.5,Term 2
+S00786,English,62.8,Term 1
+S00786,Social Studies,49.5,Term 1
+S00786,Computer Science,54.8,Term 2
+S00787,Mathematics,65.0,Term 1
+S00787,Science,56.5,Term 2
+S00787,English,47.1,Term 2
+S00787,Social Studies,57.6,Term 2
+S00787,Computer Science,53.3,Term 1
+S00788,Mathematics,100.0,Term 2
+S00788,Science,90.8,Term 2
+S00788,English,99.6,Term 1
+S00788,Social Studies,98.3,Term 1
+S00788,Computer Science,93.3,Term 1
+S00789,Mathematics,67.8,Term 1
+S00789,Science,63.5,Term 2
+S00789,English,71.0,Term 1
+S00789,Social Studies,66.4,Term 1
+S00789,Computer Science,68.8,Term 1
+S00790,Mathematics,64.5,Term 2
+S00790,Science,80.2,Term 2
+S00790,English,70.5,Term 2
+S00790,Social Studies,72.7,Term 1
+S00790,Computer Science,84.7,Term 1
+S00791,Mathematics,59.0,Term 1
+S00791,Science,53.1,Term 2
+S00791,English,54.8,Term 2
+S00791,Social Studies,66.9,Term 2
+S00791,Computer Science,55.0,Term 2
+S00792,Mathematics,45.8,Term 2
+S00792,Science,45.1,Term 2
+S00792,English,55.6,Term 2
+S00792,Social Studies,37.0,Term 2
+S00792,Computer Science,51.6,Term 2
+S00793,Mathematics,56.2,Term 1
+S00793,Science,50.3,Term 2
+S00793,English,43.0,Term 2
+S00793,Social Studies,55.9,Term 1
+S00793,Computer Science,49.6,Term 2
+S00794,Mathematics,76.7,Term 2
+S00794,Science,83.3,Term 1
+S00794,English,80.4,Term 1
+S00794,Social Studies,70.9,Term 1
+S00794,Computer Science,71.3,Term 1
+S00795,Mathematics,71.0,Term 2
+S00795,Science,70.0,Term 1
+S00795,English,68.1,Term 2
+S00795,Social Studies,65.0,Term 2
+S00795,Computer Science,63.0,Term 1
+S00796,Mathematics,81.1,Term 2
+S00796,Science,80.7,Term 1
+S00796,English,85.8,Term 2
+S00796,Social Studies,86.4,Term 1
+S00796,Computer Science,74.0,Term 2
+S00797,Mathematics,100.0,Term 2
+S00797,Science,100.0,Term 2
+S00797,English,100.0,Term 1
+S00797,Social Studies,100.0,Term 2
+S00797,Computer Science,100.0,Term 1
+S00798,Mathematics,54.2,Term 1
+S00798,Science,51.7,Term 1
+S00798,English,37.0,Term 2
+S00798,Social Studies,57.6,Term 2
+S00798,Computer Science,42.6,Term 1
+S00799,Mathematics,69.4,Term 1
+S00799,Science,67.8,Term 1
+S00799,English,76.0,Term 1
+S00799,Social Studies,66.7,Term 1
+S00799,Computer Science,65.8,Term 2
+S00800,Mathematics,78.6,Term 1
+S00800,Science,73.2,Term 1
+S00800,English,72.8,Term 2
+S00800,Social Studies,73.0,Term 1
+S00800,Computer Science,79.3,Term 2
+S00801,Mathematics,83.2,Term 1
+S00801,Science,77.7,Term 2
+S00801,English,72.9,Term 1
+S00801,Social Studies,82.6,Term 2
+S00801,Computer Science,93.9,Term 2
+S00802,Mathematics,86.8,Term 1
+S00802,Science,97.4,Term 1
+S00802,English,92.2,Term 2
+S00802,Social Studies,92.3,Term 1
+S00802,Computer Science,91.3,Term 1
+S00803,Mathematics,50.3,Term 1
+S00803,Science,62.0,Term 2
+S00803,English,53.3,Term 2
+S00803,Social Studies,56.1,Term 2
+S00803,Computer Science,57.1,Term 2
+S00804,Mathematics,77.6,Term 1
+S00804,Science,79.3,Term 1
+S00804,English,77.6,Term 1
+S00804,Social Studies,81.7,Term 2
+S00804,Computer Science,,Term 1
+S00805,Mathematics,93.8,Term 2
+S00805,Science,87.1,Term 2
+S00805,English,93.8,Term 2
+S00805,Social Studies,95.9,Term 2
+S00805,Computer Science,87.1,Term 1
+S00806,Mathematics,,Term 2
+S00806,Science,73.1,Term 1
+S00806,English,65.1,Term 2
+S00806,Social Studies,72.2,Term 2
+S00806,Computer Science,55.1,Term 2
+S00807,Mathematics,46.8,Term 2
+S00807,Science,39.9,Term 2
+S00807,English,45.9,Term 2
+S00807,Social Studies,40.3,Term 2
+S00807,Computer Science,49.8,Term 1
+S00808,Mathematics,57.6,Term 2
+S00808,Science,61.4,Term 1
+S00808,English,55.9,Term 1
+S00808,Social Studies,56.3,Term 1
+S00808,Computer Science,66.0,Term 2
+S00809,Mathematics,73.1,Term 1
+S00809,Science,74.8,Term 2
+S00809,English,72.4,Term 2
+S00809,Social Studies,74.8,Term 1
+S00809,Computer Science,83.1,Term 2
+S00810,Mathematics,83.7,Term 1
+S00810,Science,79.0,Term 2
+S00810,English,86.9,Term 2
+S00810,Social Studies,78.0,Term 1
+S00810,Computer Science,76.0,Term 1
+S00811,Mathematics,49.3,Term 1
+S00811,Science,56.1,Term 2
+S00811,English,57.7,Term 1
+S00811,Social Studies,67.9,Term 1
+S00811,Computer Science,50.8,Term 1
+S00812,Mathematics,63.2,Term 2
+S00812,Science,68.4,Term 1
+S00812,English,60.3,Term 2
+S00812,Social Studies,56.5,Term 2
+S00812,Computer Science,45.9,Term 2
+S00813,Mathematics,73.0,Term 1
+S00813,Science,83.6,Term 2
+S00813,English,85.2,Term 1
+S00813,Social Studies,85.7,Term 2
+S00813,Computer Science,77.1,Term 2
+S00814,Mathematics,76.1,Term 2
+S00814,Science,86.6,Term 2
+S00814,English,81.9,Term 2
+S00814,Social Studies,90.2,Term 1
+S00814,Computer Science,80.9,Term 1
+S00815,Mathematics,64.9,Term 2
+S00815,Science,80.7,Term 1
+S00815,English,70.5,Term 2
+S00815,Social Studies,63.9,Term 1
+S00815,Computer Science,67.5,Term 2
+S00816,Mathematics,66.3,Term 2
+S00816,Science,66.4,Term 2
+S00816,English,60.1,Term 2
+S00816,Social Studies,60.9,Term 1
+S00816,Computer Science,50.5,Term 1
+S00817,Mathematics,90.4,Term 2
+S00817,Science,100.0,Term 1
+S00817,English,87.2,Term 2
+S00817,Social Studies,93.4,Term 1
+S00817,Computer Science,95.9,Term 2
+S00818,Mathematics,77.3,Term 2
+S00818,Science,84.4,Term 2
+S00818,English,80.3,Term 2
+S00818,Social Studies,78.1,Term 2
+S00818,Computer Science,71.8,Term 2
+S00819,Mathematics,81.1,Term 1
+S00819,Science,83.8,Term 1
+S00819,English,80.5,Term 2
+S00819,Social Studies,82.9,Term 1
+S00819,Computer Science,78.7,Term 2
+S00820,Mathematics,100.0,Term 1
+S00820,Science,100.0,Term 2
+S00820,English,100.0,Term 1
+S00820,Social Studies,100.0,Term 2
+S00820,Computer Science,100.0,Term 1
+S00821,Mathematics,79.4,Term 2
+S00821,Science,77.5,Term 2
+S00821,English,75.9,Term 1
+S00821,Social Studies,76.0,Term 1
+S00821,Computer Science,82.8,Term 1
+S00822,Mathematics,63.7,Term 1
+S00822,Science,70.9,Term 2
+S00822,English,69.2,Term 2
+S00822,Social Studies,67.8,Term 2
+S00822,Computer Science,77.0,Term 1
+S00823,Mathematics,60.3,Term 1
+S00823,Science,69.1,Term 2
+S00823,English,62.3,Term 1
+S00823,Social Studies,,Term 2
+S00823,Computer Science,71.6,Term 2
+S00824,Mathematics,64.7,Term 1
+S00824,Science,59.4,Term 2
+S00824,English,59.0,Term 1
+S00824,Social Studies,51.2,Term 2
+S00824,Computer Science,49.4,Term 1
+S00825,Mathematics,77.2,Term 1
+S00825,Science,,Term 2
+S00825,English,66.3,Term 1
+S00825,Social Studies,62.9,Term 1
+S00825,Computer Science,69.8,Term 1
+S00826,Mathematics,64.1,Term 1
+S00826,Science,67.1,Term 1
+S00826,English,61.8,Term 2
+S00826,Social Studies,63.9,Term 1
+S00826,Computer Science,63.5,Term 1
+S00827,Mathematics,78.0,Term 2
+S00827,Science,78.7,Term 2
+S00827,English,76.9,Term 2
+S00827,Social Studies,68.5,Term 1
+S00827,Computer Science,71.9,Term 2
+S00828,Mathematics,74.9,Term 1
+S00828,Science,79.7,Term 2
+S00828,English,67.2,Term 2
+S00828,Social Studies,69.4,Term 2
+S00828,Computer Science,69.7,Term 1
+S00829,Mathematics,57.6,Term 2
+S00829,Science,56.1,Term 2
+S00829,English,63.3,Term 1
+S00829,Social Studies,58.9,Term 1
+S00829,Computer Science,55.0,Term 2
+S00830,Mathematics,75.4,Term 2
+S00830,Science,78.8,Term 2
+S00830,English,79.3,Term 2
+S00830,Social Studies,72.5,Term 1
+S00830,Computer Science,74.3,Term 2
+S00831,Mathematics,72.7,Term 1
+S00831,Science,68.6,Term 1
+S00831,English,74.9,Term 2
+S00831,Social Studies,65.6,Term 2
+S00831,Computer Science,68.8,Term 2
+S00832,Mathematics,69.2,Term 2
+S00832,Science,70.0,Term 2
+S00832,English,81.3,Term 1
+S00832,Social Studies,81.6,Term 2
+S00832,Computer Science,82.9,Term 1
+S00833,Mathematics,79.0,Term 1
+S00833,Science,70.1,Term 2
+S00833,English,73.1,Term 2
+S00833,Social Studies,76.2,Term 2
+S00833,Computer Science,66.0,Term 1
+S00834,Mathematics,,Term 1
+S00834,Science,64.4,Term 1
+S00834,English,63.1,Term 2
+S00834,Social Studies,51.3,Term 2
+S00834,Computer Science,55.5,Term 2
+S00835,Mathematics,64.8,Term 1
+S00835,Science,65.5,Term 2
+S00835,English,64.4,Term 1
+S00835,Social Studies,59.1,Term 2
+S00835,Computer Science,70.7,Term 2
+S00836,Mathematics,77.1,Term 1
+S00836,Science,82.1,Term 1
+S00836,English,89.2,Term 2
+S00836,Social Studies,85.1,Term 1
+S00836,Computer Science,85.8,Term 2
+S00837,Mathematics,73.2,Term 2
+S00837,Science,,Term 2
+S00837,English,70.3,Term 2
+S00837,Social Studies,75.2,Term 2
+S00837,Computer Science,60.8,Term 2
+S00838,Mathematics,87.6,Term 2
+S00838,Science,79.2,Term 1
+S00838,English,83.8,Term 2
+S00838,Social Studies,91.0,Term 2
+S00838,Computer Science,80.3,Term 1
+S00839,Mathematics,55.2,Term 1
+S00839,Science,62.1,Term 2
+S00839,English,69.4,Term 2
+S00839,Social Studies,70.8,Term 2
+S00839,Computer Science,75.0,Term 1
+S00840,Mathematics,92.5,Term 2
+S00840,Science,85.3,Term 1
+S00840,English,98.0,Term 1
+S00840,Social Studies,85.6,Term 2
+S00840,Computer Science,89.0,Term 2
+S00841,Mathematics,65.1,Term 1
+S00841,Science,68.0,Term 2
+S00841,English,67.9,Term 2
+S00841,Social Studies,59.9,Term 1
+S00841,Computer Science,62.2,Term 1
+S00842,Mathematics,58.2,Term 1
+S00842,Science,50.2,Term 1
+S00842,English,61.8,Term 2
+S00842,Social Studies,57.7,Term 2
+S00842,Computer Science,60.3,Term 2
+S00843,Mathematics,85.8,Term 2
+S00843,Science,87.9,Term 2
+S00843,English,83.6,Term 2
+S00843,Social Studies,73.9,Term 2
+S00843,Computer Science,90.5,Term 1
+S00844,Mathematics,69.8,Term 1
+S00844,Science,67.7,Term 1
+S00844,English,66.7,Term 1
+S00844,Social Studies,65.5,Term 2
+S00844,Computer Science,66.1,Term 2
+S00845,Mathematics,70.8,Term 2
+S00845,Science,69.9,Term 1
+S00845,English,72.3,Term 2
+S00845,Social Studies,74.1,Term 2
+S00845,Computer Science,68.2,Term 1
+S00846,Mathematics,66.0,Term 2
+S00846,Science,69.0,Term 1
+S00846,English,63.8,Term 1
+S00846,Social Studies,72.1,Term 2
+S00846,Computer Science,75.8,Term 1
+S00847,Mathematics,71.1,Term 1
+S00847,Science,83.5,Term 1
+S00847,English,72.9,Term 2
+S00847,Social Studies,76.5,Term 2
+S00847,Computer Science,75.9,Term 2
+S00848,Mathematics,97.0,Term 2
+S00848,Science,100.0,Term 2
+S00848,English,100.0,Term 1
+S00848,Social Studies,94.6,Term 2
+S00848,Computer Science,98.3,Term 2
+S00849,Mathematics,79.7,Term 2
+S00849,Science,81.9,Term 2
+S00849,English,84.4,Term 2
+S00849,Social Studies,82.8,Term 1
+S00849,Computer Science,83.2,Term 2
+S00850,Mathematics,94.7,Term 1
+S00850,Science,92.0,Term 1
+S00850,English,91.6,Term 1
+S00850,Social Studies,86.1,Term 1
+S00850,Computer Science,98.4,Term 2
+S00851,Mathematics,82.9,Term 1
+S00851,Science,65.3,Term 2
+S00851,English,59.4,Term 2
+S00851,Social Studies,55.8,Term 1
+S00851,Computer Science,60.0,Term 2
+S00852,Mathematics,67.1,Term 1
+S00852,Science,74.0,Term 2
+S00852,English,74.3,Term 1
+S00852,Social Studies,73.6,Term 1
+S00852,Computer Science,73.3,Term 2
+S00853,Mathematics,,Term 2
+S00853,Science,60.5,Term 1
+S00853,English,58.3,Term 1
+S00853,Social Studies,64.9,Term 1
+S00853,Computer Science,71.3,Term 2
+S00854,Mathematics,68.5,Term 2
+S00854,Science,79.6,Term 2
+S00854,English,68.9,Term 1
+S00854,Social Studies,,Term 2
+S00854,Computer Science,68.8,Term 1
+S00855,Mathematics,58.5,Term 1
+S00855,Science,51.9,Term 1
+S00855,English,49.7,Term 2
+S00855,Social Studies,61.4,Term 2
+S00855,Computer Science,60.4,Term 1
+S00856,Mathematics,78.0,Term 2
+S00856,Science,74.0,Term 2
+S00856,English,83.8,Term 2
+S00856,Social Studies,72.5,Term 1
+S00856,Computer Science,73.4,Term 2
+S00857,Mathematics,86.3,Term 1
+S00857,Science,83.1,Term 1
+S00857,English,84.0,Term 1
+S00857,Social Studies,77.4,Term 2
+S00857,Computer Science,87.8,Term 1
+S00858,Mathematics,66.2,Term 2
+S00858,Science,71.3,Term 1
+S00858,English,68.1,Term 2
+S00858,Social Studies,65.2,Term 1
+S00858,Computer Science,65.9,Term 2
+S00859,Mathematics,72.6,Term 1
+S00859,Science,52.3,Term 1
+S00859,English,60.4,Term 1
+S00859,Social Studies,58.4,Term 2
+S00859,Computer Science,65.4,Term 2
+S00860,Mathematics,69.0,Term 2
+S00860,Science,79.3,Term 1
+S00860,English,70.0,Term 2
+S00860,Social Studies,73.3,Term 2
+S00860,Computer Science,66.2,Term 1
+S00861,Mathematics,52.3,Term 2
+S00861,Science,66.1,Term 1
+S00861,English,51.8,Term 2
+S00861,Social Studies,55.4,Term 2
+S00861,Computer Science,71.1,Term 1
+S00862,Mathematics,73.2,Term 2
+S00862,Science,71.6,Term 1
+S00862,English,66.4,Term 2
+S00862,Social Studies,75.1,Term 2
+S00862,Computer Science,78.7,Term 1
+S00863,Mathematics,60.9,Term 1
+S00863,Science,73.0,Term 1
+S00863,English,61.6,Term 2
+S00863,Social Studies,67.9,Term 2
+S00863,Computer Science,76.6,Term 1
+S00864,Mathematics,60.4,Term 2
+S00864,Science,55.7,Term 1
+S00864,English,48.2,Term 1
+S00864,Social Studies,68.3,Term 1
+S00864,Computer Science,64.3,Term 2
+S00865,Mathematics,74.8,Term 2
+S00865,Science,68.9,Term 1
+S00865,English,64.1,Term 1
+S00865,Social Studies,68.6,Term 2
+S00865,Computer Science,67.9,Term 1
+S00866,Mathematics,67.3,Term 2
+S00866,Science,56.4,Term 2
+S00866,English,55.0,Term 2
+S00866,Social Studies,62.2,Term 2
+S00866,Computer Science,63.8,Term 2
+S00867,Mathematics,88.5,Term 2
+S00867,Science,79.2,Term 2
+S00867,English,81.9,Term 2
+S00867,Social Studies,92.4,Term 2
+S00867,Computer Science,83.2,Term 2
+S00868,Mathematics,92.3,Term 2
+S00868,Science,73.3,Term 1
+S00868,English,73.1,Term 1
+S00868,Social Studies,80.5,Term 2
+S00868,Computer Science,81.5,Term 1
+S00869,Mathematics,65.5,Term 2
+S00869,Science,78.1,Term 1
+S00869,English,73.3,Term 2
+S00869,Social Studies,65.0,Term 1
+S00869,Computer Science,73.2,Term 1
+S00870,Mathematics,85.5,Term 1
+S00870,Science,71.7,Term 2
+S00870,English,79.3,Term 1
+S00870,Social Studies,67.7,Term 1
+S00870,Computer Science,81.3,Term 1
+S00871,Mathematics,80.4,Term 2
+S00871,Science,63.8,Term 1
+S00871,English,64.9,Term 2
+S00871,Social Studies,61.7,Term 2
+S00871,Computer Science,81.6,Term 2
+S00872,Mathematics,55.9,Term 2
+S00872,Science,62.1,Term 2
+S00872,English,71.1,Term 1
+S00872,Social Studies,70.0,Term 2
+S00872,Computer Science,68.8,Term 2
+S00873,Mathematics,53.5,Term 1
+S00873,Science,43.2,Term 2
+S00873,English,45.9,Term 1
+S00873,Social Studies,58.0,Term 2
+S00873,Computer Science,59.7,Term 2
+S00874,Mathematics,57.2,Term 1
+S00874,Science,62.1,Term 1
+S00874,English,65.4,Term 2
+S00874,Social Studies,76.8,Term 2
+S00874,Computer Science,64.0,Term 2
+S00875,Mathematics,39.3,Term 2
+S00875,Science,41.2,Term 2
+S00875,English,43.0,Term 2
+S00875,Social Studies,44.7,Term 1
+S00875,Computer Science,57.6,Term 1
+S00876,Mathematics,48.2,Term 2
+S00876,Science,66.5,Term 2
+S00876,English,56.1,Term 1
+S00876,Social Studies,56.2,Term 1
+S00876,Computer Science,57.3,Term 1
+S00877,Mathematics,69.4,Term 1
+S00877,Science,71.3,Term 2
+S00877,English,66.7,Term 2
+S00877,Social Studies,69.0,Term 2
+S00877,Computer Science,62.3,Term 1
+S00878,Mathematics,51.2,Term 2
+S00878,Science,52.1,Term 1
+S00878,English,44.9,Term 1
+S00878,Social Studies,47.7,Term 2
+S00878,Computer Science,61.9,Term 1
+S00879,Mathematics,90.9,Term 2
+S00879,Science,88.1,Term 2
+S00879,English,86.6,Term 1
+S00879,Social Studies,91.5,Term 1
+S00879,Computer Science,85.2,Term 1
+S00880,Mathematics,63.1,Term 1
+S00880,Science,66.7,Term 2
+S00880,English,67.3,Term 1
+S00880,Social Studies,64.0,Term 1
+S00880,Computer Science,62.9,Term 1
+S00881,Mathematics,70.4,Term 1
+S00881,Science,88.0,Term 1
+S00881,English,78.0,Term 1
+S00881,Social Studies,63.4,Term 1
+S00881,Computer Science,80.1,Term 2
+S00882,Mathematics,55.8,Term 1
+S00882,Science,57.1,Term 2
+S00882,English,62.3,Term 1
+S00882,Social Studies,56.9,Term 1
+S00882,Computer Science,58.8,Term 1
+S00883,Mathematics,82.9,Term 1
+S00883,Science,69.2,Term 1
+S00883,English,64.3,Term 2
+S00883,Social Studies,61.9,Term 2
+S00883,Computer Science,69.5,Term 2
+S00884,Mathematics,66.9,Term 2
+S00884,Science,68.5,Term 1
+S00884,English,59.2,Term 2
+S00884,Social Studies,66.3,Term 2
+S00884,Computer Science,61.7,Term 1
+S00885,Mathematics,58.8,Term 1
+S00885,Science,62.9,Term 1
+S00885,English,60.1,Term 1
+S00885,Social Studies,60.2,Term 2
+S00885,Computer Science,62.2,Term 1
+S00886,Mathematics,61.1,Term 2
+S00886,Science,57.1,Term 1
+S00886,English,51.2,Term 1
+S00886,Social Studies,55.2,Term 2
+S00886,Computer Science,,Term 1
+S00887,Mathematics,65.4,Term 1
+S00887,Science,73.9,Term 1
+S00887,English,,Term 2
+S00887,Social Studies,72.1,Term 1
+S00887,Computer Science,78.5,Term 1
+S00888,Mathematics,60.2,Term 2
+S00888,Science,62.7,Term 2
+S00888,English,62.5,Term 1
+S00888,Social Studies,59.4,Term 2
+S00888,Computer Science,69.1,Term 1
+S00889,Mathematics,80.7,Term 2
+S00889,Science,72.7,Term 1
+S00889,English,77.4,Term 2
+S00889,Social Studies,73.8,Term 1
+S00889,Computer Science,88.8,Term 1
+S00890,Mathematics,68.4,Term 2
+S00890,Science,77.8,Term 1
+S00890,English,79.2,Term 1
+S00890,Social Studies,69.5,Term 1
+S00890,Computer Science,73.8,Term 2
+S00891,Mathematics,99.8,Term 1
+S00891,Science,100.0,Term 2
+S00891,English,100.0,Term 1
+S00891,Social Studies,99.5,Term 1
+S00891,Computer Science,92.7,Term 2
+S00892,Mathematics,60.4,Term 1
+S00892,Science,64.1,Term 2
+S00892,English,54.5,Term 2
+S00892,Social Studies,47.8,Term 2
+S00892,Computer Science,62.9,Term 1
+S00893,Mathematics,69.7,Term 2
+S00893,Science,67.5,Term 2
+S00893,English,79.1,Term 1
+S00893,Social Studies,71.6,Term 2
+S00893,Computer Science,65.0,Term 1
+S00894,Mathematics,53.1,Term 1
+S00894,Science,47.2,Term 1
+S00894,English,52.7,Term 2
+S00894,Social Studies,62.3,Term 2
+S00894,Computer Science,60.6,Term 2
+S00895,Mathematics,88.6,Term 1
+S00895,Science,83.7,Term 2
+S00895,English,85.0,Term 2
+S00895,Social Studies,72.8,Term 1
+S00895,Computer Science,87.2,Term 2
+S00896,Mathematics,77.7,Term 1
+S00896,Science,77.6,Term 2
+S00896,English,70.0,Term 1
+S00896,Social Studies,73.6,Term 2
+S00896,Computer Science,67.2,Term 1
+S00897,Mathematics,63.0,Term 1
+S00897,Science,60.7,Term 1
+S00897,English,71.2,Term 2
+S00897,Social Studies,59.6,Term 1
+S00897,Computer Science,66.4,Term 2
+S00898,Mathematics,74.3,Term 1
+S00898,Science,78.6,Term 2
+S00898,English,77.6,Term 2
+S00898,Social Studies,73.1,Term 2
+S00898,Computer Science,83.0,Term 1
+S00899,Mathematics,67.0,Term 2
+S00899,Science,57.4,Term 1
+S00899,English,58.1,Term 1
+S00899,Social Studies,64.4,Term 2
+S00899,Computer Science,76.8,Term 2
+S00900,Mathematics,47.2,Term 2
+S00900,Science,49.7,Term 1
+S00900,English,51.6,Term 1
+S00900,Social Studies,54.5,Term 2
+S00900,Computer Science,60.2,Term 1
